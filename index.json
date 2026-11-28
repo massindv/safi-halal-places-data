@@ -30,11 +30,11 @@
     },
     "FR": {
       "name": "France",
-      "count": 3826,
+      "count": 3836,
       "total_shards": 16,
       "shards_dir": "shards/FR",
       "cities_file": "shards/FR/cities.json",
-      "updated_at": "2026-11-28T20:08:50.719341+00:00"
+      "updated_at": "2026-11-28T23:12:49.312468+00:00"
     },
     "DE": {
       "name": "Germany",
@@ -141,6 +141,6 @@
       "updated_at": "2026-11-28T22:24:27.846515+00:00"
     }
   },
-  "updated_at": "2026-11-28T23:03:05.484620+00:00",
-  "total_places": 40828
+  "updated_at": "2026-11-28T23:12:49.312468+00:00",
+  "total_places": 40838
 }
