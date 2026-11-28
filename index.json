@@ -70,11 +70,11 @@
     },
     "CH": {
       "name": "Switzerland",
-      "count": 1359,
+      "count": 1365,
       "total_shards": 6,
       "shards_dir": "shards/CH",
       "cities_file": "shards/CH/cities.json",
-      "updated_at": "2026-11-28T15:12:26.121533+00:00"
+      "updated_at": "2026-11-28T18:00:00.192948+00:00"
     },
     "AT": {
       "name": "Austria",
@@ -141,6 +141,6 @@
       "updated_at": "2026-11-28T16:25:13.958259+00:00"
     }
   },
-  "updated_at": "2026-11-28T17:50:34.117836+00:00",
-  "total_places": 40738
+  "updated_at": "2026-11-28T18:00:00.192948+00:00",
+  "total_places": 40744
 }
