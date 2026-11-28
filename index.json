@@ -14,11 +14,11 @@
     },
     "LU": {
       "name": "Luxembourg",
-      "count": 474,
+      "count": 475,
       "total_shards": 2,
       "shards_dir": "shards/LU",
       "cities_file": "shards/LU/cities.json",
-      "updated_at": "2026-11-28T16:33:37.259135+00:00"
+      "updated_at": "2026-11-28T19:27:07.688933+00:00"
     },
     "NL": {
       "name": "Netherlands",
@@ -141,6 +141,6 @@
       "updated_at": "2026-11-28T19:17:26.856627+00:00"
     }
   },
-  "updated_at": "2026-11-28T19:17:26.856627+00:00",
-  "total_places": 40764
+  "updated_at": "2026-11-28T19:27:07.688933+00:00",
+  "total_places": 40765
 }
