@@ -86,11 +86,11 @@
     },
     "SE": {
       "name": "Sweden",
-      "count": 1497,
-      "total_shards": 6,
+      "count": 1507,
+      "total_shards": 7,
       "shards_dir": "shards/SE",
       "cities_file": "shards/SE/cities.json",
-      "updated_at": "2026-11-29T05:34:32.663411+00:00"
+      "updated_at": "2026-11-29T07:53:31.876402+00:00"
     },
     "NO": {
       "name": "Norway",
@@ -141,6 +141,6 @@
       "updated_at": "2026-11-29T06:19:29.282634+00:00"
     }
   },
-  "updated_at": "2026-11-29T07:46:37.984478+00:00",
-  "total_places": 41057
+  "updated_at": "2026-11-29T07:53:31.876402+00:00",
+  "total_places": 41067
 }
