@@ -1,5 +1,107 @@
 [
   {
+    "place_id": "ChIJE1bSqUcfwkcRuC4ffBMAIrY",
+    "name": "Au petit Marché Walcourt",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Walcourt",
+    "address": "Au petit Marché Walcourt, Rue de la Montagne 19, 5650 Walcourt",
+    "street": "Rue de la Montagne 19",
+    "postal_code": "5650",
+    "region": null,
+    "latitude": 50.2539405,
+    "longitude": 4.4333316,
+    "phone": "071 68 58 67",
+    "website": "https://www.facebook.com/APMJG/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Au%20petit%20March%C3%A9%20Walcourt&query_place_id=ChIJE1bSqUcfwkcRuC4ffBMAIrY",
+    "open_hours_json": {
+      "Monday": [
+        "11 am–6:30 pm"
+      ],
+      "Tuesday": [
+        "7 am–6:30 pm"
+      ],
+      "Wednesday": [
+        "7 am–6:30 pm"
+      ],
+      "Thursday": [
+        "7 am–6:30 pm"
+      ],
+      "Friday": [
+        "7 am–6:30 pm"
+      ],
+      "Saturday": [
+        "8:30 am–6:30 pm"
+      ],
+      "Sunday": [
+        "9 am–12:30 pm"
+      ]
+    },
+    "review_count": 8,
+    "rating": 3.8,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdM3yAvuwy2T-RpwjqSZ-4xy2akSZPJweGq0X3KfSEFAewR6Z_VlA2IrweGfvP9hgcj2gzcx7-xljYLNIMugfze_T7ObsONoL-JjyVpnEQAmecHQhSR7owVBpmrWqiErYBCzyw=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdM3yAvuwy2T-RpwjqSZ-4xy2akSZPJweGq0X3KfSEFAewR6Z_VlA2IrweGfvP9hgcj2gzcx7-xljYLNIMugfze_T7ObsONoL-JjyVpnEQAmecHQhSR7owVBpmrWqiErYBCzyw=w1000-h750-no",
+    "source_query": "Hypermarket in Walcourt, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJk0FNar4fwkcRgoUDat9qRrk",
+    "name": "Chez Jo - Pizzeria à Walcourt",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Walcourt",
+    "address": "Chez Jo - Pizzeria à Walcourt, Rue de la Station 123, 5650 Walcourt",
+    "street": "Rue de la Station 123",
+    "postal_code": "5650",
+    "region": null,
+    "latitude": 50.258513,
+    "longitude": 4.4373302,
+    "phone": "0455 19 52 77",
+    "website": "http://pizzy.be/chez-jo",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chez%20Jo%20-%20Pizzeria%20%C3%A0%20Walcourt&query_place_id=ChIJk0FNar4fwkcRgoUDat9qRrk",
+    "open_hours_json": {
+      "Monday": [
+        "5:30–9:30 pm"
+      ],
+      "Tuesday": [
+        "Closed"
+      ],
+      "Wednesday": [
+        "Closed"
+      ],
+      "Thursday": [
+        "5:30–9:30 pm"
+      ],
+      "Friday": [
+        "11:30 am–1:30 pm",
+        "5:30–10 pm"
+      ],
+      "Saturday": [
+        "5:30–10 pm"
+      ],
+      "Sunday": [
+        "12–1:30 pm",
+        "5:30–9:30 pm"
+      ]
+    },
+    "review_count": 108,
+    "rating": 4.8,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_L6ICBv5q9UcxziTBNn9icx3QkuC4PQoA98t1cXlLRc4GoJfLmtrzfJmSRqqZHv36sduIAFUC5HfF9aFZEAkQzKrYzAYsjwurTgUBD3EmJGAmBVNxFIsjSuMBleH7MZ5cavZXbQ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_L6ICBv5q9UcxziTBNn9icx3QkuC4PQoA98t1cXlLRc4GoJfLmtrzfJmSRqqZHv36sduIAFUC5HfF9aFZEAkQzKrYzAYsjwurTgUBD3EmJGAmBVNxFIsjSuMBleH7MZ5cavZXbQ=w1000-h750-no",
+    "source_query": "Fish restaurant in Walcourt, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
     "place_id": "ChIJO87E_jYfwkcRSmtx1dZVdgI",
     "name": "Chez Jos et Isa",
     "type": "restaurant",
@@ -11801,82 +11903,6 @@
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeTmeg4aDGFsl81gjj_reCsuA_WGO0qFhWDya05mFKs1rFZW2fqf6BfgXx9FbptPOug51uflwM_PcJQaGoVCBSEZ1cYcMXgKoxnkO3MI6BY2fJ20S1YPdPMg1mvfyuHhsheoXUXK9V9cwmR=w1000-h750-no",
     "rating": 4.4,
     "review_count": 7,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJa2m3MGTuw0cRrd09UwyGKpM",
-    "name": "Mosque",
-    "type": "mosque",
-    "category": "mosque",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Willebroek",
-    "address": "Mosque, Stationsstraat 42, 2830 Willebroek",
-    "street": "Stationsstraat 42",
-    "postal_code": "2830",
-    "region": null,
-    "latitude": 51.0637482,
-    "longitude": 4.359723,
-    "phone": null,
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mosque&query_place_id=ChIJa2m3MGTuw0cRrd09UwyGKpM",
-    "open_hours_json": {
-      "Monday": [
-        "Open 24 hours"
-      ],
-      "Tuesday": [
-        "Open 24 hours"
-      ],
-      "Wednesday": [
-        "Open 24 hours"
-      ],
-      "Thursday": [
-        "Open 24 hours"
-      ],
-      "Friday": [
-        "Open 24 hours"
-      ],
-      "Saturday": [
-        "Open 24 hours"
-      ],
-      "Sunday": [
-        "Open 24 hours"
-      ]
-    },
-    "review_count": 12,
-    "rating": 4.3,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVJEClrdu-iYEMIv218bHcUdQot10wQNl6X1h6Jf6B4wzQxM9Fi4vzEElfr92BqzXa2rHh3MOBmERhQTOO8Hy-LOmTWvEgj2gpQjIy7iEZbStc4je0ItztiqQ5K-nQirsqiXiUrsWYINOz=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVJEClrdu-iYEMIv218bHcUdQot10wQNl6X1h6Jf6B4wzQxM9Fi4vzEElfr92BqzXa2rHh3MOBmERhQTOO8Hy-LOmTWvEgj2gpQjIy7iEZbStc4je0ItztiqQ5K-nQirsqiXiUrsWYINOz=w1000-h750-no",
-    "source_query": "Mosque in Sint-Katelijne-Waver, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJ-3pXCjDvw0cR1xr5HuXjOOU",
-    "name": "Slagerij Aaliyah & algemene voeding",
-    "type": "butcher",
-    "category": "butcher",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Willebroek",
-    "address": "Slagerij Aaliyah & algemene voeding, Overwinningsstraat 74, 2830 Willebroek",
-    "street": "Overwinningsstraat 74",
-    "postal_code": "2830",
-    "region": null,
-    "latitude": 51.057978299999995,
-    "longitude": 4.3592314,
-    "phone": "0485 72 13 02",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Slagerij%20Aaliyah%20%26%20algemene%20voeding&query_place_id=ChIJ-3pXCjDvw0cR1xr5HuXjOOU",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuSGcZ-KgHhMmSshf8KTua30dkW1nPid3jRW56gFDrTsXa1_xelvpLDGOjAQ_GB5q_Fcmn6FHe4oZjzeor6sSdYP75LzJvIrE2dN1ATtjmQNX4TG-Bt1evm0bkxN8s_CYGBRM=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuSGcZ-KgHhMmSshf8KTua30dkW1nPid3jRW56gFDrTsXa1_xelvpLDGOjAQ_GB5q_Fcmn6FHe4oZjzeor6sSdYP75LzJvIrE2dN1ATtjmQNX4TG-Bt1evm0bkxN8s_CYGBRM=w1000-h750-no",
-    "rating": 4.3,
-    "review_count": 54,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null,
     "is_active": true,
