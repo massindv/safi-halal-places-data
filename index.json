@@ -6,11 +6,11 @@
   "countries": {
     "BE": {
       "name": "Belgium",
-      "count": 9174,
+      "count": 9181,
       "total_shards": 37,
       "shards_dir": "shards/BE",
       "cities_file": "shards/BE/cities.json",
-      "updated_at": "2026-11-29T14:07:30.121309+00:00"
+      "updated_at": "2026-11-29T19:41:14.601395+00:00"
     },
     "LU": {
       "name": "Luxembourg",
@@ -141,6 +141,6 @@
       "updated_at": "2026-11-29T19:19:35.395894+00:00"
     }
   },
-  "updated_at": "2026-11-29T19:28:16.041853+00:00",
-  "total_places": 41334
+  "updated_at": "2026-11-29T19:41:14.601395+00:00",
+  "total_places": 41341
 }
