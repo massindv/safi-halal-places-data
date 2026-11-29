@@ -1,5 +1,55 @@
 [
   {
+    "place_id": "ChIJbwAAABAawUcRTeqRA6pYZcU",
+    "name": "Shop & Go Schurhoven",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Sint-Truiden",
+    "address": "Shop & Go Schurhoven, Rellestraat 5005, 3800 Sint-Truiden",
+    "street": "Rellestraat 5005",
+    "postal_code": "3800",
+    "region": null,
+    "latitude": 50.8181174,
+    "longitude": 5.206865,
+    "phone": "0489 85 69 51",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Shop%20%26%20Go%20Schurhoven&query_place_id=ChIJbwAAABAawUcRTeqRA6pYZcU",
+    "open_hours_json": {
+      "Monday": [
+        "6 am–9 pm"
+      ],
+      "Tuesday": [
+        "6 am–9 pm"
+      ],
+      "Wednesday": [
+        "6 am–9 pm"
+      ],
+      "Thursday": [
+        "6 am–9 pm"
+      ],
+      "Friday": [
+        "6 am–9 pm"
+      ],
+      "Saturday": [
+        "7 am–7 pm"
+      ],
+      "Sunday": [
+        "8 am–6 pm"
+      ]
+    },
+    "review_count": 14,
+    "rating": 3.6,
+    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=3WZnS2EoDpORBRLfEZ3UQg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=142.45554&pitch=0&thumbfov=w1000-h750-no",
+    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=3WZnS2EoDpORBRLfEZ3UQg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=142.45554&pitch=0&thumbfov=w1000-h750-no",
+    "source_query": "Hypermarket in Sint-Truiden, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
     "place_id": "ChIJWSK95jQXwUcR2SWReQrWSY4",
     "name": "Shop & The City Sint-Truiden",
     "type": "restaurant",
@@ -1193,32 +1243,6 @@
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcHiwHB5H09ICWEbtcayLDIMq-KjCmZnFuTVvEFYR1MeW49nT89buiKMS5ciBO4Hj1G_9CeAgo5BhWjK5b6wQNpVZ-Y_LPfPEUf_7J-ImiaI6jr-prxQvXV--5dUt7ufIUPmPZtoQ=w1000-h750-no",
     "rating": 4.9,
     "review_count": 16,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJg7lSYwBLwkcR8DlGLhuGZCA",
-    "name": "Boucherie Frères Chahboune",
-    "type": "butcher",
-    "category": "butcher",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Soignies",
-    "address": "Boucherie Frères Chahboune, Rue de Mons 40, 7060 Soignies",
-    "street": "Rue de Mons 40",
-    "postal_code": "7060",
-    "region": null,
-    "latitude": 50.5784701,
-    "longitude": 4.0713377,
-    "phone": "067 85 57 05",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Boucherie%20Fr%C3%A8res%20Chahboune&query_place_id=ChIJg7lSYwBLwkcR8DlGLhuGZCA",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeIFuTsSUKnO0JOY6Yj2CVi55NrGo_X3QjF50rgkXKkPtupI2TbkzoQdu26KddgOkx0RNToGE9XABMwiZy107ayOX-y4HCTs4SKQUNGvhp9FgKpbbw52cBS-hF1xe0-oGbc9fLU0s0f-mPy=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeIFuTsSUKnO0JOY6Yj2CVi55NrGo_X3QjF50rgkXKkPtupI2TbkzoQdu26KddgOkx0RNToGE9XABMwiZy107ayOX-y4HCTs4SKQUNGvhp9FgKpbbw52cBS-hF1xe0-oGbc9fLU0s0f-mPy=w1000-h750-no",
-    "rating": 4.7,
-    "review_count": 27,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null,
     "is_active": true,
