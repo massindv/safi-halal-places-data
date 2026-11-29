@@ -1,5 +1,161 @@
 [
   {
+    "place_id": "ChIJMVvFVgotw0cRmWfuCij_KMo",
+    "name": "Lervant-Samyn / R.",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Wervik",
+    "address": "Lervant-Samyn / R., Menensesteenweg 143, 8940 Wervik",
+    "street": "Menensesteenweg 143",
+    "postal_code": "8940",
+    "region": null,
+    "latitude": 50.7818069,
+    "longitude": 3.0641849999999997,
+    "phone": "056 31 23 36",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lervant-Samyn%20%2F%20R.&query_place_id=ChIJMVvFVgotw0cRmWfuCij_KMo",
+    "open_hours_json": {
+      "Monday": [
+        "8:30 am–7 pm"
+      ],
+      "Tuesday": [
+        "8:30 am–7 pm"
+      ],
+      "Wednesday": [
+        "8:30 am–7 pm"
+      ],
+      "Thursday": [
+        "8:30 am–7 pm"
+      ],
+      "Friday": [
+        "8:30 am–7 pm"
+      ],
+      "Saturday": [
+        "8:30 am–7 pm"
+      ],
+      "Sunday": [
+        "8:30 am–12:30 pm"
+      ]
+    },
+    "review_count": 0,
+    "rating": null,
+    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_ksq0trPlikBF5rhkrRwvA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=24.878166&pitch=0&thumbfov=w1000-h750-no",
+    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_ksq0trPlikBF5rhkrRwvA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=24.878166&pitch=0&thumbfov=w1000-h750-no",
+    "source_query": "Hypermarket in Wervik, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJxWkeIyItw0cRlB7Sc7arb7E",
+    "name": "Pitta Wervik",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Wervik",
+    "address": "Pitta Wervik, Steenakker, 8940 Wervik",
+    "street": "Steenakker",
+    "postal_code": "8940",
+    "region": null,
+    "latitude": 50.7798405,
+    "longitude": 3.0447617,
+    "phone": null,
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pitta%20Wervik&query_place_id=ChIJxWkeIyItw0cRlB7Sc7arb7E",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "11:30 am–2 pm",
+        "5–11 pm"
+      ],
+      "Wednesday": [
+        "11:30 am–2 pm",
+        "5–11 pm"
+      ],
+      "Thursday": [
+        "11:30 am–2 pm",
+        "5–11 pm"
+      ],
+      "Friday": [
+        "11:30 am–2 pm",
+        "5 pm–12 am"
+      ],
+      "Saturday": [
+        "11:30 am–2 pm",
+        "5 pm–12 am"
+      ],
+      "Sunday": [
+        "5–11 pm"
+      ]
+    },
+    "review_count": 70,
+    "rating": 4.3,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd1aPC5cMpi6yk8In0n3pzqZH18QwySdDAkPp3_TZbrhYdjo2Pcd1TbQXJlH_SH64hFbwyzJmS1NLZDt3lFXOdOtX-TL8lPyJ6uddyy8AoaYEkAfXI2VmDk391gimfLGQ5ODwHY=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd1aPC5cMpi6yk8In0n3pzqZH18QwySdDAkPp3_TZbrhYdjo2Pcd1TbQXJlH_SH64hFbwyzJmS1NLZDt3lFXOdOtX-TL8lPyJ6uddyy8AoaYEkAfXI2VmDk391gimfLGQ5ODwHY=w1000-h750-no",
+    "source_query": "Halal restaurant in Wervik, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJHyi7eD0tw0cRtK4oZG9fhyc",
+    "name": "Pizza Narula",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Wervik",
+    "address": "Pizza Narula, Sint-Medardusstraat 9, 8940 Wervik",
+    "street": "Sint-Medardusstraat 9",
+    "postal_code": "8940",
+    "region": null,
+    "latitude": 50.777521799999995,
+    "longitude": 3.0415514999999997,
+    "phone": "056 49 50 72",
+    "website": "http://www.pizzanarula.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizza%20Narula&query_place_id=ChIJHyi7eD0tw0cRtK4oZG9fhyc",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "Closed"
+      ],
+      "Wednesday": [
+        "6–10 pm"
+      ],
+      "Thursday": [
+        "6–10 pm"
+      ],
+      "Friday": [
+        "6–10:30 pm"
+      ],
+      "Saturday": [
+        "6–10:30 pm"
+      ],
+      "Sunday": [
+        "11:30 am–2 pm",
+        "6–10 pm"
+      ]
+    },
+    "review_count": 42,
+    "rating": 4.2,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdu7zNaRpCmU2al4si2b1klmUiE8IEzR4r26BtJnCASDrZhCzBh5zHQdbxal1rAk6bEOhgte0B8sKf1c3m4gJr-Lc2xgeQ4uQ8bgXALb5hMjOs48f5VilcGIA-XZ5-7ZDzr_nv9vSiAtTMV=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdu7zNaRpCmU2al4si2b1klmUiE8IEzR4r26BtJnCASDrZhCzBh5zHQdbxal1rAk6bEOhgte0B8sKf1c3m4gJr-Lc2xgeQ4uQ8bgXALb5hMjOs48f5VilcGIA-XZ5-7ZDzr_nv9vSiAtTMV=w1000-h750-no",
+    "source_query": "Halal restaurant in Wervik, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
     "place_id": "ChIJ9Wn9rm0tw0cRr0RPT2DUbaM",
     "name": "Q8",
     "type": "hypermarket",

@@ -1,53 +1,2387 @@
 [
   {
-    "place_id": "ChIJJ6qAK4mbwUcRxMQxZV9HUUQ",
-    "name": "Snack M&M",
+    "place_id": "ChIJRZ8l3RKZwUcRdk6DdIZiplM",
+    "name": "Jamuna SHOP",
     "type": "restaurant",
     "category": "restaurant",
     "country": "BE",
     "country_code": "BE",
     "city": "Namur",
-    "address": "Snack M&M, Place Chapelle 18, 5002 Namur",
-    "street": "Place Chapelle 18",
-    "postal_code": "5002",
+    "address": "Jamuna SHOP, Rue du Lombard, 5000 Namur",
+    "street": "Rue du Lombard",
+    "postal_code": "5000",
     "region": null,
-    "latitude": 50.4780789,
-    "longitude": 4.844863999999999,
-    "phone": "0477 08 01 34",
+    "latitude": 50.4655535,
+    "longitude": 4.8716526,
+    "phone": null,
     "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Snack%20M%26M&query_place_id=ChIJJ6qAK4mbwUcRxMQxZV9HUUQ",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcVcj5eNmYj4kMFoP-CtGoSBk42oROu9mkwGX1lYSOeN9kBcSl7kszJnqmwnsA5QOTNjwy6Cm3uZFFGedLpddLws1Az2xeTQ9BEue8vaui2nJRBCaPwbw2Qc5j3OEc-WXqYEiGnHg=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcVcj5eNmYj4kMFoP-CtGoSBk42oROu9mkwGX1lYSOeN9kBcSl7kszJnqmwnsA5QOTNjwy6Cm3uZFFGedLpddLws1Az2xeTQ9BEue8vaui2nJRBCaPwbw2Qc5j3OEc-WXqYEiGnHg=w1000-h750-no",
-    "rating": 4.7,
-    "review_count": 255,
-    "verification_status": "VERIFIED",
-    "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jamuna%20SHOP&query_place_id=ChIJRZ8l3RKZwUcRdk6DdIZiplM",
+    "open_hours_json": null,
+    "review_count": 1,
+    "rating": 5.0,
+    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=cI-LHNTgKCQt4_eLnWFhow&cb_client=search.gws-prod.grass&w=80&h=92&yaw=167.56825&pitch=0&thumbfov=w1000-h750-no",
+    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=cI-LHNTgKCQt4_eLnWFhow&cb_client=search.gws-prod.grass&w=80&h=92&yaw=167.56825&pitch=0&thumbfov=w1000-h750-no",
+    "source_query": "Hypermarket in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJr_e_F3KZwUcRlhR_YvPcypg",
+    "name": "Kat's Corner Namur/Descamps",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Kat's Corner Namur/Descamps, Pl. Chanoine Descamps 10, 5000 Namur",
+    "street": "Pl. Chanoine Descamps 10",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4626397,
+    "longitude": 4.8643668,
+    "phone": "081 22 41 31",
+    "website": "https://www.cats-corner.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kat%27s%20Corner%20Namur%2FDescamps&query_place_id=ChIJr_e_F3KZwUcRlhR_YvPcypg",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLctxWTKBOY3HSWCj9qK9gyiA9Lkmpl00UBsh2wa2HQov6hu2oJIztqilJuNfM568CwCshZZq17uJKM9QbtRztVHMKoZnAoONy9GoN_bQ89Eydt18iatY8p0OtQzxGty3Krl6PyI=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLctxWTKBOY3HSWCj9qK9gyiA9Lkmpl00UBsh2wa2HQov6hu2oJIztqilJuNfM568CwCshZZq17uJKM9QbtRztVHMKoZnAoONy9GoN_bQ89Eydt18iatY8p0OtQzxGty3Krl6PyI=w1000-h750-no",
+    "rating": 4.1,
+    "review_count": 754,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
     "is_active": true,
     "moderation_status": "approved"
   },
   {
-    "place_id": "ChIJHXBPKX2ZwUcR5sZCuKpveR0",
-    "name": "Snack halal",
+    "place_id": "ChIJz7ddF2yZwUcRZGoBHbphil8",
+    "name": "Kebab Gold",
     "type": "restaurant",
     "category": "restaurant",
     "country": "BE",
     "country_code": "BE",
     "city": "Namur",
-    "address": "Snack halal, Rue Patenier 18, 5000 Namur",
-    "street": "Rue Patenier 18",
+    "address": "Kebab Gold, Rue de Fer 96, 5000 Namur",
+    "street": "Rue de Fer 96",
     "postal_code": "5000",
     "region": null,
-    "latitude": 50.4641813,
-    "longitude": 4.8478449999999995,
-    "phone": "0486 62 77 67",
+    "latitude": 50.467811499999996,
+    "longitude": 4.8655943,
+    "phone": "0487 70 63 60",
+    "website": "http://www.kebabgold.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kebab%20Gold&query_place_id=ChIJz7ddF2yZwUcRZGoBHbphil8",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7DzfZAoZ2EPUBUoEjddOpKgqQS2mcaQD0mcx0nwntAJpIq3bxm3o9S6CHYk_2cetVUvmTavO79FqqJKSWY--6X4ZxNygRTYT-KaWtIlWGMVp_TkBSuLe8mRThNZ1uos-r-98=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7DzfZAoZ2EPUBUoEjddOpKgqQS2mcaQD0mcx0nwntAJpIq3bxm3o9S6CHYk_2cetVUvmTavO79FqqJKSWY--6X4ZxNygRTYT-KaWtIlWGMVp_TkBSuLe8mRThNZ1uos-r-98=w1000-h750-no",
+    "rating": 4.1,
+    "review_count": 386,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJZbk7JXKZwUcRdLqev4eKcSk",
+    "name": "L'Entre Sambre et Mer",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "L'Entre Sambre et Mer, Rue des Brasseurs 110, 5000 Namur",
+    "street": "Rue des Brasseurs 110",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4620445,
+    "longitude": 4.864094,
+    "phone": "081 83 55 04",
     "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Snack%20halal&query_place_id=ChIJHXBPKX2ZwUcR5sZCuKpveR0",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZ1q4gMvOjREmhOlgGBPPTV4G_W11IXnEPDFPZRbQNS-75nYjPAkeigwhrS_H0IjsixEpo-ndICBinR0THaMjuzcDox6ryCiqUPG0zMnEAbBb2Q1OiSBrkAWFWj4nbtA1MgLnW=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZ1q4gMvOjREmhOlgGBPPTV4G_W11IXnEPDFPZRbQNS-75nYjPAkeigwhrS_H0IjsixEpo-ndICBinR0THaMjuzcDox6ryCiqUPG0zMnEAbBb2Q1OiSBrkAWFWj4nbtA1MgLnW=w1000-h750-no",
-    "rating": 3.8,
-    "review_count": 37,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%27Entre%20Sambre%20et%20Mer&query_place_id=ChIJZbk7JXKZwUcRdLqev4eKcSk",
+    "open_hours_json": null,
+    "review_count": 219,
+    "rating": 4.4,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfft8UI2TeE__LnnsULjngaifF6XSO3cVVdyeXqKSQFzRrcMc0JQNoMZ8gUgaLfMPxCu03oz2uPlofwft4A0p1kxm5TBqVegmNyxcNDVvL1LaXZluswoDGyWytQ3jTu1uWeBtH2=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfft8UI2TeE__LnnsULjngaifF6XSO3cVVdyeXqKSQFzRrcMc0JQNoMZ8gUgaLfMPxCu03oz2uPlofwft4A0p1kxm5TBqVegmNyxcNDVvL1LaXZluswoDGyWytQ3jTu1uWeBtH2=w1000-h750-no",
+    "source_query": "Fish restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJyzIgmhKZwUcRqTup7PQPfXc",
+    "name": "L'Espieglerie",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "L'Espieglerie, Rue des Tanneries 13, 5000 Namur",
+    "street": "Rue des Tanneries 13",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4640255,
+    "longitude": 4.8715658,
+    "phone": "081 24 00 24",
+    "website": "https://www.tanneurs.com/fr/restaurant-lespieglerie.php",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%27Espieglerie&query_place_id=ChIJyzIgmhKZwUcRqTup7PQPfXc",
+    "open_hours_json": {
+      "Monday": [
+        "12–2 pm",
+        "7–9:30 pm"
+      ],
+      "Tuesday": [
+        "12–2 pm",
+        "7–9:30 pm"
+      ],
+      "Wednesday": [
+        "12–2 pm",
+        "7–9:30 pm"
+      ],
+      "Thursday": [
+        "12–2 pm",
+        "7–9:30 pm"
+      ],
+      "Friday": [
+        "12–2 pm",
+        "7–9:30 pm"
+      ],
+      "Saturday": [
+        "7–9:30 pm"
+      ],
+      "Sunday": [
+        "12–2 pm"
+      ]
+    },
+    "review_count": 844,
+    "rating": 4.5,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfW6iGciVi8SZXMrnyue-8l_AmVZNxRs1Outoi67KEG2kDouii0OYyPtyGMIqXq_-B-tpfpEC4WpM_jFRoUsCha4MzilWXEIGSQjroos1qY--7XovRo7dF6ENIDxIQB3z2GFhFPTA=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfW6iGciVi8SZXMrnyue-8l_AmVZNxRs1Outoi67KEG2kDouii0OYyPtyGMIqXq_-B-tpfpEC4WpM_jFRoUsCha4MzilWXEIGSQjroos1qY--7XovRo7dF6ENIDxIQB3z2GFhFPTA=w1000-h750-no",
+    "source_query": "Fish restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ4fzEAUKYwUcRxELuuiKsjak",
+    "name": "L'Orient",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "L'Orient, Rue du Fort d'Andoy 13, 5100 Namur",
+    "street": "Rue du Fort d'Andoy 13",
+    "postal_code": "5100",
+    "region": null,
+    "latitude": 50.4364381,
+    "longitude": 4.917015699999999,
+    "phone": "0476 54 69 90",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%27Orient&query_place_id=ChIJ4fzEAUKYwUcRxELuuiKsjak",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6SfJKTq52S5TUnUEpYSzyfFDDbBUnoP7ryqItl_wFc3M4CuG0jfMu7VYDCpsl7bZ5NCCGr1w8e4TEHxKv6TSTmIE3-rGA0yA1GdAgcCKnoYzdsueEFWceHi0LiWSpRO6DAj_W=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6SfJKTq52S5TUnUEpYSzyfFDDbBUnoP7ryqItl_wFc3M4CuG0jfMu7VYDCpsl7bZ5NCCGr1w8e4TEHxKv6TSTmIE3-rGA0yA1GdAgcCKnoYzdsueEFWceHi0LiWSpRO6DAj_W=w1000-h750-no",
+    "rating": 4.5,
+    "review_count": 64,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJmTj_tayZwUcRJJhO1PbENsY",
+    "name": "LA TABLE DU ROYAL SNAIL",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "LA TABLE DU ROYAL SNAIL, Av. de la Plante 23, 5000 Namur",
+    "street": "Av. de la Plante 23",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.455330499999995,
+    "longitude": 4.8617903,
+    "phone": "081 57 00 23",
+    "website": "https://theroyalsnail.com/la-table-du-royal-snail/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=LA%20TABLE%20DU%20ROYAL%20SNAIL&query_place_id=ChIJmTj_tayZwUcRJJhO1PbENsY",
+    "open_hours_json": {
+      "Monday": [
+        "6:30–10 pm"
+      ],
+      "Tuesday": [
+        "6:30–10 pm"
+      ],
+      "Wednesday": [
+        "12–3 pm",
+        "6:30–10 pm"
+      ],
+      "Thursday": [
+        "12–3 pm",
+        "6:30–10 pm"
+      ],
+      "Friday": [
+        "12–3 pm",
+        "6:30–10 pm"
+      ],
+      "Saturday": [
+        "6:30–10 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 139,
+    "rating": 4.5,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdJgrBz0jiQZAvV1P35kM9Ht25ozqDoaiQ88oRLdSuHU0_YZ5XzbSwXIPq_ROvs88p7H97IMGCY_eC2jhqSnpZ97ZHnKNwmjmPXUHLtrgzKlkhqLpOF3T4RQ-On1GGWu2B87enN=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdJgrBz0jiQZAvV1P35kM9Ht25ozqDoaiQ88oRLdSuHU0_YZ5XzbSwXIPq_ROvs88p7H97IMGCY_eC2jhqSnpZ97ZHnKNwmjmPXUHLtrgzKlkhqLpOF3T4RQ-On1GGWu2B87enN=w1000-h750-no",
+    "source_query": "Fish restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJB0Ct9XKZwUcRHiNgj9hrUQo",
+    "name": "La Boucherie des Gourmands",
+    "type": "butcher",
+    "category": "butcher",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "La Boucherie des Gourmands, Rue du Pont 5, 5000 Namur",
+    "street": "Rue du Pont 5",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.462635999999996,
+    "longitude": 4.8677266,
+    "phone": "081 64 05 40",
+    "website": "https://www.facebook.com/people/Boucherie-Fromagerie-des-gourmands/100057514956526/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Boucherie%20des%20Gourmands&query_place_id=ChIJB0Ct9XKZwUcRHiNgj9hrUQo",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdz-Qu5Nwti79aoFf7x4RR6JpJHErNOlS72htK1ZRWOhRNJIhgGmQkdEbfd_TDkW4ffWHwvXehcRvNpFqjjqy6Z6WjVphehHd-rJZkFqDKF2Bzx5nK712bUtnV2Ner9T03fPqC3=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdz-Qu5Nwti79aoFf7x4RR6JpJHErNOlS72htK1ZRWOhRNJIhgGmQkdEbfd_TDkW4ffWHwvXehcRvNpFqjjqy6Z6WjVphehHd-rJZkFqDKF2Bzx5nK712bUtnV2Ner9T03fPqC3=w1000-h750-no",
+    "rating": 4.6,
+    "review_count": 70,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJVa3e-J-ZwUcREsS9KNAFTgc",
+    "name": "La Carte du Roi",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "La Carte du Roi, Av. Baron de Moreau 1, 5000 Namur",
+    "street": "Av. Baron de Moreau 1",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4565783,
+    "longitude": 4.8628257,
+    "phone": "081 64 92 25",
+    "website": "https://www.circuscasinoresort.com/restaurant-bar/la-carte-du-roi/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Carte%20du%20Roi&query_place_id=ChIJVa3e-J-ZwUcREsS9KNAFTgc",
+    "open_hours_json": {
+      "Monday": [
+        "6:30–10:30 am",
+        "12–2:30 pm",
+        "6:30–10 pm"
+      ],
+      "Tuesday": [
+        "6:30–10:30 am",
+        "12–2:30 pm",
+        "6:30–10 pm"
+      ],
+      "Wednesday": [
+        "6:30–10:30 am",
+        "12–2:30 pm",
+        "6:30–10 pm"
+      ],
+      "Thursday": [
+        "6:30–10:30 am",
+        "12–2:30 pm",
+        "6:30–10 pm"
+      ],
+      "Friday": [
+        "6:30–10:30 am",
+        "12–2:30 pm",
+        "6:30–11 pm"
+      ],
+      "Saturday": [
+        "7–11 am",
+        "12–2:30 pm",
+        "6:30–11 pm"
+      ],
+      "Sunday": [
+        "7–11 am",
+        "12–2:30 pm",
+        "6:30–10 pm"
+      ]
+    },
+    "review_count": 332,
+    "rating": 4.3,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyFTskYoQEwfYQYGvRW_N6NPvLm4rtO50Xs8yJJZT55-HMpG7fUy67zTUDLoIg7HFxx5PmLeGLc6RpHQwRIYkftwc6rOKOGCCBDROoy7qSUErHpJaRsZmljwDRo4kyBkEJ2rh8Zw=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyFTskYoQEwfYQYGvRW_N6NPvLm4rtO50Xs8yJJZT55-HMpG7fUy67zTUDLoIg7HFxx5PmLeGLc6RpHQwRIYkftwc6rOKOGCCBDROoy7qSUErHpJaRsZmljwDRo4kyBkEJ2rh8Zw=w1000-h750-no",
+    "source_query": "Fish restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ70OePXKZwUcRwPIVnNVyvfk",
+    "name": "La Charbonnade d'Angus",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "La Charbonnade d'Angus, Pl. Chanoine Descamps 14, 5000 Namur",
+    "street": "Pl. Chanoine Descamps 14",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4625111,
+    "longitude": 4.8644001999999995,
+    "phone": "081 22 44 45",
+    "website": "https://www.facebook.com/LaCharbonnadeDAngus/?locale=fr_FR",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Charbonnade%20d%27Angus&query_place_id=ChIJ70OePXKZwUcRwPIVnNVyvfk",
+    "open_hours_json": {
+      "Monday": [
+        "11 am–2:30 pm",
+        "6–11 pm"
+      ],
+      "Tuesday": [
+        "11 am–2:30 pm",
+        "6–10:30 pm"
+      ],
+      "Wednesday": [
+        "6–11 pm"
+      ],
+      "Thursday": [
+        "12–2:30 pm",
+        "6–11 pm"
+      ],
+      "Friday": [
+        "11 am–2:30 pm",
+        "6–11 pm"
+      ],
+      "Saturday": [
+        "11 am–2:30 pm",
+        "6–11 pm"
+      ],
+      "Sunday": [
+        "11 am–2:30 pm",
+        "6–11 pm"
+      ]
+    },
+    "review_count": 805,
+    "rating": 4.1,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDxIh54QbJbSNC_1dTUefoGl5v5D3bL5mf2oo7j2jve2A5dUzP9xv4DDVMUGvttG5jtMSQ5b305NFHpSr3wdPQSXlwyx1pX1WvL7d6i9tSj8_ZCvmjnSeLjXvNfYSQqddgOqvpLA=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDxIh54QbJbSNC_1dTUefoGl5v5D3bL5mf2oo7j2jve2A5dUzP9xv4DDVMUGvttG5jtMSQ5b305NFHpSr3wdPQSXlwyx1pX1WvL7d6i9tSj8_ZCvmjnSeLjXvNfYSQqddgOqvpLA=w1000-h750-no",
+    "source_query": "Halal restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJx2LyXRKZwUcRjXsa7uErK6w",
+    "name": "La Fourmi",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "La Fourmi, Rue St Nicolas 82, 5000 Namur",
+    "street": "Rue St Nicolas 82",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.464902099999996,
+    "longitude": 4.8737675,
+    "phone": null,
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Fourmi&query_place_id=ChIJx2LyXRKZwUcRjXsa7uErK6w",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "9:30 am–1 pm"
+      ],
+      "Wednesday": [
+        "Closed"
+      ],
+      "Thursday": [
+        "Closed"
+      ],
+      "Friday": [
+        "Closed"
+      ],
+      "Saturday": [
+        "9:30 am–1 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 14,
+    "rating": 4.3,
+    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=LYGhXxzr2_lUfusiWcS8CQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=67.24826&pitch=0.9391694&thumbfov=w1000-h750-no",
+    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=LYGhXxzr2_lUfusiWcS8CQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=67.24826&pitch=0.9391694&thumbfov=w1000-h750-no",
+    "source_query": "Hypermarket in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJZ5ZMRMCZwUcRlgK1_b9z5jE",
+    "name": "La Veuve Bila",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "La Veuve Bila, Rue Général Michel 39, 5000 Namur",
+    "street": "Rue Général Michel 39",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.467894799999996,
+    "longitude": 4.8721944,
+    "phone": "081 24 11 38",
+    "website": "http://laveuvebila.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Veuve%20Bila&query_place_id=ChIJZ5ZMRMCZwUcRlgK1_b9z5jE",
+    "open_hours_json": {
+      "Monday": [
+        "6–11 pm"
+      ],
+      "Tuesday": [
+        "6–11 pm"
+      ],
+      "Wednesday": [
+        "6–11 pm"
+      ],
+      "Thursday": [
+        "6–11 pm"
+      ],
+      "Friday": [
+        "6–11 pm"
+      ],
+      "Saturday": [
+        "6–11 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 449,
+    "rating": 4.7,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdRWtWnqpDxKoAkhGUbwGHg7oJVXAt1ct_FH2aEfSeD96zAFzOZzcSi_Ai8egmRH3ZH0-qjqIfSvTtb30TDDB9gcZkj7owdEiB0UhH5DjAxyVWeW0uMFk_xV9p6YBcIJhERdKu1sA=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdRWtWnqpDxKoAkhGUbwGHg7oJVXAt1ct_FH2aEfSeD96zAFzOZzcSi_Ai8egmRH3ZH0-qjqIfSvTtb30TDDB9gcZkj7owdEiB0UhH5DjAxyVWeW0uMFk_xV9p6YBcIJhERdKu1sA=w1000-h750-no",
+    "source_query": "Moroccan restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJcXlnvG6ZwUcRUTxineS7F2o",
+    "name": "Le Central",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Le Central, Pass. de la Gare 1, 5000 Namur",
+    "street": "Pass. de la Gare 1",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.467746999999996,
+    "longitude": 4.8633757,
+    "phone": "081 26 20 01",
+    "website": "http://lecentral-tacos.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le%20Central&query_place_id=ChIJcXlnvG6ZwUcRUTxineS7F2o",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLemWAHXtAU_CT-wT2TZBEwhDtL6Hp3uqWN8WQzY-okaLNmDGWdSLHuWAMzAVwF_E-lTNIPcu5M_u1kDLGdJcacLtBhuDngvQGJFsfRQYNqqg3Pva5pdFz29nEkedoem58SibczZ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLemWAHXtAU_CT-wT2TZBEwhDtL6Hp3uqWN8WQzY-okaLNmDGWdSLHuWAMzAVwF_E-lTNIPcu5M_u1kDLGdJcacLtBhuDngvQGJFsfRQYNqqg3Pva5pdFz29nEkedoem58SibczZ=w1000-h750-no",
+    "rating": 4.5,
+    "review_count": 550,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJk9EACDqZwUcRLE6RYjsJ5Nk",
+    "name": "Le Comptoir de Mathilde",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Le Comptoir de Mathilde, Rue de l'Ange 43, 5000 Namur",
+    "street": "Rue de l'Ange 43",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.463541,
+    "longitude": 4.8655791,
+    "phone": "0471 51 76 65",
+    "website": "https://www.lecomptoirdemathilde.com/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le%20Comptoir%20de%20Mathilde&query_place_id=ChIJk9EACDqZwUcRLE6RYjsJ5Nk",
+    "open_hours_json": {
+      "Monday": [
+        "10 am–6 pm"
+      ],
+      "Tuesday": [
+        "10 am–6 pm"
+      ],
+      "Wednesday": [
+        "10 am–6 pm"
+      ],
+      "Thursday": [
+        "10 am–6 pm"
+      ],
+      "Friday": [
+        "10 am–6 pm"
+      ],
+      "Saturday": [
+        "10 am–6 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 3,
+    "rating": 4.7,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcyFB2z3g8hhSoRfZY7EVb-9iNUxdY71U4QjaN76JBDiEElsD9oKS7N7uSaSzIHVURO1SFtqTkhMmi9QcYBwg4scF_8bKZC2en0q-gQXsiZY2uu4YRo3xz7AG3aRtqH8UTXLMpVvxEmbcc=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcyFB2z3g8hhSoRfZY7EVb-9iNUxdY71U4QjaN76JBDiEElsD9oKS7N7uSaSzIHVURO1SFtqTkhMmi9QcYBwg4scF_8bKZC2en0q-gQXsiZY2uu4YRo3xz7AG3aRtqH8UTXLMpVvxEmbcc=w1000-h750-no",
+    "source_query": "Hypermarket in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ0-Yko3SZwUcR28kPm1rndMY",
+    "name": "Le Couscoussier",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Le Couscoussier, Av. du Bourgmestre Jean Materne 123, 5100 Namur",
+    "street": "Av. du Bourgmestre Jean Materne 123",
+    "postal_code": "5100",
+    "region": null,
+    "latitude": 50.456564099999994,
+    "longitude": 4.8717985,
+    "phone": "0485 64 38 03",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le%20Couscoussier&query_place_id=ChIJ0-Yko3SZwUcR28kPm1rndMY",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6w44z53clFwm4YencAxTqshV23HOtRReelw9-WIssyh7h_v1D3ZfACKPE_0Nb_CrkzDdsUki8RmKLWTlooslt6evmfyHK98PLRHXNDr2_xmM0LInQC_WgZhI5GvNik-P1UwREIahn2FE=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6w44z53clFwm4YencAxTqshV23HOtRReelw9-WIssyh7h_v1D3ZfACKPE_0Nb_CrkzDdsUki8RmKLWTlooslt6evmfyHK98PLRHXNDr2_xmM0LInQC_WgZhI5GvNik-P1UwREIahn2FE=w1000-h750-no",
+    "rating": 4.7,
+    "review_count": 110,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJlcFtJmicwUcRQM63_gIjC9Y",
+    "name": "Le Grill des Tanneurs",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Le Grill des Tanneurs, Rue des Tanneries 13, 5000 Namur",
+    "street": "Rue des Tanneries 13",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4639196,
+    "longitude": 4.8712218,
+    "phone": "081 24 00 24",
+    "website": "http://www.tanneurs.com/fr/restaurant-legrill.php",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le%20Grill%20des%20Tanneurs&query_place_id=ChIJlcFtJmicwUcRQM63_gIjC9Y",
+    "open_hours_json": {
+      "Monday": [
+        "12–2 pm",
+        "6:30–10 pm"
+      ],
+      "Tuesday": [
+        "12–2 pm",
+        "6:30–10 pm"
+      ],
+      "Wednesday": [
+        "12–2 pm",
+        "6:30–10 pm"
+      ],
+      "Thursday": [
+        "12–2 pm",
+        "6:30–10 pm"
+      ],
+      "Friday": [
+        "12–2 pm",
+        "6:30–10 pm"
+      ],
+      "Saturday": [
+        "12–2 pm",
+        "6:30–10 pm"
+      ],
+      "Sunday": [
+        "12–2 pm",
+        "6:30–10 pm"
+      ]
+    },
+    "review_count": 1066,
+    "rating": 4.5,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcmWSIQvngfY9U0ycEJz5eHi1_kJLjDxkTa5SY2QLY4G2aKjWieQ8BqEHOQsL6UfIpANZYXQhJfasiiNu4kdh7teV6ub1p3pgMdkx1tYF-0rKgn8JwgmkEYG3NG_PoLJhU3jhV9VQ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcmWSIQvngfY9U0ycEJz5eHi1_kJLjDxkTa5SY2QLY4G2aKjWieQ8BqEHOQsL6UfIpANZYXQhJfasiiNu4kdh7teV6ub1p3pgMdkx1tYF-0rKgn8JwgmkEYG3NG_PoLJhU3jhV9VQ=w1000-h750-no",
+    "source_query": "Halal restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJa3U4SdSZwUcRcjs_tN7tMs4",
+    "name": "Le Roi de Trèfle",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Le Roi de Trèfle, Av. Baron Louis Huart 12, 5000 Namur",
+    "street": "Av. Baron Louis Huart 12",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4601158,
+    "longitude": 4.8672264,
+    "phone": "0478 17 60 25",
+    "website": "http://www.leroidetrefle.com/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le%20Roi%20de%20Tr%C3%A8fle&query_place_id=ChIJa3U4SdSZwUcRcjs_tN7tMs4",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "Closed"
+      ],
+      "Wednesday": [
+        "7–9 pm"
+      ],
+      "Thursday": [
+        "12–1:30 pm",
+        "7–9 pm"
+      ],
+      "Friday": [
+        "12–1:30 pm",
+        "7–9 pm"
+      ],
+      "Saturday": [
+        "7–9 pm"
+      ],
+      "Sunday": [
+        "12–1:30 pm"
+      ]
+    },
+    "review_count": 117,
+    "rating": 4.9,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdU0MD_5HIBET5u47SSN4eGW0lH3Jdk-8GaTHHTdYtOLCxqxHS5oxmh2By8YRuNvTS3PrIJIEkXupsjmghcEV7uwLw7YD-gojcxOrL_abhnZZTZFgLGvuRDoTOwGFw0o2NBYEVh=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdU0MD_5HIBET5u47SSN4eGW0lH3Jdk-8GaTHHTdYtOLCxqxHS5oxmh2By8YRuNvTS3PrIJIEkXupsjmghcEV7uwLw7YD-gojcxOrL_abhnZZTZFgLGvuRDoTOwGFw0o2NBYEVh=w1000-h750-no",
+    "source_query": "Moroccan restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJF_rduWGZwUcRQjARClnnyWU",
+    "name": "Le Ryad",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Le Ryad, Rue Bas de la Place 23, 5000 Namur",
+    "street": "Rue Bas de la Place 23",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4631098,
+    "longitude": 4.8690906,
+    "phone": "0467 60 31 26",
+    "website": "https://www.facebook.com/profile.php?id=100075700196550",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le%20Ryad&query_place_id=ChIJF_rduWGZwUcRQjARClnnyWU",
+    "open_hours_json": null,
+    "review_count": 31,
+    "rating": 4.0,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdfkPkzhS5i8kQRzRS_LtalNrTRdr5SEu8TqYH8ajI0uJXgMTlSRxFNWJIpILii-5lHYb__d_hFynqYISzYlFPSP5R_tijJqF4wtbUhvylXxKVKcBxE59dfqL6Eu-s0G7J_aX9Tcx23f-U=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdfkPkzhS5i8kQRzRS_LtalNrTRdr5SEu8TqYH8ajI0uJXgMTlSRxFNWJIpILii-5lHYb__d_hFynqYISzYlFPSP5R_tijJqF4wtbUhvylXxKVKcBxE59dfqL6Eu-s0G7J_aX9Tcx23f-U=w1000-h750-no",
+    "source_query": "Moroccan restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJT4PEUBGZwUcRTJVJeZedM9k",
+    "name": "Les Potes au Feu",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Les Potes au Feu, Av. de la Plante 4, 5000 Namur",
+    "street": "Av. de la Plante 4",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4586287,
+    "longitude": 4.8643013,
+    "phone": "081 64 04 44",
+    "website": "https://www.lespotesaufeu.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les%20Potes%20au%20Feu&query_place_id=ChIJT4PEUBGZwUcRTJVJeZedM9k",
+    "open_hours_json": {
+      "Monday": [
+        "7–9 pm"
+      ],
+      "Tuesday": [
+        "7–9 pm"
+      ],
+      "Wednesday": [
+        "12–2 pm",
+        "7–9 pm"
+      ],
+      "Thursday": [
+        "7–9 pm"
+      ],
+      "Friday": [
+        "12–2 pm",
+        "7–9 pm"
+      ],
+      "Saturday": [
+        "Closed"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 242,
+    "rating": 4.8,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqevpLFM3QZyc2d03pYxd6NHvjnAapOp4DnfCZp9KvAiMaECLS8P6BhQx6lefo6AQ2LKYAzrtBHZXwyC71M6sSoEQA8xBF7NoOPq8w5_0JWWZkpR_dXO4CswmtRcFDXgnOQss8=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqevpLFM3QZyc2d03pYxd6NHvjnAapOp4DnfCZp9KvAiMaECLS8P6BhQx6lefo6AQ2LKYAzrtBHZXwyC71M6sSoEQA8xBF7NoOPq8w5_0JWWZkpR_dXO4CswmtRcFDXgnOQss8=w1000-h750-no",
+    "source_query": "Fish restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJS5wswxKZwUcR96XEYQ5QJYY",
+    "name": "Li Scafiote",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Li Scafiote, Rue du Lombard 42, 5000 Namur",
+    "street": "Rue du Lombard 42",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4655163,
+    "longitude": 4.8715592,
+    "phone": "081 22 82 82",
+    "website": "http://www.li-scafiote.net/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Li%20Scafiote&query_place_id=ChIJS5wswxKZwUcR96XEYQ5QJYY",
+    "open_hours_json": {
+      "Monday": [
+        "11:30 am–3 pm",
+        "6–10:30 pm"
+      ],
+      "Tuesday": [
+        "11:30 am–3 pm",
+        "6–10:30 pm"
+      ],
+      "Wednesday": [
+        "11:30 am–3 pm",
+        "6–10:30 pm"
+      ],
+      "Thursday": [
+        "11:30 am–3 pm",
+        "6–10:30 pm"
+      ],
+      "Friday": [
+        "11:30 am–3 pm",
+        "6–10:30 pm"
+      ],
+      "Saturday": [
+        "11:30 am–3 pm",
+        "6–10:30 pm"
+      ],
+      "Sunday": [
+        "11:30 am–3 pm",
+        "6–10:30 pm"
+      ]
+    },
+    "review_count": 698,
+    "rating": 4.4,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfBgON3SuaUDR5Gr-I6TEShRWPy3wr8IacvgMw9XmEM6iXO7Tvfl7OOnx8eKsytf0m9V5NgLSZicPPCUIE21W3rb2WPWZT5SbDdEfaZDaqUf_Y22gqPEfo2oO-E2NLAEAhimyXWBQ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfBgON3SuaUDR5Gr-I6TEShRWPy3wr8IacvgMw9XmEM6iXO7Tvfl7OOnx8eKsytf0m9V5NgLSZicPPCUIE21W3rb2WPWZT5SbDdEfaZDaqUf_Y22gqPEfo2oO-E2NLAEAhimyXWBQ=w1000-h750-no",
+    "source_query": "Halal restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJq6pa-22ZwUcRemgFTPAVe_4",
+    "name": "L’Etna",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "L’Etna, Rue Haute Marcelle 23, 5000 Namur",
+    "street": "Rue Haute Marcelle 23",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.464475,
+    "longitude": 4.8641397,
+    "phone": "081 22 12 69",
+    "website": "http://restaurant-letna.com/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99Etna&query_place_id=ChIJq6pa-22ZwUcRemgFTPAVe_4",
+    "open_hours_json": {
+      "Monday": [
+        "11:30 am–3 pm",
+        "5:30–10 pm"
+      ],
+      "Tuesday": [
+        "11:30 am–3 pm",
+        "5:30–10 pm"
+      ],
+      "Wednesday": [
+        "11:30 am–3 pm",
+        "5:30–10 pm"
+      ],
+      "Thursday": [
+        "11:30 am–3 pm",
+        "5:30–10 pm"
+      ],
+      "Friday": [
+        "11:30 am–3 pm",
+        "5:30–11 pm"
+      ],
+      "Saturday": [
+        "11:30 am–11 pm"
+      ],
+      "Sunday": [
+        "12–10 pm"
+      ]
+    },
+    "review_count": 851,
+    "rating": 4.3,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLffSquLcmFApyo23g7jQdIu9eKQhtPmSiyulr2W1sgP4ZI7d-qkiINAH8Sk2tOVMRZ0T7EBxp7pgajojZqNlJtT9QFd5TjxrNcBMeFOXXgLBqq4NNNW5B0tsn3Go8rFF_dDkgeQoA=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLffSquLcmFApyo23g7jQdIu9eKQhtPmSiyulr2W1sgP4ZI7d-qkiINAH8Sk2tOVMRZ0T7EBxp7pgajojZqNlJtT9QFd5TjxrNcBMeFOXXgLBqq4NNNW5B0tsn3Go8rFF_dDkgeQoA=w1000-h750-no",
+    "source_query": "Halal restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ04JSaGyZwUcRbUNfGV8leAw",
+    "name": "MAGASIN ESDRAS",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "MAGASIN ESDRAS, Rue Rogier 15, 5000 Namur",
+    "street": "Rue Rogier 15",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.467786999999994,
+    "longitude": 4.8665562,
+    "phone": null,
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=MAGASIN%20ESDRAS&query_place_id=ChIJ04JSaGyZwUcRbUNfGV8leAw",
+    "open_hours_json": {
+      "Monday": [
+        "2–8 pm"
+      ],
+      "Tuesday": [
+        "9 am–5 pm"
+      ],
+      "Wednesday": [
+        "9 am–8 pm"
+      ],
+      "Thursday": [
+        "9 am–8 pm"
+      ],
+      "Friday": [
+        "9 am–7 pm"
+      ],
+      "Saturday": [
+        "9 am–7 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 6,
+    "rating": 4.7,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeoshVZJuidhMKVUN9DBRW4xoqt1_K32lwFTqOEtHZnwp-u1Len8t9Fpfl4vtDqgHI2SdIQEi92DxU1X_voSfA-f0r_xtpA3WA5L8QzTriT03vEmCprcnE9S6AikMjKBsqDLFPUybfZCAST=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeoshVZJuidhMKVUN9DBRW4xoqt1_K32lwFTqOEtHZnwp-u1Len8t9Fpfl4vtDqgHI2SdIQEi92DxU1X_voSfA-f0r_xtpA3WA5L8QzTriT03vEmCprcnE9S6AikMjKBsqDLFPUybfZCAST=w1000-h750-no",
+    "source_query": "Hypermarket in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ13wRgW6ZwUcR483Js-T8KB0",
+    "name": "Magasin Paysans-Artisans Namur",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Magasin Paysans-Artisans Namur, Rue des Carmes 42, 5000 Namur",
+    "street": "Rue des Carmes 42",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.466751099999996,
+    "longitude": 4.8640848,
+    "phone": "081 34 46 70",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Magasin%20Paysans-Artisans%20Namur&query_place_id=ChIJ13wRgW6ZwUcR483Js-T8KB0",
+    "open_hours_json": {
+      "Monday": [
+        "10 am–6:30 pm"
+      ],
+      "Tuesday": [
+        "10 am–6:30 pm"
+      ],
+      "Wednesday": [
+        "10 am–6:30 pm"
+      ],
+      "Thursday": [
+        "10 am–6:30 pm"
+      ],
+      "Friday": [
+        "10 am–6:30 pm"
+      ],
+      "Saturday": [
+        "9 am–6:30 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 149,
+    "rating": 4.6,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfmRWmxzYDbQKavWlie7UKDxWf0n1mVK4cx8F93Tq11IrsMY4QGj36hWzAa0wjMomnFSTMUzyxr76IMnIbr1vgHdjQWz_36SWxyjnI9ytDWj6H7Aby8WT27oj_gsFU9bQL2ew5cpw=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfmRWmxzYDbQKavWlie7UKDxWf0n1mVK4cx8F93Tq11IrsMY4QGj36hWzAa0wjMomnFSTMUzyxr76IMnIbr1vgHdjQWz_36SWxyjnI9ytDWj6H7Aby8WT27oj_gsFU9bQL2ew5cpw=w1000-h750-no",
+    "source_query": "Hypermarket in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ49nXpbyZwUcRf2sF1gTpG8c",
+    "name": "Makimono Namur",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Makimono Namur, Rue Saint-Loup 14, 5000 Namur",
+    "street": "Rue Saint-Loup 14",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.464323799999995,
+    "longitude": 4.8635252,
+    "phone": "0483 03 88 47",
+    "website": "http://www.makimono.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Makimono%20Namur&query_place_id=ChIJ49nXpbyZwUcRf2sF1gTpG8c",
+    "open_hours_json": {
+      "Monday": [
+        "12–2:30 pm",
+        "6–10 pm"
+      ],
+      "Tuesday": [
+        "12–2:30 pm",
+        "6–10 pm"
+      ],
+      "Wednesday": [
+        "12–2:30 pm",
+        "6–10 pm"
+      ],
+      "Thursday": [
+        "12–2:30 pm",
+        "6–10 pm"
+      ],
+      "Friday": [
+        "12–2:30 pm",
+        "6–10 pm"
+      ],
+      "Saturday": [
+        "12–2:30 pm",
+        "6–10 pm"
+      ],
+      "Sunday": [
+        "6–10 pm"
+      ]
+    },
+    "review_count": 533,
+    "rating": 4.6,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGIawcWNID2wqjRiBQhiNo1rY5zN-_QfU0O51kwMKDYYap-e4fE64GoNAmQe1Hr2eKqLQnaKoZTA-6krRhaBMU0niJvvkFhM_4iAoUo3WelHejcIiPrz2fiT7hip2RcLhX8T8=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGIawcWNID2wqjRiBQhiNo1rY5zN-_QfU0O51kwMKDYYap-e4fE64GoNAmQe1Hr2eKqLQnaKoZTA-6krRhaBMU0niJvvkFhM_4iAoUo3WelHejcIiPrz2fiT7hip2RcLhX8T8=w1000-h750-no",
+    "source_query": "Halal restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ87liXHKZwUcRo1VjRk3RBFY",
+    "name": "Manolo Madrid",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Manolo Madrid, Rue des Brasseurs 50, 5000 Namur",
+    "street": "Rue des Brasseurs 50",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4622306,
+    "longitude": 4.866124999999999,
+    "phone": "081 26 25 22",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Manolo%20Madrid&query_place_id=ChIJ87liXHKZwUcRo1VjRk3RBFY",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "6–10 pm"
+      ],
+      "Wednesday": [
+        "6–10 pm"
+      ],
+      "Thursday": [
+        "6–10 pm"
+      ],
+      "Friday": [
+        "6–10 pm"
+      ],
+      "Saturday": [
+        "6–10 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 227,
+    "rating": 4.6,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfvG9mmU6dc81nHCosqxJcsB6zdyhhmv55raH_Q6sR56w12DHupvBbPzhd_T3D6eJLJqcFA5VuoALz-TcN1eFy65vJaXi52rKK-d13fsrmTL8ii-O3B17Di20iiLkbwTWe0g1bv2Q=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfvG9mmU6dc81nHCosqxJcsB6zdyhhmv55raH_Q6sR56w12DHupvBbPzhd_T3D6eJLJqcFA5VuoALz-TcN1eFy65vJaXi52rKK-d13fsrmTL8ii-O3B17Di20iiLkbwTWe0g1bv2Q=w1000-h750-no",
+    "source_query": "Moroccan restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJbTLIQAuZwUcRnINtoqirMdQ",
+    "name": "Marché Kosova",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Marché Kosova, Av. du Bourgmestre Jean Materne 88, 5100 Namur",
+    "street": "Av. du Bourgmestre Jean Materne 88",
+    "postal_code": "5100",
+    "region": null,
+    "latitude": 50.4572386,
+    "longitude": 4.8700167,
+    "phone": "0466 39 38 36",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=March%C3%A9%20Kosova&query_place_id=ChIJbTLIQAuZwUcRnINtoqirMdQ",
+    "open_hours_json": {
+      "Monday": [
+        "10 am–6 pm"
+      ],
+      "Tuesday": [
+        "Closed"
+      ],
+      "Wednesday": [
+        "10 am–6 pm"
+      ],
+      "Thursday": [
+        "10 am–6 pm"
+      ],
+      "Friday": [
+        "10 am–6 pm"
+      ],
+      "Saturday": [
+        "10 am–6 pm"
+      ],
+      "Sunday": [
+        "10 am–6 pm"
+      ]
+    },
+    "review_count": 13,
+    "rating": 4.6,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfRZje6QDnMHBY1lWHJnWZpzXz_-lDwkTE1N7XhKgJJWOmuI9C2Ar71Mc90xacysl5EX8kjqjJwEhID4XxFqbRLVEALaokW-bxC9x596DouQTPKc6fmUPyYNgvB8Zzp-wSoD-a1=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfRZje6QDnMHBY1lWHJnWZpzXz_-lDwkTE1N7XhKgJJWOmuI9C2Ar71Mc90xacysl5EX8kjqjJwEhID4XxFqbRLVEALaokW-bxC9x596DouQTPKc6fmUPyYNgvB8Zzp-wSoD-a1=w1000-h750-no",
+    "source_query": "Hypermarket in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJJ2lb-VOYwUcRsi1KGOVvr7s",
+    "name": "Medi-Market Erpent",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Medi-Market Erpent, Chau. de Marche 464, 5101 Namur",
+    "street": "Chau. de Marche 464",
+    "postal_code": "5101",
+    "region": null,
+    "latitude": 50.446526299999995,
+    "longitude": 4.8973892999999995,
+    "phone": "081 20 86 00",
+    "website": "https://stores.medi-market.be/fr/parapharmacie-medi-market-erpent",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Medi-Market%20Erpent&query_place_id=ChIJJ2lb-VOYwUcRsi1KGOVvr7s",
+    "open_hours_json": {
+      "Monday": [
+        "8:30 am–6:30 pm"
+      ],
+      "Tuesday": [
+        "8:30 am–6:30 pm"
+      ],
+      "Wednesday": [
+        "8:30 am–6:30 pm"
+      ],
+      "Thursday": [
+        "8:30 am–6:30 pm"
+      ],
+      "Friday": [
+        "8:30 am–6:30 pm"
+      ],
+      "Saturday": [
+        "8:30 am–6:30 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 370,
+    "rating": 4.6,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_Ig-ANmgyJgSKuKUNWSMB-OWyaICdupPOVOWYQA3VKceeglOvAXyFcrD3EEgC-U0-69oe7M6Pv-R41_e8tk0IiwJBOjr80esbuQL_elBldoI51SXM5OjPWs0zM6PnUM_e5W5TXN3mFAk=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_Ig-ANmgyJgSKuKUNWSMB-OWyaICdupPOVOWYQA3VKceeglOvAXyFcrD3EEgC-U0-69oe7M6Pv-R41_e8tk0IiwJBOjr80esbuQL_elBldoI51SXM5OjPWs0zM6PnUM_e5W5TXN3mFAk=w1000-h750-no",
+    "source_query": "Pharmacy in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJo6zsRSmZwUcRZSAUCccTTiM",
+    "name": "Mini Mix Namur",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Mini Mix Namur, Rue de Fernelmont 1, 5020 Namur",
+    "street": "Rue de Fernelmont 1",
+    "postal_code": "5020",
+    "region": null,
+    "latitude": 50.4877021,
+    "longitude": 4.893305499999999,
+    "phone": "081 21 14 06",
+    "website": "https://www.facebook.com/minimix.namur/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mini%20Mix%20Namur&query_place_id=ChIJo6zsRSmZwUcRZSAUCccTTiM",
+    "open_hours_json": {
+      "Monday": [
+        "9 am–7 pm"
+      ],
+      "Tuesday": [
+        "9 am–7 pm"
+      ],
+      "Wednesday": [
+        "9 am–7 pm"
+      ],
+      "Thursday": [
+        "9 am–7 pm"
+      ],
+      "Friday": [
+        "9 am–7 pm"
+      ],
+      "Saturday": [
+        "9 am–7 pm"
+      ],
+      "Sunday": [
+        "10 am–6 pm"
+      ]
+    },
+    "review_count": 229,
+    "rating": 4.4,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf1Zb3Aywmtrc2y8DkpLidtty-c3R797FncX5z1CT2MDZO2kLDsXkboaKet6lWJA9DBMcAKSImiGgfHT9a-Yd1rTVSJ121dV1JwADqfEZ02oZyZT8DBXnrHO1Y8K9y0OpwqzMRf=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf1Zb3Aywmtrc2y8DkpLidtty-c3R797FncX5z1CT2MDZO2kLDsXkboaKet6lWJA9DBMcAKSImiGgfHT9a-Yd1rTVSJ121dV1JwADqfEZ02oZyZT8DBXnrHO1Y8K9y0OpwqzMRf=w1000-h750-no",
+    "source_query": "Hypermarket in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJHQS2bXKZwUcRUV6Kr2yOqEc",
+    "name": "Mykonos Restaurant",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Mykonos Restaurant, Rue de la Halle 8, 5000 Namur",
+    "street": "Rue de la Halle 8",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4628696,
+    "longitude": 4.865463,
+    "phone": "081 23 19 18",
+    "website": "http://www.lemyconos.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mykonos%20Restaurant&query_place_id=ChIJHQS2bXKZwUcRUV6Kr2yOqEc",
+    "open_hours_json": {
+      "Monday": [
+        "12–2:30 pm",
+        "6–10 pm"
+      ],
+      "Tuesday": [
+        "12–2:30 pm",
+        "6–10 pm"
+      ],
+      "Wednesday": [
+        "Closed"
+      ],
+      "Thursday": [
+        "6–10 pm"
+      ],
+      "Friday": [
+        "12–2:30 pm",
+        "6–10:30 pm"
+      ],
+      "Saturday": [
+        "12–2:30 pm",
+        "6–10:30 pm"
+      ],
+      "Sunday": [
+        "12–2:30 pm",
+        "6–10 pm"
+      ]
+    },
+    "review_count": 1531,
+    "rating": 4.3,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQ8niYxe0G2v85WOy_R3G4eb5abeSiCgY-5XURy8kI5GclZhEIu_29J1hBFpg2QQersSWqSsLdGoEmlZt3kUIlZY7_L7T_GvsewGf1lyVf0muyujvEEDkXTaW5yrk6mD_vPTIS=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQ8niYxe0G2v85WOy_R3G4eb5abeSiCgY-5XURy8kI5GclZhEIu_29J1hBFpg2QQersSWqSsLdGoEmlZt3kUIlZY7_L7T_GvsewGf1lyVf0muyujvEEDkXTaW5yrk6mD_vPTIS=w1000-h750-no",
+    "source_query": "Moroccan restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJi11UCwCZwUcRfxwOB804DxM",
+    "name": "NIGHT OWL NIGHT SHOP",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "NIGHT OWL NIGHT SHOP, Rue de Fer 61, 5000 Namur",
+    "street": "Rue de Fer 61",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.466110799999996,
+    "longitude": 4.8652666,
+    "phone": "0466 41 31 60",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=NIGHT%20OWL%20NIGHT%20SHOP&query_place_id=ChIJi11UCwCZwUcRfxwOB804DxM",
+    "open_hours_json": {
+      "Monday": [
+        "10 am–2 am"
+      ],
+      "Tuesday": [
+        "10 am–2 am"
+      ],
+      "Wednesday": [
+        "10 am–2 am"
+      ],
+      "Thursday": [
+        "10 am–2 am"
+      ],
+      "Friday": [
+        "10 am–3 am"
+      ],
+      "Saturday": [
+        "10 am–3 am"
+      ],
+      "Sunday": [
+        "12 pm–3 am"
+      ]
+    },
+    "review_count": 6,
+    "rating": 5.0,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdWfd-y_eM2bP-J0aUs0fZr-N3n7MWR2pxQ6NKJbmEt2zigfxRTmHMylI6rLQc7voB2Z3onJFC2h9v9aFBuGxMMEwkgwutfrDTOo1gaNaBrm4uGxpG9rSkfQXzjn9ssSykiL8iabnswOpo6=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdWfd-y_eM2bP-J0aUs0fZr-N3n7MWR2pxQ6NKJbmEt2zigfxRTmHMylI6rLQc7voB2Z3onJFC2h9v9aFBuGxMMEwkgwutfrDTOo1gaNaBrm4uGxpG9rSkfQXzjn9ssSykiL8iabnswOpo6=w1000-h750-no",
+    "source_query": "Hypermarket in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJqZZdieyZwUcRENWoIGbnKzE",
+    "name": "Nord du Liban",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Nord du Liban, Place d'Armes 16, 5000 Namur",
+    "street": "Place d'Armes 16",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.463393599999996,
+    "longitude": 4.8677604,
+    "phone": "081 30 64 44",
+    "website": "https://www.facebook.com/people/Nord-du-Liban/61555987261578/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Nord%20du%20Liban&query_place_id=ChIJqZZdieyZwUcRENWoIGbnKzE",
+    "open_hours_json": {
+      "Monday": [
+        "12–3 pm",
+        "6–10 pm"
+      ],
+      "Tuesday": [
+        "12–3 pm",
+        "6–10 pm"
+      ],
+      "Wednesday": [
+        "12–3 pm",
+        "6–10 pm"
+      ],
+      "Thursday": [
+        "12–3 pm",
+        "6–10 pm"
+      ],
+      "Friday": [
+        "12–3 pm",
+        "6–10 pm"
+      ],
+      "Saturday": [
+        "12–3 pm",
+        "6–10 pm"
+      ],
+      "Sunday": [
+        "12–3 pm",
+        "6–10 pm"
+      ]
+    },
+    "review_count": 330,
+    "rating": 4.7,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeiXHuxLjchfuO_BxQZ92KG5tkjTgkdE1EEMwuD7dY3CvqlHZB7zdj6sDCA3r5f9tYZf0hJhAw_Txdrivqu_9_YnnhYNWvgpKwjHAQP_rL6lVZph2oCXgS_nS6zNmo-jcKKow_QUofR9zKc=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeiXHuxLjchfuO_BxQZ92KG5tkjTgkdE1EEMwuD7dY3CvqlHZB7zdj6sDCA3r5f9tYZf0hJhAw_Txdrivqu_9_YnnhYNWvgpKwjHAQP_rL6lVZph2oCXgS_nS6zNmo-jcKKow_QUofR9zKc=w1000-h750-no",
+    "source_query": "Moroccan restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJp08l2W6ZwUcRae5vNrniTOk",
+    "name": "O'Tacos Namur",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "O'Tacos Namur, Pl. de la Station 24, 5000 Namur",
+    "street": "Pl. de la Station 24",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.468250999999995,
+    "longitude": 4.861603,
+    "phone": null,
+    "website": "https://restaurants.o-tacos.com/belgium/region-wallonne/namur/namur/namur-gare?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=O%27Tacos%20Namur&query_place_id=ChIJp08l2W6ZwUcRae5vNrniTOk",
+    "open_hours_json": {
+      "Monday": [
+        "11 am–10 pm"
+      ],
+      "Tuesday": [
+        "11 am–10 pm"
+      ],
+      "Wednesday": [
+        "11 am–10 pm"
+      ],
+      "Thursday": [
+        "11 am–10 pm"
+      ],
+      "Friday": [
+        "11 am–11 pm"
+      ],
+      "Saturday": [
+        "11 am–11 pm"
+      ],
+      "Sunday": [
+        "12–10 pm"
+      ]
+    },
+    "review_count": 1560,
+    "rating": 3.7,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdB6yZpZE6MHULrPwj0Ol9Im5U3LOBrQPgfLFHJ3LrasaG_rObsVE30oBeR4yoVc-raeXctmTSgN7LXkTXgrhln-rXK9qpYgzA-h3BjfvtsG5M6jCHvER0o7tSB9rs0i50gAL2C=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdB6yZpZE6MHULrPwj0Ol9Im5U3LOBrQPgfLFHJ3LrasaG_rObsVE30oBeR4yoVc-raeXctmTSgN7LXkTXgrhln-rXK9qpYgzA-h3BjfvtsG5M6jCHvER0o7tSB9rs0i50gAL2C=w1000-h750-no",
+    "source_query": "Halal restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
     "verification_status": "VERIFIED",
-    "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
+    "verification_evidence": "Explicit Halal keyword indicators in listing metadata"
+  },
+  {
+    "place_id": "ChIJBRsK6QyZwUcRdTMhHmFS32M",
+    "name": "O'Tacos Namur 2",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "O'Tacos Namur 2, Rue de Fer 90, 5000 Namur",
+    "street": "Rue de Fer 90",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.467738999999995,
+    "longitude": 4.8655333,
+    "phone": null,
+    "website": "https://o-tacos.com/be",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=O%27Tacos%20Namur%202&query_place_id=ChIJBRsK6QyZwUcRdTMhHmFS32M",
+    "open_hours_json": {
+      "Monday": [
+        "11 am–10 pm"
+      ],
+      "Tuesday": [
+        "11 am–10 pm"
+      ],
+      "Wednesday": [
+        "11 am–10 pm"
+      ],
+      "Thursday": [
+        "11 am–10 pm"
+      ],
+      "Friday": [
+        "11 am–10 pm"
+      ],
+      "Saturday": [
+        "11 am–10 pm"
+      ],
+      "Sunday": [
+        "11 am–10 pm"
+      ]
+    },
+    "review_count": 316,
+    "rating": 3.2,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjRE4gOQznuC9R48MHHGzw6L0tWyXdxmDO-pkk9agMFTTtYXeTUUzlXiux6iQ1WDmaOrjZdntkW1qQ8irjk2SirHsGqPcl2aA2sunKH3SPcGL774OyeNkZLlj-_s6QHStHOS2eZA=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjRE4gOQznuC9R48MHHGzw6L0tWyXdxmDO-pkk9agMFTTtYXeTUUzlXiux6iQ1WDmaOrjZdntkW1qQ8irjk2SirHsGqPcl2aA2sunKH3SPcGL774OyeNkZLlj-_s6QHStHOS2eZA=w1000-h750-no",
+    "source_query": "Halal restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJa8Wlb3KZwUcRg5g9ZjEZv7M",
+    "name": "Ogawa",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Ogawa, Rue des Fripiers 5, 5000 Namur",
+    "street": "Rue des Fripiers 5",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4630236,
+    "longitude": 4.865778499999999,
+    "phone": "081 26 03 88",
+    "website": "https://www.ogawaonline.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ogawa&query_place_id=ChIJa8Wlb3KZwUcRg5g9ZjEZv7M",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "12–2 pm",
+        "6–10 pm"
+      ],
+      "Wednesday": [
+        "12–2 pm",
+        "6–10 pm"
+      ],
+      "Thursday": [
+        "12–2 pm",
+        "6–10 pm"
+      ],
+      "Friday": [
+        "12–2 pm",
+        "6–10 pm"
+      ],
+      "Saturday": [
+        "12–2 pm",
+        "6–10 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 504,
+    "rating": 4.5,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3n-rfdsajcWFc2Wm0TRPCeIRiHM7UoHYTa01TxdLaPpJOU-OKh6g_l5TTY8ucWWLUuRmShAaqqPJvly9OS7jbyj7tHy9ilFiEFbh2H_MBnJ4Ju5e4Az-ww3vv2uDp6V3hFKPowA=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3n-rfdsajcWFc2Wm0TRPCeIRiHM7UoHYTa01TxdLaPpJOU-OKh6g_l5TTY8ucWWLUuRmShAaqqPJvly9OS7jbyj7tHy9ilFiEFbh2H_MBnJ4Ju5e4Az-ww3vv2uDp6V3hFKPowA=w1000-h750-no",
+    "source_query": "Fish restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJjyQBf26ZwUcRm-WS8SoOTMM",
+    "name": "Oly’s",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Oly’s, Rue des Carmes 34, 5000 Namur",
+    "street": "Rue des Carmes 34",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4663031,
+    "longitude": 4.8639708,
+    "phone": null,
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Oly%E2%80%99s&query_place_id=ChIJjyQBf26ZwUcRm-WS8SoOTMM",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLftwOWfF20kmYeSuzqkvuvT-zKW_sOJivYi44tpdRi-DQZWhc6Shv1Onbhfbe4Afyo9atMHrL-z2BGWCddca62Xa60ZAcLOJCs9msazAfgF7zNX5S8MKglQ2y0Juf5Zvo_CLcgG=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLftwOWfF20kmYeSuzqkvuvT-zKW_sOJivYi44tpdRi-DQZWhc6Shv1Onbhfbe4Afyo9atMHrL-z2BGWCddca62Xa60ZAcLOJCs9msazAfgF7zNX5S8MKglQ2y0Juf5Zvo_CLcgG=w1000-h750-no",
+    "rating": 4.9,
+    "review_count": 99,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJo3gttt-bwUcR6r8ljj49_RE",
+    "name": "On S'en Fish",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "On S'en Fish, Av. Joseph Abras 113, 5001 Namur",
+    "street": "Av. Joseph Abras 113",
+    "postal_code": "5001",
+    "region": null,
+    "latitude": 50.472461599999995,
+    "longitude": 4.822805799999999,
+    "phone": "081 60 11 14",
+    "website": "https://www.facebook.com/On-sen-fish-100890865832871/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=On%20S%27en%20Fish&query_place_id=ChIJo3gttt-bwUcR6r8ljj49_RE",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "Closed"
+      ],
+      "Wednesday": [
+        "10 am–6 pm"
+      ],
+      "Thursday": [
+        "10 am–6 pm"
+      ],
+      "Friday": [
+        "10 am–7 pm"
+      ],
+      "Saturday": [
+        "10 am–5 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 109,
+    "rating": 4.8,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfwh-gazly3CZIukrQe_68ggx8SlX0w11b3lKtsxeL-gBLnu5czUNcFdJ2QN4jRF9NLKEQA7bOiF5aMVICGoblroGLsCHUaD-oALTF2jjBaxdfyWJhz5I608osznb_mheMgnGY=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfwh-gazly3CZIukrQe_68ggx8SlX0w11b3lKtsxeL-gBLnu5czUNcFdJ2QN4jRF9NLKEQA7bOiF5aMVICGoblroGLsCHUaD-oALTF2jjBaxdfyWJhz5I608osznb_mheMgnGY=w1000-h750-no",
+    "source_query": "Fish restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJNfkQrVeZwUcRa1ZbBgAWxN4",
+    "name": "PALM BEACH Namur",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "PALM BEACH Namur, Av. du Bourgmestre Jean Materne 41, 5100 Namur",
+    "street": "Av. du Bourgmestre Jean Materne 41",
+    "postal_code": "5100",
+    "region": null,
+    "latitude": 50.4579793,
+    "longitude": 4.868513699999999,
+    "phone": "081 58 08 70",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=PALM%20BEACH%20Namur&query_place_id=ChIJNfkQrVeZwUcRa1ZbBgAWxN4",
+    "open_hours_json": {
+      "Monday": [
+        "11:30 am–2 pm",
+        "6 pm–12 am"
+      ],
+      "Tuesday": [
+        "11:30 am–2 pm",
+        "6 pm–12 am"
+      ],
+      "Wednesday": [
+        "11:30 am–2 pm",
+        "6 pm–12 am"
+      ],
+      "Thursday": [
+        "11:30 am–2 pm",
+        "6 pm–12 am"
+      ],
+      "Friday": [
+        "11:30 am–2 pm",
+        "6 pm–2 am"
+      ],
+      "Saturday": [
+        "6 pm–2 am"
+      ],
+      "Sunday": [
+        "6 pm–12 am"
+      ]
+    },
+    "review_count": 96,
+    "rating": 4.9,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWTMIgm924HwaSQfA6R2TnzbAVs75v764e9c4k_IbjA0wlJWVIJiMKGr-iIQMFZagRDM7_v38F-KLPAz0dqQxIGUih_4XVbGjbmv8wUYh-PfcQ5RkIrcNIgtrzDUKPXa9haG3vkWaiKAOV=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWTMIgm924HwaSQfA6R2TnzbAVs75v764e9c4k_IbjA0wlJWVIJiMKGr-iIQMFZagRDM7_v38F-KLPAz0dqQxIGUih_4XVbGjbmv8wUYh-PfcQ5RkIrcNIgtrzDUKPXa9haG3vkWaiKAOV=w1000-h750-no",
+    "source_query": "Fish restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ8wyuAgCZwUcRo_zhx33q5Rs",
+    "name": "Parc Express. Chez Alam",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Parc Express. Chez Alam, Rue Borgnet 7, 5000 Namur",
+    "street": "Rue Borgnet 7",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.468078999999996,
+    "longitude": 4.8662358999999995,
+    "phone": "0493 98 06 23",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Parc%20Express.%20Chez%20Alam&query_place_id=ChIJ8wyuAgCZwUcRo_zhx33q5Rs",
+    "open_hours_json": {
+      "Monday": [
+        "10 am–10 pm"
+      ],
+      "Tuesday": [
+        "10 am–10 pm"
+      ],
+      "Wednesday": [
+        "10 am–10 pm"
+      ],
+      "Thursday": [
+        "10 am–10 pm"
+      ],
+      "Friday": [
+        "10 am–10 pm"
+      ],
+      "Saturday": [
+        "10 am–10 pm"
+      ],
+      "Sunday": [
+        "10 am–10 pm"
+      ]
+    },
+    "review_count": 2,
+    "rating": 3.0,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXAVT_WpWdpioKrl15byc56_KiGknMYjjJcJHIEwtK64HMV3L4zJQAYwic2bAqIByKudc584ZTLyiLaWKDoLX_1LLqkHxEZS_YIHCGjrDYDLR3wGcTov2A2uyMJAUqS-Vz8Mpp_2UCohw=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXAVT_WpWdpioKrl15byc56_KiGknMYjjJcJHIEwtK64HMV3L4zJQAYwic2bAqIByKudc584ZTLyiLaWKDoLX_1LLqkHxEZS_YIHCGjrDYDLR3wGcTov2A2uyMJAUqS-Vz8Mpp_2UCohw=w1000-h750-no",
+    "source_query": "Hypermarket in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJp5m_PSCZwUcR97zOexS4ln0",
+    "name": "Point de R'Aliment Paysans-Artisans La Plante",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Point de R'Aliment Paysans-Artisans La Plante, Chau. de Dinant 314, 5000 Namur",
+    "street": "Chau. de Dinant 314",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4420764,
+    "longitude": 4.8571414,
+    "phone": "081 34 61 26",
+    "website": "https://paysans-artisans.be/la-vente-en-ligne/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Point%20de%20R%27Aliment%20Paysans-Artisans%20La%20Plante&query_place_id=ChIJp5m_PSCZwUcR97zOexS4ln0",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "Closed"
+      ],
+      "Wednesday": [
+        "Closed"
+      ],
+      "Thursday": [
+        "5:30–6:30 pm"
+      ],
+      "Friday": [
+        "Closed"
+      ],
+      "Saturday": [
+        "Closed"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 0,
+    "rating": null,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe5gaSdGHUtKx33m7ddZMP0xx8tDZS_zR9I5BST7c4zwFSKFw9E2TuKwZ1LujPC3BMNRVDHDIXJakXK2D7amYizhsviax4Jj1u9CPdWT2tkNzGnpmeLHLQWCvZuOw_2GR13g-pjOerYk-w=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe5gaSdGHUtKx33m7ddZMP0xx8tDZS_zR9I5BST7c4zwFSKFw9E2TuKwZ1LujPC3BMNRVDHDIXJakXK2D7amYizhsviax4Jj1u9CPdWT2tkNzGnpmeLHLQWCvZuOw_2GR13g-pjOerYk-w=w1000-h750-no",
+    "source_query": "Hypermarket in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJOUaKTHmZwUcR2JUzzIHnIyA",
+    "name": "Poké House Namur",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Poké House Namur, Rue de Fer 74, 5000 Namur",
+    "street": "Rue de Fer 74",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4673674,
+    "longitude": 4.8656825,
+    "phone": "081 85 98 69",
+    "website": "https://pokehouse.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pok%C3%A9%20House%20Namur&query_place_id=ChIJOUaKTHmZwUcR2JUzzIHnIyA",
+    "open_hours_json": {
+      "Monday": [
+        "11:30 am–8 pm"
+      ],
+      "Tuesday": [
+        "11:30 am–8 pm"
+      ],
+      "Wednesday": [
+        "11:30 am–8 pm"
+      ],
+      "Thursday": [
+        "11:30 am–8 pm"
+      ],
+      "Friday": [
+        "11:30 am–8 pm"
+      ],
+      "Saturday": [
+        "12–8 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 199,
+    "rating": 3.9,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsWRZN5C0-uqVVSa2YCEmD-52yWfIj1lo6qtQOhlUdFQjLFmeoHAfda7SShKrwVSMv0ogwXTkk2JNy4Ib8Pz4QHAovKLEbvVZ5T3GOKsOAX1DOTwi59_ouCxH_AIXv_Q8CRTfeMw=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsWRZN5C0-uqVVSa2YCEmD-52yWfIj1lo6qtQOhlUdFQjLFmeoHAfda7SShKrwVSMv0ogwXTkk2JNy4Ib8Pz4QHAovKLEbvVZ5T3GOKsOAX1DOTwi59_ouCxH_AIXv_Q8CRTfeMw=w1000-h750-no",
+    "source_query": "Halal restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJLX7pBguZwUcRIbAFijvPSBY",
+    "name": "Quanta",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Quanta, Av du Bourg Jean Materne 105, 5100 Namur",
+    "street": "Av du Bourg Jean Materne 105",
+    "postal_code": "5100",
+    "region": null,
+    "latitude": 50.4567,
+    "longitude": 4.8711899999999995,
+    "phone": "081 30 16 88",
+    "website": "https://www.pagesdor.be/entreprise/Namur/L2530561/QUANTA/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Quanta&query_place_id=ChIJLX7pBguZwUcRIbAFijvPSBY",
+    "open_hours_json": {
+      "Monday": [
+        "9 am–7 pm"
+      ],
+      "Tuesday": [
+        "9 am–7 pm"
+      ],
+      "Wednesday": [
+        "9 am–7 pm"
+      ],
+      "Thursday": [
+        "9 am–7 pm"
+      ],
+      "Friday": [
+        "9 am–7 pm"
+      ],
+      "Saturday": [
+        "9 am–7 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 1,
+    "rating": 3.0,
+    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=3vt44Lj_DD7vUuP5HcShtA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=276.10706&pitch=0&thumbfov=w1000-h750-no",
+    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=3vt44Lj_DD7vUuP5HcShtA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=276.10706&pitch=0&thumbfov=w1000-h750-no",
+    "source_query": "Hypermarket in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ4apRz2WZwUcRDHFR9qJdqEQ",
+    "name": "Restaurant Algérien \"Le Mechoui\"",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Restaurant Algérien \"Le Mechoui\", Av. des Combattants 17, 5000 Namur",
+    "street": "Av. des Combattants 17",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.468429699999994,
+    "longitude": 4.8557559999999995,
+    "phone": "081 73 96 06",
+    "website": "https://www.le-mechoui.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Alg%C3%A9rien%20%22Le%20Mechoui%22&query_place_id=ChIJ4apRz2WZwUcRDHFR9qJdqEQ",
+    "open_hours_json": null,
+    "review_count": 162,
+    "rating": 4.0,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-dfi1jQUz-4GumHeiBYuArMwjRkuTvfbZtADr89kHn2KV2Gb-ovKFusbhXTVXWV7PK31aBhm91eE2HRe0en5nmjxK2VrBEGspnh31RzGro1A5kZke2wtnnOaYTrhO4VpXYNVt=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-dfi1jQUz-4GumHeiBYuArMwjRkuTvfbZtADr89kHn2KV2Gb-ovKFusbhXTVXWV7PK31aBhm91eE2HRe0en5nmjxK2VrBEGspnh31RzGro1A5kZke2wtnnOaYTrhO4VpXYNVt=w1000-h750-no",
+    "source_query": "Moroccan restaurant in Wavreille, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJI8OmK3iZwUcRymWRfzYikT8",
+    "name": "Restaurant Equilibrio",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Restaurant Equilibrio, Rue du Collège 3, 5000 Namur",
+    "street": "Rue du Collège 3",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4636499,
+    "longitude": 4.8637092,
+    "phone": "0493 55 77 27",
+    "website": "https://equilibrioevents.com/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Equilibrio&query_place_id=ChIJI8OmK3iZwUcRymWRfzYikT8",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "6:30–9 pm"
+      ],
+      "Wednesday": [
+        "11:30 am–2:30 pm",
+        "6:30–9 pm"
+      ],
+      "Thursday": [
+        "11:30 am–2:30 pm",
+        "6:30–9:30 pm"
+      ],
+      "Friday": [
+        "11:30 am–3 pm",
+        "6:30–9:30 pm"
+      ],
+      "Saturday": [
+        "11:30 am–3 pm",
+        "6:30–9:30 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 362,
+    "rating": 4.8,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcy4qD2pW0su_dBiGja2RQGvRuKqYhP3Hz6YeKgSL6VKz3qYslEVvCRti4zvdZyTzwov-02gCv1bDWPzliJWwv2vct_V30TpOFzcG7BxjfMGA_lcMnAvPXqYqeAY42cf3RHts3U=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcy4qD2pW0su_dBiGja2RQGvRuKqYhP3Hz6YeKgSL6VKz3qYslEVvCRti4zvdZyTzwov-02gCv1bDWPzliJWwv2vct_V30TpOFzcG7BxjfMGA_lcMnAvPXqYqeAY42cf3RHts3U=w1000-h750-no",
+    "source_query": "Fish restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJkdw88WyZwUcRUiTB3HKR-KI",
+    "name": "Royal Pharmaceutical Union of the Province Namur",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Royal Pharmaceutical Union of the Province Namur, Rue des Dames Blanches 1, 5000 Namur",
+    "street": "Rue des Dames Blanches 1",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4669733,
+    "longitude": 4.868557399999999,
+    "phone": "081 25 14 10",
+    "website": "https://www.apnl.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Royal%20Pharmaceutical%20Union%20of%20the%20Province%20Namur&query_place_id=ChIJkdw88WyZwUcRUiTB3HKR-KI",
+    "open_hours_json": null,
+    "review_count": 2,
+    "rating": 4.0,
+    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=i-_O0BRA_rQ1srW84QtCLA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=189.63629&pitch=0&thumbfov=w1000-h750-no",
+    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=i-_O0BRA_rQ1srW84QtCLA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=189.63629&pitch=0&thumbfov=w1000-h750-no",
+    "source_query": "Pharmacy in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJMVbvX1uZwUcRbT1Tu7-cZYA",
+    "name": "SAMET 63",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "SAMET 63, Av. des Combattants 5, 5000 Namur",
+    "street": "Av. des Combattants 5",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4681171,
+    "longitude": 4.856733,
+    "phone": "0470 81 07 56",
+    "website": "https://namur-night-light.lovable.app/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SAMET%2063&query_place_id=ChIJMVbvX1uZwUcRbT1Tu7-cZYA",
+    "open_hours_json": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "12–5:30 am",
+        "10 am–5:30 am"
+      ],
+      "Wednesday": [
+        "10 am–5:30 am"
+      ],
+      "Thursday": [
+        "10 am–5:30 am"
+      ],
+      "Friday": [
+        "10 am–5:30 am"
+      ],
+      "Saturday": [
+        "10 am–7:30 am"
+      ],
+      "Sunday": [
+        "10 am–12 am"
+      ]
+    },
+    "review_count": 88,
+    "rating": 5.0,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd5sr6G9HkgpF2LtIRPsSwnsbwy74fj30JGKf-IhVPgdTAE_SV7I3Un2s4nFp2L7ErBXloPAQnPyosergxCjoVnkjiX0_ynYZGAYkEU1-Ybp0zdnYvkICHXaRYRW_h-NOCT8b07ocvscEOw=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd5sr6G9HkgpF2LtIRPsSwnsbwy74fj30JGKf-IhVPgdTAE_SV7I3Un2s4nFp2L7ErBXloPAQnPyosergxCjoVnkjiX0_ynYZGAYkEU1-Ybp0zdnYvkICHXaRYRW_h-NOCT8b07ocvscEOw=w1000-h750-no",
+    "source_query": "Hypermarket in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJYwmjqT-ZwUcR73kUG4QOWCE",
+    "name": "SEVENDAY",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "SEVENDAY, Av. des Combattants 8, 5000 Namur",
+    "street": "Av. des Combattants 8",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.468151299999995,
+    "longitude": 4.8564869999999996,
+    "phone": null,
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SEVENDAY&query_place_id=ChIJYwmjqT-ZwUcR73kUG4QOWCE",
+    "open_hours_json": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "review_count": 143,
+    "rating": 4.9,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe5MLXe6OKVd2OXuntxBwlsRt_ZxttNXhvKYusrXJKxnblo_7dGyTf3hMphjoPTHeObbMCmWrVVcpldgFhl3wFrHtoMO9TRJqouSASL90Hy8WO-lEPjtIw8r3SZcJIidtQxcNTY=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe5MLXe6OKVd2OXuntxBwlsRt_ZxttNXhvKYusrXJKxnblo_7dGyTf3hMphjoPTHeObbMCmWrVVcpldgFhl3wFrHtoMO9TRJqouSASL90Hy8WO-lEPjtIw8r3SZcJIidtQxcNTY=w1000-h750-no",
+    "source_query": "Hypermarket in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJhdSdYBKZwUcR_VL0OEMctkU",
+    "name": "SPAR Express Namur",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "SPAR Express Namur, Rue St Nicolas 64, 5000 Namur",
+    "street": "Rue St Nicolas 64",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4647571,
+    "longitude": 4.873641699999999,
+    "phone": "081 22 61 79",
+    "website": "https://www.spar.be/winkels/spar-express-namen",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SPAR%20Express%20Namur&query_place_id=ChIJhdSdYBKZwUcR_VL0OEMctkU",
+    "open_hours_json": {
+      "Monday": [
+        "7:30 am–7 pm"
+      ],
+      "Tuesday": [
+        "7:30 am–7 pm"
+      ],
+      "Wednesday": [
+        "7:30 am–7 pm"
+      ],
+      "Thursday": [
+        "7:30 am–7 pm"
+      ],
+      "Friday": [
+        "7:30 am–7 pm"
+      ],
+      "Saturday": [
+        "7:30 am–7 pm"
+      ],
+      "Sunday": [
+        "7:30 am–7 pm"
+      ]
+    },
+    "review_count": 85,
+    "rating": 3.8,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf7rXBNwkKr5BeOYHPfX9MDpK53zXt8YpEaeLkd50fK6HWJFqHvD2L8zKDqPwkrlUdrVvwS0hIt2Msh69SE7QLEVfDc00ZGshQo_SwmGhjNefC3_nYp43i7rWsIZMEg5xd_mJaAeF_3PrfC=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf7rXBNwkKr5BeOYHPfX9MDpK53zXt8YpEaeLkd50fK6HWJFqHvD2L8zKDqPwkrlUdrVvwS0hIt2Msh69SE7QLEVfDc00ZGshQo_SwmGhjNefC3_nYp43i7rWsIZMEg5xd_mJaAeF_3PrfC=w1000-h750-no",
+    "source_query": "Hypermarket in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJUebizTaZwUcR9em7od5I6Uc",
+    "name": "Salumeria Caci, L’épicerie fine italienne de Namur",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Salumeria Caci, L’épicerie fine italienne de Namur, Rue des Brasseurs 57, 5000 Namur",
+    "street": "Rue des Brasseurs 57",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4620507,
+    "longitude": 4.865677799999999,
+    "phone": "0497 33 38 98",
+    "website": "https://wallonie.events/shopping/salumeria-caci/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Salumeria%20Caci%2C%20L%E2%80%99%C3%A9picerie%20fine%20italienne%20de%20Namur&query_place_id=ChIJUebizTaZwUcR9em7od5I6Uc",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "10 am–6 pm"
+      ],
+      "Wednesday": [
+        "10 am–3 pm"
+      ],
+      "Thursday": [
+        "10 am–6 pm"
+      ],
+      "Friday": [
+        "10 am–6 pm"
+      ],
+      "Saturday": [
+        "10 am–6 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 53,
+    "rating": 5.0,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfX2vG-gwNiEbjq1D68aEk0RaNhcOivq-pyal7R_yvUwUEECGRw1C26Bg6ZJMWUxGCJ7Y6BJR37j9iucQpP5Bqooaef3-E8JMGu5RbtjO7XV-g-Y6WOyuLkGvip-9anh8sBdy24wDDdfUdN=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfX2vG-gwNiEbjq1D68aEk0RaNhcOivq-pyal7R_yvUwUEECGRw1C26Bg6ZJMWUxGCJ7Y6BJR37j9iucQpP5Bqooaef3-E8JMGu5RbtjO7XV-g-Y6WOyuLkGvip-9anh8sBdy24wDDdfUdN=w1000-h750-no",
+    "source_query": "Hypermarket in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ7YoSVQ2ZwUcR7qP46HGI0Eo",
+    "name": "Sapori d'Italia",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Sapori d'Italia, Rue de Gravière 19, 5000 Namur",
+    "street": "Rue de Gravière 19",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.463541,
+    "longitude": 4.870044,
+    "phone": "081 22 06 87",
+    "website": "http://saporiditalianamur.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sapori%20d%27Italia&query_place_id=ChIJ7YoSVQ2ZwUcR7qP46HGI0Eo",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "12–2 pm",
+        "6:30–10 pm"
+      ],
+      "Wednesday": [
+        "12–2 pm",
+        "6:30–10 pm"
+      ],
+      "Thursday": [
+        "12–2 pm",
+        "6:30–10 pm"
+      ],
+      "Friday": [
+        "12–2 pm",
+        "6:30–10 pm"
+      ],
+      "Saturday": [
+        "6–10 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 310,
+    "rating": 4.4,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeIroM8gHiLCaOMOt2pl7A9tMliDOYUVHGyi-4ioEvaMRdf9wlwIm-sBY6kMyNyL9plkkfj6XPSqFnTDGAkkaaTeDimZU0oAcNsqJqvAmxWMOVGctQYDBUKeb1qZP5AJReG8YI1kQ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeIroM8gHiLCaOMOt2pl7A9tMliDOYUVHGyi-4ioEvaMRdf9wlwIm-sBY6kMyNyL9plkkfj6XPSqFnTDGAkkaaTeDimZU0oAcNsqJqvAmxWMOVGctQYDBUKeb1qZP5AJReG8YI1kQ=w1000-h750-no",
+    "source_query": "Halal restaurant in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ37kk9WyZwUcRAts1Ou3_2GQ",
+    "name": "Saveur d Afrique Namur",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Saveur d Afrique Namur, Rue Rogier 46, 5000 Namur",
+    "street": "Rue Rogier 46",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.4674773,
+    "longitude": 4.8675834,
+    "phone": "081 22 95 55",
+    "website": "https://wallonie.events/shopping/saveurs-dafrique2/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Saveur%20d%20Afrique%20Namur&query_place_id=ChIJ37kk9WyZwUcRAts1Ou3_2GQ",
+    "open_hours_json": {
+      "Monday": [
+        "10 am–6 pm"
+      ],
+      "Tuesday": [
+        "10 am–6 pm"
+      ],
+      "Wednesday": [
+        "10 am–6 pm"
+      ],
+      "Thursday": [
+        "10 am–6 pm"
+      ],
+      "Friday": [
+        "10 am–7 pm"
+      ],
+      "Saturday": [
+        "10 am–6 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 14,
+    "rating": 4.1,
+    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=SLt9z0ORnKq3Xsntlz3rVg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=122.82827&pitch=2.0570724&thumbfov=w1000-h750-no",
+    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=SLt9z0ORnKq3Xsntlz3rVg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=122.82827&pitch=2.0570724&thumbfov=w1000-h750-no",
+    "source_query": "Hypermarket in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJwVeY9W6ZwUcRXGnq-h2z28o",
+    "name": "Sevimler Ville (magasin afghan)",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Sevimler Ville (magasin afghan), Rue Godefroid 7, 5000 Namur",
+    "street": "Rue Godefroid 7",
+    "postal_code": "5000",
+    "region": null,
+    "latitude": 50.466615499999996,
+    "longitude": 4.8624089,
+    "phone": "0466 36 95 20",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sevimler%20Ville%20%28magasin%20afghan%29&query_place_id=ChIJwVeY9W6ZwUcRXGnq-h2z28o",
+    "open_hours_json": {
+      "Monday": [
+        "8:30 am–8:15 pm"
+      ],
+      "Tuesday": [
+        "8:30 am–8:15 pm"
+      ],
+      "Wednesday": [
+        "8:30 am–8:15 pm"
+      ],
+      "Thursday": [
+        "8:30 am–8:15 pm"
+      ],
+      "Friday": [
+        "8:30 am–8:15 pm"
+      ],
+      "Saturday": [
+        "8:30 am–8:15 pm"
+      ],
+      "Sunday": [
+        "8:30 am–8:15 pm"
+      ]
+    },
+    "review_count": 3,
+    "rating": 4.0,
+    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=X6Dv-DGD1iwJofx13-JHuw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=280.0112&pitch=0&thumbfov=w1000-h750-no",
+    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=X6Dv-DGD1iwJofx13-JHuw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=280.0112&pitch=0&thumbfov=w1000-h750-no",
+    "source_query": "Hypermarket in Namur, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJxzT8VSmZwUcRDaCzlErWizc",
+    "name": "Shillong Sprl",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Namur",
+    "address": "Shillong Sprl, Chau. de Louvain 548, 5020 Namur",
+    "street": "Chau. de Louvain 548",
+    "postal_code": "5020",
+    "region": null,
+    "latitude": 50.4888664,
+    "longitude": 4.8936917,
+    "phone": "081 21 00 78",
+    "website": "https://le-shillong.my.canva.site/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Shillong%20Sprl&query_place_id=ChIJxzT8VSmZwUcRDaCzlErWizc",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe4FxPrmwKPNSDdvactHfk6YrsDW2Ukr23NjqJWGm-utOyzxfzpG8D16fQJkc1xIpFoj_dzqf_Cz9kpOsax4snzQpWMgNz-Wb8kHGHVreXPDj3gy5DBhcsHzy071ILLvN-QHYu-0A=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe4FxPrmwKPNSDdvactHfk6YrsDW2Ukr23NjqJWGm-utOyzxfzpG8D16fQJkc1xIpFoj_dzqf_Cz9kpOsax4snzQpWMgNz-Wb8kHGHVreXPDj3gy5DBhcsHzy071ILLvN-QHYu-0A=w1000-h750-no",
+    "rating": 4.2,
+    "review_count": 102,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
     "is_active": true,
     "moderation_status": "approved"
   },
@@ -304,32 +2638,6 @@
     "is_active": true,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJY6A7F--ZwUcR8hhlW7QSOGM",
-    "name": "TARIKI",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Namur",
-    "address": "TARIKI, Rue de l'Ouvrage 2, 5000 Namur",
-    "street": "Rue de l'Ouvrage 2",
-    "postal_code": "5000",
-    "region": null,
-    "latitude": 50.4645301,
-    "longitude": 4.8635703999999995,
-    "phone": "0492 92 18 39",
-    "website": "https://tarikirestaurant.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=TARIKI&query_place_id=ChIJY6A7F--ZwUcR8hhlW7QSOGM",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcumKzGhEv_cBHACyE_kJPhCxKAN3qitLl1alXvUqtTDewyBY9YcdrK0c1cGvFcGpbMCYdsQ3Z3IOuKKmkHs-gFYPiMc3N8pOYqzfXZ_UZjLlbWFWG2aVfGAgSzG-KOr3loy8hME-rqEHBt=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcumKzGhEv_cBHACyE_kJPhCxKAN3qitLl1alXvUqtTDewyBY9YcdrK0c1cGvFcGpbMCYdsQ3Z3IOuKKmkHs-gFYPiMc3N8pOYqzfXZ_UZjLlbWFWG2aVfGAgSzG-KOr3loy8hME-rqEHBt=w1000-h750-no",
-    "rating": 4.6,
-    "review_count": 75,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
   },
   {
     "place_id": "ChIJ6QNDbnKZwUcRP9iMAYf-W0I",
@@ -769,32 +3077,6 @@
     "is_active": true,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJ-UeAw2uZwUcRGHuC_W8WO38",
-    "name": "Zeko's grill",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Namur",
-    "address": "Zeko's grill, Chau. de Louvain 15, 5000 Namur",
-    "street": "Chau. de Louvain 15",
-    "postal_code": "5000",
-    "region": null,
-    "latitude": 50.470601599999995,
-    "longitude": 4.8658717,
-    "phone": "0497 08 09 99",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Zeko%27s%20grill&query_place_id=ChIJ-UeAw2uZwUcRGHuC_W8WO38",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdm8grrEBqgNO0-yV3DaeDW7e0OEZ4FyQ32EPD2L03NPDjs-RzMbHLlbml_k-9LB05XNqqxf6k8XTfrs6N5ACZF-P5ILho7oEezB3mnQz9Exu2FvN9fWeeeWLB_7WUr6qJNDztu=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdm8grrEBqgNO0-yV3DaeDW7e0OEZ4FyQ32EPD2L03NPDjs-RzMbHLlbml_k-9LB05XNqqxf6k8XTfrs6N5ACZF-P5ILho7oEezB3mnQz9Exu2FvN9fWeeeWLB_7WUr6qJNDztu=w1000-h750-no",
-    "rating": 4.5,
-    "review_count": 483,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
   },
   {
     "place_id": "ChIJeVncG2yZwUcRGZ6Tvd1BaOI",
@@ -9531,1302 +11813,6 @@
     "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=oWvyIGsW_SOkvg6Df_vLGQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=267.83218&pitch=0&thumbfov=w1000-h750-no",
     "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=oWvyIGsW_SOkvg6Df_vLGQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=267.83218&pitch=0&thumbfov=w1000-h750-no",
     "source_query": "Mosque in Herentals, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJuUUO2Wyv3EcR5_yPVIVU7PU",
-    "name": "Afghan Tasty fish Restaurant",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Afghan Tasty fish Restaurant, Nieuwpoortsesteenweg 10, 8400 Oostende",
-    "street": "Nieuwpoortsesteenweg 10",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2243351,
-    "longitude": 2.9081107,
-    "phone": "059 41 11 58",
-    "website": "https://tastyfish.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Afghan%20Tasty%20fish%20Restaurant&query_place_id=ChIJuUUO2Wyv3EcR5_yPVIVU7PU",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLev7vFoSS_R-23jhav65NLWh1vexJx6pZmESGXSokePKEKEUPdmGgQT3RAvKvklbGZZMp79WufrCJs-xwfnmpnS-niqKlAOn1wgP4XooyKbvZP4r9UdoWDcNY2pB3O9ozenzGE9otxwIhQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLev7vFoSS_R-23jhav65NLWh1vexJx6pZmESGXSokePKEKEUPdmGgQT3RAvKvklbGZZMp79WufrCJs-xwfnmpnS-niqKlAOn1wgP4XooyKbvZP4r9UdoWDcNY2pB3O9ozenzGE9otxwIhQ=w1000-h750-no",
-    "rating": 4.4,
-    "review_count": 163,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJA1-QgeCv3EcRyjZ5olBjOEY",
-    "name": "Al Amira",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Al Amira, Rietstraat 2, 8400 Oostende",
-    "street": "Rietstraat 2",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2188021,
-    "longitude": 2.9105353,
-    "phone": "0495 66 20 87",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Al%20Amira&query_place_id=ChIJA1-QgeCv3EcRyjZ5olBjOEY",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxRKKyD2-fgrqeoZPRxGGcKBSWTDGXD4lVTn_ARC2TS73U3qOj7-G513eHHC5aNBY2rQBeqKvraTwrpP_FniMtia2r4iUe3JlpF-YM0TFzuy7dOBqpk-4zXpbPjmH9kuTn88g=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxRKKyD2-fgrqeoZPRxGGcKBSWTDGXD4lVTn_ARC2TS73U3qOj7-G513eHHC5aNBY2rQBeqKvraTwrpP_FniMtia2r4iUe3JlpF-YM0TFzuy7dOBqpk-4zXpbPjmH9kuTn88g=w1000-h750-no",
-    "rating": 4.6,
-    "review_count": 70,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJ3wO4rS-v3EcR6gyqxXrRUq4",
-    "name": "Albanees Cultureel Centrum (Mosque Cami Masjid) 🕌",
-    "type": "mosque",
-    "category": "mosque",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Albanees Cultureel Centrum (Mosque Cami Masjid) 🕌, Torhoutsesteenweg 211, 8400 Oostende",
-    "street": "Torhoutsesteenweg 211",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2190729,
-    "longitude": 2.9074910999999997,
-    "phone": null,
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Albanees%20Cultureel%20Centrum%20%28Mosque%20Cami%20Masjid%29%20%F0%9F%95%8C&query_place_id=ChIJ3wO4rS-v3EcR6gyqxXrRUq4",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfpTt8wh6bfMC31FSPqvG1Yk5oWC1q1l33jG3XbNTqEVNUxahA2kgtlKC28yYGanN6j3G0sPkxoUVjjFus3Qbz-nqN7f0xPA6KfF1WGbzkJLukTknHktABaXKnUwGPN7YLfnRI=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfpTt8wh6bfMC31FSPqvG1Yk5oWC1q1l33jG3XbNTqEVNUxahA2kgtlKC28yYGanN6j3G0sPkxoUVjjFus3Qbz-nqN7f0xPA6KfF1WGbzkJLukTknHktABaXKnUwGPN7YLfnRI=w1000-h750-no",
-    "rating": 4.5,
-    "review_count": 37,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJ5TYocwCv3EcR7QIuAzQnrDg",
-    "name": "Amano pizza",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Amano pizza, Torhoutsesteenweg 28, 8400 Oostende",
-    "street": "Torhoutsesteenweg 28",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2266337,
-    "longitude": 2.9100332,
-    "phone": "0495 82 54 26",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Amano%20pizza&query_place_id=ChIJ5TYocwCv3EcR7QIuAzQnrDg",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLehimYkYmqjWG6-Cy14-SmPqk1cQrGt73WTRNZiRwx6-XPgFeKuRKsMtgrSS2JPyeYSR5VPJG8xh77tP8DjSNl9MqBT9dwK9nNwS85E9EsQNxJ3Iaivut2DTChczpqDoLvPETMtr9o6npFM=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLehimYkYmqjWG6-Cy14-SmPqk1cQrGt73WTRNZiRwx6-XPgFeKuRKsMtgrSS2JPyeYSR5VPJG8xh77tP8DjSNl9MqBT9dwK9nNwS85E9EsQNxJ3Iaivut2DTChczpqDoLvPETMtr9o6npFM=w1000-h750-no",
-    "rating": 4.5,
-    "review_count": 100,
-    "verification_status": "VERIFIED",
-    "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJYVcrtcqv3EcRMR5uwF5OcDs",
-    "name": "Antwerp Fried Chicken Oostende",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Antwerp Fried Chicken Oostende, Torhoutsesteenweg 242, 8400 Oostende",
-    "street": "Torhoutsesteenweg 242",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2172729,
-    "longitude": 2.9074773,
-    "phone": "059 41 14 48",
-    "website": "https://www.facebook.com/p/Antwerp-fried-chicken-oostende-100082846586925/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Antwerp%20Fried%20Chicken%20Oostende&query_place_id=ChIJYVcrtcqv3EcRMR5uwF5OcDs",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0Mp5IXGJvzWxRf7UTQQz0tnCqrBfDKdD88ImpDoSXdSnTQgdCeZkXm_XApgGML81UWagPN0VRm8pq9ODRx6sTXGzvwP0R6-969anxsOz8M3wlZnT5BpIGO47Vn_GeTDcanQqq=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0Mp5IXGJvzWxRf7UTQQz0tnCqrBfDKdD88ImpDoSXdSnTQgdCeZkXm_XApgGML81UWagPN0VRm8pq9ODRx6sTXGzvwP0R6-969anxsOz8M3wlZnT5BpIGO47Vn_GeTDcanQqq=w1000-h750-no",
-    "rating": 4.3,
-    "review_count": 334,
-    "verification_status": "VERIFIED",
-    "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJO0XAhimp3EcR9iYSu-5o7r4",
-    "name": "Bajatzu",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Bajatzu, Kadzandstraat 12, 8400 Oostende",
-    "street": "Kadzandstraat 12",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.232296999999996,
-    "longitude": 2.9212816999999998,
-    "phone": "0499 75 53 57",
-    "website": "https://bajatzu.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bajatzu&query_place_id=ChIJO0XAhimp3EcR9iYSu-5o7r4",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQQGHZXLrHdYmOOXENf1mU8jEoqhs_qdyirYjn5mbt3OUHmSbwzs1bDHzGaLwF_D0XGSCw6maFuPmphfdaMlLQCOLMcWVCl8i1H-FQ9v6K6uipZXu7JPLy_9tYgTSJBbeTaZjy=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQQGHZXLrHdYmOOXENf1mU8jEoqhs_qdyirYjn5mbt3OUHmSbwzs1bDHzGaLwF_D0XGSCw6maFuPmphfdaMlLQCOLMcWVCl8i1H-FQ9v6K6uipZXu7JPLy_9tYgTSJBbeTaZjy=w1000-h750-no",
-    "rating": 4.7,
-    "review_count": 1922,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJARgzfy6v3EcRS4igHufrk3o",
-    "name": "Beenhouwerij Rayan Halal",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Beenhouwerij Rayan Halal, Torhoutsesteenweg 135, 8400 Oostende",
-    "street": "Torhoutsesteenweg 135",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2217868,
-    "longitude": 2.9082604,
-    "phone": null,
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Beenhouwerij%20Rayan%20Halal&query_place_id=ChIJARgzfy6v3EcRS4igHufrk3o",
-    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=RkBe6fd48OQSJd8VCmXxDQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=315.66638&pitch=0&thumbfov=w1000-h750-no",
-    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=RkBe6fd48OQSJd8VCmXxDQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=315.66638&pitch=0&thumbfov=w1000-h750-no",
-    "rating": 3.9,
-    "review_count": 8,
-    "verification_status": "VERIFIED",
-    "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJozZ7Nbyp3EcRafoXSwGXHYg",
-    "name": "Belchicken Oostende | Finest Fried Chicken & More",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Belchicken Oostende | Finest Fried Chicken & More, Vlaanderenstraat 10, 8400 Oostende",
-    "street": "Vlaanderenstraat 10",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.232358,
-    "longitude": 2.916655,
-    "phone": "059 50 75 45",
-    "website": "https://belchicken.com/nl",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Belchicken%20Oostende%20%7C%20Finest%20Fried%20Chicken%20%26%20More&query_place_id=ChIJozZ7Nbyp3EcRafoXSwGXHYg",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDeewSsqAOG2BQYTT4ryIVDIdBnktWnZZRh2jegwJxx8ZzRTsWUW21H368dIVPrdyJVrJRKuGT1uevPw03b4myW9b3c5PziwHXkOuGw6kaU8iHw5G7J2wWpXiaRmK5wR1khNrfJ9YQiBA=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDeewSsqAOG2BQYTT4ryIVDIdBnktWnZZRh2jegwJxx8ZzRTsWUW21H368dIVPrdyJVrJRKuGT1uevPw03b4myW9b3c5PziwHXkOuGw6kaU8iHw5G7J2wWpXiaRmK5wR1khNrfJ9YQiBA=w1000-h750-no",
-    "rating": 4.2,
-    "review_count": 728,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJOV7Sumuv3EcR1rmVolqNGEw",
-    "name": "CITY SNACKS HALAL",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "CITY SNACKS HALAL, Torhoutsestenweg 84, 8400 Oostende",
-    "street": "Torhoutsestenweg 84",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2243861,
-    "longitude": 2.9092463,
-    "phone": "0468 33 05 75",
-    "website": "https://citysnacks.framer.website/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=CITY%20SNACKS%20HALAL&query_place_id=ChIJOV7Sumuv3EcR1rmVolqNGEw",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkTzP-9afjJdFHGyem1xogXCGbFZvccJ3t0dymOiGpK1OrewBbexCtha5pDOWk3TQyszehdLqdV2aNoqoucFUMQf_6XymS1k84IhjtG1jRcMmS92_hAHOmn_uwboTYKZNTdtZ8=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkTzP-9afjJdFHGyem1xogXCGbFZvccJ3t0dymOiGpK1OrewBbexCtha5pDOWk3TQyszehdLqdV2aNoqoucFUMQf_6XymS1k84IhjtG1jRcMmS92_hAHOmn_uwboTYKZNTdtZ8=w1000-h750-no",
-    "rating": 4.6,
-    "review_count": 162,
-    "verification_status": "VERIFIED",
-    "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJk4QXA9So3EcR_1Fjlm0rCpQ",
-    "name": "Eclips🫕",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Eclips🫕, Residence La Lorraine, Van Iseghemlaan 85, 8400 Oostende",
-    "street": "Residence La Lorraine, Van Iseghemlaan 85",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.232142499999995,
-    "longitude": 2.9133978999999997,
-    "phone": "059 43 34 53",
-    "website": "https://eclips-at-sea.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Eclips%F0%9F%AB%95&query_place_id=ChIJk4QXA9So3EcR_1Fjlm0rCpQ",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLciNpI_092KzJeywDRsGIf1zeR-EtjKAFsxrQybgYfRB22s7Yb-6FfPa9rXAnkpqY_h2hVcuoG3rJkGn-KTa3gTn07putwBGUcUoxjQ8c4MBXbEbJTymPCBR_vzEfp6NVBsJgDT=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLciNpI_092KzJeywDRsGIf1zeR-EtjKAFsxrQybgYfRB22s7Yb-6FfPa9rXAnkpqY_h2hVcuoG3rJkGn-KTa3gTn07putwBGUcUoxjQ8c4MBXbEbJTymPCBR_vzEfp6NVBsJgDT=w1000-h750-no",
-    "rating": 4.8,
-    "review_count": 420,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJcwJPp9ao3EcROcKELlOyzYM",
-    "name": "Expo & Kafie",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Expo & Kafie, Van Iseghemlaan 47, 8400 Oostende",
-    "street": "Van Iseghemlaan 47",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.233362899999996,
-    "longitude": 2.9153238,
-    "phone": "0476 41 27 23",
-    "website": "http://www.expo-kafie.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Expo%20%26%20Kafie&query_place_id=ChIJcwJPp9ao3EcROcKELlOyzYM",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMWG7X3_dxIu-YNCihfEqfHPHQJCsZ3Y6rTlMVD6hluaayBtKwsqYmlVYw4cA3ucKYLOWUQZr4B9ETWcI-WnXcja0SBK3EGQS-I7WOon7D1dge9Red0E3gW6lNRi_yQYA4s8qQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMWG7X3_dxIu-YNCihfEqfHPHQJCsZ3Y6rTlMVD6hluaayBtKwsqYmlVYw4cA3ucKYLOWUQZr4B9ETWcI-WnXcja0SBK3EGQS-I7WOon7D1dge9Red0E3gW6lNRi_yQYA4s8qQ=w1000-h750-no",
-    "rating": 4.7,
-    "review_count": 1040,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJK37YxyCv3EcRKJ_sXtz1-Vk",
-    "name": "Friethof",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Friethof, Stuiverstraat 382, 8400 Oostende",
-    "street": "Stuiverstraat 382",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2106882,
-    "longitude": 2.9151726,
-    "phone": "0472 42 38 44",
-    "website": "https://friethof.digitaste.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Friethof&query_place_id=ChIJK37YxyCv3EcRKJ_sXtz1-Vk",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJNjBxJjVllkRcOtsCtSerTaH8PlLEGddflXRKRss_7qCX41yWeLi0NxTiAmnb4HUckW_F9L9KVZ6TH_1F0oGLh0sHxhy7KrkvpoH_3e24gB8v5ObgpTQYILF2fKhYO7c7xkeKyA=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJNjBxJjVllkRcOtsCtSerTaH8PlLEGddflXRKRss_7qCX41yWeLi0NxTiAmnb4HUckW_F9L9KVZ6TH_1F0oGLh0sHxhy7KrkvpoH_3e24gB8v5ObgpTQYILF2fKhYO7c7xkeKyA=w1000-h750-no",
-    "rating": 4.5,
-    "review_count": 230,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJ0SddAC2v3EcRZSPlZ8Ph2X8",
-    "name": "Grill Antalya Oostende",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Grill Antalya Oostende, Nieuwpoortsesteenweg 6, 8400 Oostende",
-    "street": "Nieuwpoortsesteenweg 6",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2245935,
-    "longitude": 2.9087989999999997,
-    "phone": "0490 22 34 27",
-    "website": "https://www.pitta-antalya.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Grill%20Antalya%20Oostende&query_place_id=ChIJ0SddAC2v3EcRZSPlZ8Ph2X8",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLddc6F2FRiBGVYKJoNA7L25qVDpZI6TAZQ0lUmwusyDffMR-iSc_Q19YaWCgji0fULcUOKDgEE5QfbXSMeY1uhkn7z9niA4_eLCOapD8Z9KkMeROjLibIz10QFq4mZYXa0zJ_OgkAVJe6R8=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLddc6F2FRiBGVYKJoNA7L25qVDpZI6TAZQ0lUmwusyDffMR-iSc_Q19YaWCgji0fULcUOKDgEE5QfbXSMeY1uhkn7z9niA4_eLCOapD8Z9KkMeROjLibIz10QFq4mZYXa0zJ_OgkAVJe6R8=w1000-h750-no",
-    "rating": 3.9,
-    "review_count": 357,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJXW6Cfdao3EcRRVAHawkjs2U",
-    "name": "Grill Center 🇮🇹",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Grill Center 🇮🇹, Langestraat 46, 8400 Oostende",
-    "street": "Langestraat 46",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2329304,
-    "longitude": 2.9166483999999997,
-    "phone": "059 33 20 59",
-    "website": "https://www.facebook.com/grillcenteroostende",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Grill%20Center%20%F0%9F%87%AE%F0%9F%87%B9&query_place_id=ChIJXW6Cfdao3EcRRVAHawkjs2U",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjwykGxttlI24Cq2EjHhmZ3G_RdLRZUhF0Cz8lL1vUlzAK8F1ue7RFnRH-83m7f_HiG0LeEcGrNnx6BqBeBqLFQM4uYaDgJ2khQS4ufxXq__R_dKoGtwA2HeEjq_XXt9FHPHay=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjwykGxttlI24Cq2EjHhmZ3G_RdLRZUhF0Cz8lL1vUlzAK8F1ue7RFnRH-83m7f_HiG0LeEcGrNnx6BqBeBqLFQM4uYaDgJ2khQS4ufxXq__R_dKoGtwA2HeEjq_XXt9FHPHay=w1000-h750-no",
-    "rating": 3.0,
-    "review_count": 34,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJDZJdeuep3EcRHJ87NrByoi4",
-    "name": "Grill House Oostende",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Grill House Oostende, Christinastraat 18b, 8400 Ostend",
-    "street": "Christinastraat 18b",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2327812,
-    "longitude": 2.9151309999999997,
-    "phone": "0465 48 74 78",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Grill%20House%20Oostende&query_place_id=ChIJDZJdeuep3EcRHJ87NrByoi4",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdhz6xrh10vDg8LNWW5s6zvitkwWJhfpYhjCLXsG-C94yFci5bJJktDI8Rv9jNGbZKCjXiGZXAkWzgxoaEkyBy3s5ibRCUhvwFJq5j0MvtFBYVLet1aZQ4CzBBIlKMYwof6VaEJJw=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdhz6xrh10vDg8LNWW5s6zvitkwWJhfpYhjCLXsG-C94yFci5bJJktDI8Rv9jNGbZKCjXiGZXAkWzgxoaEkyBy3s5ibRCUhvwFJq5j0MvtFBYVLet1aZQ4CzBBIlKMYwof6VaEJJw=w1000-h750-no",
-    "rating": 4.3,
-    "review_count": 55,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJ-x7mZSWv3EcRaD_geW2AIWo",
-    "name": "Halal Brahim",
-    "type": "butcher",
-    "category": "butcher",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Halal Brahim, Torhoutsesteenweg 278, 8400 Oostende",
-    "street": "Torhoutsesteenweg 278",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.216179399999994,
-    "longitude": 2.9071108999999997,
-    "phone": "059 44 30 09",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Halal%20Brahim&query_place_id=ChIJ-x7mZSWv3EcRaD_geW2AIWo",
-    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Emh82bgccOZeIGg4oQA6ng&cb_client=search.gws-prod.grass&w=80&h=92&yaw=99.23325&pitch=0&thumbfov=w1000-h750-no",
-    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Emh82bgccOZeIGg4oQA6ng&cb_client=search.gws-prod.grass&w=80&h=92&yaw=99.23325&pitch=0&thumbfov=w1000-h750-no",
-    "rating": 4.2,
-    "review_count": 23,
-    "verification_status": "VERIFIED",
-    "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJmaFoetao3EcRjrFLX7ZhDWQ",
-    "name": "Halal Imbiss",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Halal Imbiss, Vlaanderenstraat 42, 8400 Oostende",
-    "street": "Vlaanderenstraat 42",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.232474599999996,
-    "longitude": 2.9163561,
-    "phone": "059 44 30 09",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Halal%20Imbiss&query_place_id=ChIJmaFoetao3EcRjrFLX7ZhDWQ",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6LiUio5MowV6E5MW_FhiHRa4gT3r3DmgWX67bpV1VyKjv331rdg5W_FG4IE9Gao-UjNoC_3Z9LeC9XJ2TCRQSwnOPk9SFmDZOqNHCixBk7VHl028sben4QSyB5B-C8adT8APzGQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6LiUio5MowV6E5MW_FhiHRa4gT3r3DmgWX67bpV1VyKjv331rdg5W_FG4IE9Gao-UjNoC_3Z9LeC9XJ2TCRQSwnOPk9SFmDZOqNHCixBk7VHl028sben4QSyB5B-C8adT8APzGQ=w1000-h750-no",
-    "rating": 3.3,
-    "review_count": 73,
-    "verification_status": "VERIFIED",
-    "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJH9rN_j2v3EcRxyHQ8SzGsTQ",
-    "name": "Halal Slagerij De Kraan",
-    "type": "butcher",
-    "category": "butcher",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Halal Slagerij De Kraan, Torhoutsesteenweg 283, 8400 Oostende",
-    "street": "Torhoutsesteenweg 283",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2170054,
-    "longitude": 2.9069469999999997,
-    "phone": "0492 49 45 01",
-    "website": "https://www.mariaslagerij.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Halal%20Slagerij%20De%20Kraan&query_place_id=ChIJH9rN_j2v3EcRxyHQ8SzGsTQ",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLezXlC8FwfFcwJB9cc3b2-fC5aaAeXz_w1Obmwi7kXqRPIYdjEuhJEdX1GtO_aOYkIMYC8LbGd5ECGG36mxjVM-FehhNURc5wXMOG8fyMJ2hJEPBWEhaxFB09uzD_0ilJjkl8nHhzLTrh8=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLezXlC8FwfFcwJB9cc3b2-fC5aaAeXz_w1Obmwi7kXqRPIYdjEuhJEdX1GtO_aOYkIMYC8LbGd5ECGG36mxjVM-FehhNURc5wXMOG8fyMJ2hJEPBWEhaxFB09uzD_0ilJjkl8nHhzLTrh8=w1000-h750-no",
-    "rating": 4.4,
-    "review_count": 35,
-    "verification_status": "VERIFIED",
-    "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJwxpIFM2p3EcRKF60egxwlSY",
-    "name": "Hawaiian Poké Bowl - Oostende",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Hawaiian Poké Bowl - Oostende, Wapenplein 6a, 8400 Oostende",
-    "street": "Wapenplein 6a",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2323071,
-    "longitude": 2.9171169,
-    "phone": "03 375 20 23",
-    "website": "https://order.hawaiianbowl.com/events/5810bcbe-47de-4627-acab-147ba346e54b?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=be01023_website",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hawaiian%20Pok%C3%A9%20Bowl%20-%20Oostende&query_place_id=ChIJwxpIFM2p3EcRKF60egxwlSY",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfuArxwodg21wWUg6T3BnoSvGY-RodhG1AIVOR2wPumnQ4_KG-ich3CFBoKHsk1TSfbCiEX7VL2CHjJPvCoH_hqGzXw9fY0sTmFgbTU66oKpHjKQQkUeSNTuN6NgfmfSftd4vBS=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfuArxwodg21wWUg6T3BnoSvGY-RodhG1AIVOR2wPumnQ4_KG-ich3CFBoKHsk1TSfbCiEX7VL2CHjJPvCoH_hqGzXw9fY0sTmFgbTU66oKpHjKQQkUeSNTuN6NgfmfSftd4vBS=w1000-h750-no",
-    "rating": 4.8,
-    "review_count": 4345,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJaVfSpCWv3EcR4vOTSGvjZ9Y",
-    "name": "Hazrat Bilal Jami Masjid Mosque Cami",
-    "type": "mosque",
-    "category": "mosque",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Hazrat Bilal Jami Masjid Mosque Cami, Stuiverstraat 210, 8400 Oostende",
-    "street": "Stuiverstraat 210",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2148782,
-    "longitude": 2.9086713,
-    "phone": "0466 48 75 85",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hazrat%20Bilal%20Jami%20Masjid%20Mosque%20Cami&query_place_id=ChIJaVfSpCWv3EcR4vOTSGvjZ9Y",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeNOjbAGRsFk_lNsJM5hn80NuSJpc-smCIjubbWyUDo2z4hWN6olzvptSiuoVgomJ9ErCvWsEU2MLiFiHEvJNsDb89rYfP2mHRosHBsScRjeiHPLsUNpMHADDUamSVrikZsJuaJ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeNOjbAGRsFk_lNsJM5hn80NuSJpc-smCIjubbWyUDo2z4hWN6olzvptSiuoVgomJ9ErCvWsEU2MLiFiHEvJNsDb89rYfP2mHRosHBsScRjeiHPLsUNpMHADDUamSVrikZsJuaJ=w1000-h750-no",
-    "rating": 4.6,
-    "review_count": 16,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJk5QAXyOv3EcR3r3E0PR6Y-0",
-    "name": "Himalayan restaurant",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Himalayan restaurant, Torhoutsesteenweg 469, 8400 Oostende",
-    "street": "Torhoutsesteenweg 469",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2103062,
-    "longitude": 2.9052376,
-    "phone": "0465 67 49 46",
-    "website": "http://himalayanmenu.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Himalayan%20restaurant&query_place_id=ChIJk5QAXyOv3EcR3r3E0PR6Y-0",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLclavWx1DD7iXgorlKvVnQhzSvnPVfsYLDcW6BTBxXSWNI0xOduOgl4KHOCKCLUwvswdglxR-XV4bMzblDdScwTAok087SvmvjClMnxJqnDje5sCYjt8MSUiFiFVyED3eQHlw5L3w=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLclavWx1DD7iXgorlKvVnQhzSvnPVfsYLDcW6BTBxXSWNI0xOduOgl4KHOCKCLUwvswdglxR-XV4bMzblDdScwTAok087SvmvjClMnxJqnDje5sCYjt8MSUiFiFVyED3eQHlw5L3w=w1000-h750-no",
-    "rating": 4.6,
-    "review_count": 298,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJGTIjtiup3EcRVUsmMnPPHKM",
-    "name": "Indian Tandoori Take Away 🇮🇳",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Indian Tandoori Take Away 🇮🇳, Sint-Paulusstraat 76, 8400 Oostende",
-    "street": "Sint-Paulusstraat 76",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.230700899999995,
-    "longitude": 2.922336,
-    "phone": "059 44 71 17",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Indian%20Tandoori%20Take%20Away%20%F0%9F%87%AE%F0%9F%87%B3&query_place_id=ChIJGTIjtiup3EcRVUsmMnPPHKM",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZb8OxlNDNYtaJSflgczYpkmYdTEd7Y6yahENshkEIiamXixLwzu1QazSQhb0xOxxxWUdL_qcgdlq_w-XaA2Qmv1Mnin_aKoJIFYmx1ma7BODKnmXmaW8NS8uX_cCn-_4POyc=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZb8OxlNDNYtaJSflgczYpkmYdTEd7Y6yahENshkEIiamXixLwzu1QazSQhb0xOxxxWUdL_qcgdlq_w-XaA2Qmv1Mnin_aKoJIFYmx1ma7BODKnmXmaW8NS8uX_cCn-_4POyc=w1000-h750-no",
-    "rating": 4.5,
-    "review_count": 222,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJu-nzcmGp3EcRuVKtmBfurEI",
-    "name": "Kebab House",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Kebab House, Vlaanderenstraat, 8400 Oostende",
-    "street": "Vlaanderenstraat",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2325264,
-    "longitude": 2.9166867,
-    "phone": null,
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kebab%20House&query_place_id=ChIJu-nzcmGp3EcRuVKtmBfurEI",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZj6ofMZtBpdokif0GZ3TQzsfZcRvYOBiUZS9qs6tjD5bpRuX828mLh38ok9q9YdJ5mHJ5gRW60_qSd4Mo8kyWSSDVXq5EmH-nWBCwIDyLPXWBFCtbLUNt2jO77piqUcT3vryaJGbrglgD=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZj6ofMZtBpdokif0GZ3TQzsfZcRvYOBiUZS9qs6tjD5bpRuX828mLh38ok9q9YdJ5mHJ5gRW60_qSd4Mo8kyWSSDVXq5EmH-nWBCwIDyLPXWBFCtbLUNt2jO77piqUcT3vryaJGbrglgD=w1000-h750-no",
-    "rating": 4.4,
-    "review_count": 471,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJX2sLPNOo3EcRsJDIURmwtAY",
-    "name": "Klasseslager Burggraeve 🥩",
-    "type": "butcher",
-    "category": "butcher",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Klasseslager Burggraeve 🥩, Leopold I-plein 3, 8400 Oostende",
-    "street": "Leopold I-plein 3",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2279189,
-    "longitude": 2.9108772,
-    "phone": "059 70 53 35",
-    "website": "https://www.klasseslagerburggraeve.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Klasseslager%20Burggraeve%20%F0%9F%A5%A9&query_place_id=ChIJX2sLPNOo3EcRsJDIURmwtAY",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeU94xPJ8llnMjuO9xbM19Wd6xxErl5TfW1p8Or48AozscIbwkKVdho6PVel7shhT72fm3-B6in2lWj_NEsnooYojY2lWCzyN8civxztih6vl-lDdKUr83VEhPVcKd97LJL3RSb=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeU94xPJ8llnMjuO9xbM19Wd6xxErl5TfW1p8Or48AozscIbwkKVdho6PVel7shhT72fm3-B6in2lWj_NEsnooYojY2lWCzyN8civxztih6vl-lDdKUr83VEhPVcKd97LJL3RSb=w1000-h750-no",
-    "rating": 4.8,
-    "review_count": 180,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJZ49ce9ao3EcRxVdw21CME0w",
-    "name": "La Mama",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "La Mama, Langestraat 4, 8400 Oostende",
-    "street": "Langestraat 4",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2316121,
-    "longitude": 2.9135538,
-    "phone": "059 80 28 75",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Mama&query_place_id=ChIJZ49ce9ao3EcRxVdw21CME0w",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLctIkLg44N4xditetZcYssrI5FjjSwuWaGO05e7Lb4jN1BAwkIkQO4PgWz1YS8UD0SOT6zivU95TymO2OobU5ni1qnU5ijqLM5QPzo3FHshPd8Q2y24VXaoNVmh0pja0nar8ik8oA=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLctIkLg44N4xditetZcYssrI5FjjSwuWaGO05e7Lb4jN1BAwkIkQO4PgWz1YS8UD0SOT6zivU95TymO2OobU5ni1qnU5ijqLM5QPzo3FHshPd8Q2y24VXaoNVmh0pja0nar8ik8oA=w1000-h750-no",
-    "rating": 4.1,
-    "review_count": 263,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJWY5369Wo3EcRl-ccdShe19c",
-    "name": "La Siesta Oostende",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "La Siesta Oostende, Wittenonnenstraat 23, 8400 Oostende",
-    "street": "Wittenonnenstraat 23",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.231094999999996,
-    "longitude": 2.91771,
-    "phone": "059 50 71 15",
-    "website": "http://www.la-siesta.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Siesta%20Oostende&query_place_id=ChIJWY5369Wo3EcRl-ccdShe19c",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe62DV_7Lhyt_1-rtkkHR-eabkcpSCYNeIqeLyhnDo53Rb6kQ4II1rB8l0ij_-jfYQU7X5o045X_o2m34ttYVATlcMAtFHzzTBQ-gbpGdyxt70MO7YASpiF5CYMQwT6EFR75Iyd9g=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe62DV_7Lhyt_1-rtkkHR-eabkcpSCYNeIqeLyhnDo53Rb6kQ4II1rB8l0ij_-jfYQU7X5o045X_o2m34ttYVATlcMAtFHzzTBQ-gbpGdyxt70MO7YASpiF5CYMQwT6EFR75Iyd9g=w1000-h750-no",
-    "rating": 4.6,
-    "review_count": 3223,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJkyYQ2yav3EcRg-_shKXRLss",
-    "name": "Mazar Palace",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Mazar Palace, Torhoutsesteenweg 313, 8400 Oostende",
-    "street": "Torhoutsesteenweg 313",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2159419,
-    "longitude": 2.9066003,
-    "phone": "059 70 62 38",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mazar%20Palace&query_place_id=ChIJkyYQ2yav3EcRg-_shKXRLss",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdyjhrQsQ4pM8T0v1IsZQKnrYXk-_UdQ8mjcc_3GDkkEXLVZqIap89UjrvRdLflnEVAil57mQWD8TBmot8A-LC41DAFSwbMVzZx4-tw9l8xXx34JEn_1ssJ4tDelEfOgH3wNMPgm2Ox6b8g=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdyjhrQsQ4pM8T0v1IsZQKnrYXk-_UdQ8mjcc_3GDkkEXLVZqIap89UjrvRdLflnEVAil57mQWD8TBmot8A-LC41DAFSwbMVzZx4-tw9l8xXx34JEn_1ssJ4tDelEfOgH3wNMPgm2Ox6b8g=w1000-h750-no",
-    "rating": 4.3,
-    "review_count": 74,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJq8jeezCv3EcR_VzhA8FUIfU",
-    "name": "Moskee Aisja 🕌",
-    "type": "mosque",
-    "category": "mosque",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Moskee Aisja 🕌, Hendrik Conscienceplein 5, 8400 Oostende",
-    "street": "Hendrik Conscienceplein 5",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.217107999999996,
-    "longitude": 2.9025502999999997,
-    "phone": "0477 22 09 36",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Moskee%20Aisja%20%F0%9F%95%8C&query_place_id=ChIJq8jeezCv3EcR_VzhA8FUIfU",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLebSz77LIJyltpF7oUYlSJG0-Wo0wibV2oRp57AAOsc8bgkmNvVFYC0cdzA4xajUkqpLF9FTqm50mSgrn2M9U_exzKKiU-9IolIPL82ebfqDLEgmXQ00ADGs8-vEiiv3UsS37T1=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLebSz77LIJyltpF7oUYlSJG0-Wo0wibV2oRp57AAOsc8bgkmNvVFYC0cdzA4xajUkqpLF9FTqm50mSgrn2M9U_exzKKiU-9IolIPL82ebfqDLEgmXQ00ADGs8-vEiiv3UsS37T1=w1000-h750-no",
-    "rating": 4.7,
-    "review_count": 198,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJ8VeQZyqv3EcRd9VW32HTTFo",
-    "name": "Moskee Jamia Islamia🕌",
-    "type": "mosque",
-    "category": "mosque",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Moskee Jamia Islamia🕌, Romestraat 85, 8400 Oostende",
-    "street": "Romestraat 85",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.223759,
-    "longitude": 2.9165332,
-    "phone": "0465 80 25 13",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Moskee%20Jamia%20Islamia%F0%9F%95%8C&query_place_id=ChIJ8VeQZyqv3EcRd9VW32HTTFo",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdI6nXfVIkIRQ4iSkC5Tc37hqUwiVQMSwV8sjbmykHnZLsL2ti5SAVAt-MokE4ShKlyW2WKeen46Gcw3TI3KJuQVSn4T22pdvCbZgrbgGCeASjHR7snTZwD_85QR78tzSP0H5CxaQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdI6nXfVIkIRQ4iSkC5Tc37hqUwiVQMSwV8sjbmykHnZLsL2ti5SAVAt-MokE4ShKlyW2WKeen46Gcw3TI3KJuQVSn4T22pdvCbZgrbgGCeASjHR7snTZwD_85QR78tzSP0H5CxaQ=w1000-h750-no",
-    "rating": 4.4,
-    "review_count": 44,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJv_6cfOap3EcRsRMmseKV2DI",
-    "name": "O'Tacos Oostende",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "O'Tacos Oostende, Vlaanderenstraat 48, 8400 Ostend",
-    "street": "Vlaanderenstraat 48",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.232601499999994,
-    "longitude": 2.916333,
-    "phone": null,
-    "website": "https://restaurants.o-tacos.com/belgium/vlaanderen/west-vlaanderen/oostende/otacos-oostende?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=O%27Tacos%20Oostende&query_place_id=ChIJv_6cfOap3EcRsRMmseKV2DI",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf3SoeYccVLIEVpqw027IH_rfP_eGllbDd2qK_-H3d6qvHDXbkWscr_qdu8d8TSRbOsbMDcQgvUDiHEt8LuGLY_PaUdMDtlW7U0XO-qWvzK2mfqlYUTAHumAvKmMEFMySn0DL4veOkZHdo=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf3SoeYccVLIEVpqw027IH_rfP_eGllbDd2qK_-H3d6qvHDXbkWscr_qdu8d8TSRbOsbMDcQgvUDiHEt8LuGLY_PaUdMDtlW7U0XO-qWvzK2mfqlYUTAHumAvKmMEFMySn0DL4veOkZHdo=w1000-h750-no",
-    "rating": 4.2,
-    "review_count": 135,
-    "verification_status": "VERIFIED",
-    "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJuS1bff2v3EcRrKtugjwXxds",
-    "name": "Pitta Anas - Oostende",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Pitta Anas - Oostende, Torhoutsesteenweg 92، 8400 Oostende",
-    "street": "Torhoutsesteenweg 92",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2229174,
-    "longitude": 2.9088635999999997,
-    "phone": "0465 86 33 95",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pitta%20Anas%20-%20Oostende&query_place_id=ChIJuS1bff2v3EcRrKtugjwXxds",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfP_ZY_SqMBe37rUEiyhcz51Cl0D3nSaZ1p-_LN6jWcyTApHPdx03zOQHRgd_iFHqpjPybqmj985pqWAypYAAQcazpYxryDgr04vVsweT6wb34nC6eK_m-cG6efponkomi1fLc7gA=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfP_ZY_SqMBe37rUEiyhcz51Cl0D3nSaZ1p-_LN6jWcyTApHPdx03zOQHRgd_iFHqpjPybqmj985pqWAypYAAQcazpYxryDgr04vVsweT6wb34nC6eK_m-cG6efponkomi1fLc7gA=w1000-h750-no",
-    "rating": 4.8,
-    "review_count": 271,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJqwJEMyyv3EcRWUkYgKmflQw",
-    "name": "Pitta Grill Alibaba",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Pitta Grill Alibaba, Torhoutsesteenweg 96, 8400 Oostende",
-    "street": "Torhoutsesteenweg 96",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2227913,
-    "longitude": 2.9088591999999998,
-    "phone": "059 44 11 90",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pitta%20Grill%20Alibaba&query_place_id=ChIJqwJEMyyv3EcRWUkYgKmflQw",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfoBspynlUHu9Es7MnPeXn2Lpo7Qn4ermkKDxHCdnBQezd80Zhrt-pA0UDIzGSOp-zgZg95wyrb6ZhzN0G_P7VLeSIjkaxPGICQRh531reVHacgPMhaMw9puIKOjKjheUx31htvRZgl4g4f=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfoBspynlUHu9Es7MnPeXn2Lpo7Qn4ermkKDxHCdnBQezd80Zhrt-pA0UDIzGSOp-zgZg95wyrb6ZhzN0G_P7VLeSIjkaxPGICQRh531reVHacgPMhaMw9puIKOjKjheUx31htvRZgl4g4f=w1000-h750-no",
-    "rating": 4.3,
-    "review_count": 63,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJR6gJtt6p3EcR-C5-1xVYw2c",
-    "name": "Pitta Pizza Anatolia",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Pitta Pizza Anatolia, Van Iseghemlaan 38 H, 8400 Oostende",
-    "street": "Van Iseghemlaan 38 H",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.232966399999995,
-    "longitude": 2.9152253,
-    "phone": "0466 09 07 78",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pitta%20Pizza%20Anatolia&query_place_id=ChIJR6gJtt6p3EcR-C5-1xVYw2c",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeO5O20gaRQ--vPbXC3TN6aN9G3ewq0yzmBZlfgsGuSlub7nR0up-8IqW0H9Mkb4ECJ5Wu93OABOpse2iHA2-SE-W_H2v6buzjLdTAuyAwNAYO-N9thuYLBnXwDmtlqVcfpldTIJ3FBrMdB=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeO5O20gaRQ--vPbXC3TN6aN9G3ewq0yzmBZlfgsGuSlub7nR0up-8IqW0H9Mkb4ECJ5Wu93OABOpse2iHA2-SE-W_H2v6buzjLdTAuyAwNAYO-N9thuYLBnXwDmtlqVcfpldTIJ3FBrMdB=w1000-h750-no",
-    "rating": 4.6,
-    "review_count": 208,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJfUqSFsqv3EcRsJHBQlTm_B4",
-    "name": "Pizza Aan Zee Oostende",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Pizza Aan Zee Oostende, Torhoutsesteenweg 86, 8400 Oostende",
-    "street": "Torhoutsesteenweg 86",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2243347,
-    "longitude": 2.909235,
-    "phone": "0469 44 22 40",
-    "website": "https://aanzeepizza.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizza%20Aan%20Zee%20Oostende&query_place_id=ChIJfUqSFsqv3EcRsJHBQlTm_B4",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd4DtQZdvBiKptpcazYOTzT1gZzCd85BxEI6HDQmJ0USU6HzT-mEu2uF5mMuym8HbuKEmRodLiJKHn1PlaZGbb22UnWqus4J1tKeypN9HMOPIfspxGOwelSIHN9j-klE77Y48e9oLM_28g=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd4DtQZdvBiKptpcazYOTzT1gZzCd85BxEI6HDQmJ0USU6HzT-mEu2uF5mMuym8HbuKEmRodLiJKHn1PlaZGbb22UnWqus4J1tKeypN9HMOPIfspxGOwelSIHN9j-klE77Y48e9oLM_28g=w1000-h750-no",
-    "rating": 4.2,
-    "review_count": 200,
-    "verification_status": "VERIFIED",
-    "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJn2KQ4Jyv3EcRYWgF4Dj1WV0",
-    "name": "Pizza Di Trevi Oostende (Halal)🍕😊",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Pizza Di Trevi Oostende (Halal)🍕😊, Alfons Pieterslaan 33, 8400 Oostende",
-    "street": "Alfons Pieterslaan 33",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2261859,
-    "longitude": 2.9139,
-    "phone": "059 44 64 44",
-    "website": "https://www.pizzaditrevioostende.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizza%20Di%20Trevi%20Oostende%20%28Halal%29%F0%9F%8D%95%F0%9F%98%8A&query_place_id=ChIJn2KQ4Jyv3EcRYWgF4Dj1WV0",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcipK7FFSP8FUjZ-COAIfzwE3yKWu5I48EFu3MFSVCC9A2eLOEoO1OM8yqIb6BmYK460fXe2IVP2yTtrpRVcPRbeUn43V57eWIPb3d7_UCCI11VLc0WP28PHL1weTe8qO-uSqZboa2rNTg=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcipK7FFSP8FUjZ-COAIfzwE3yKWu5I48EFu3MFSVCC9A2eLOEoO1OM8yqIb6BmYK460fXe2IVP2yTtrpRVcPRbeUn43V57eWIPb3d7_UCCI11VLc0WP28PHL1weTe8qO-uSqZboa2rNTg=w1000-h750-no",
-    "rating": 4.9,
-    "review_count": 113,
-    "verification_status": "VERIFIED",
-    "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJnVj_bxup3EcRGBbHM1LFm-8",
-    "name": "Poule & Poulette",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Poule & Poulette, Leopold II-laan 34, 8400 Oostende",
-    "street": "Leopold II-laan 34",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2308938,
-    "longitude": 2.9127462,
-    "phone": "059 79 02 55",
-    "website": "http://www.poulepoulette.com/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Poule%20%26%20Poulette&query_place_id=ChIJnVj_bxup3EcRGBbHM1LFm-8",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfZrMQT4eSjRgAaeNb5SP5EUPNZwa29oOIKzxVhYJwMFK1O05eZwPhr-yuLXReCkPROeS53aGyzoEUhAMtCgDXgJoZIseXQcj8LAgzhuVia-ALri2rJada1crOCl8yR1iZy7ULXMQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfZrMQT4eSjRgAaeNb5SP5EUPNZwa29oOIKzxVhYJwMFK1O05eZwPhr-yuLXReCkPROeS53aGyzoEUhAMtCgDXgJoZIseXQcj8LAgzhuVia-ALri2rJada1crOCl8yR1iZy7ULXMQ=w1000-h750-no",
-    "rating": 4.3,
-    "review_count": 1167,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJf8JADm-v3EcRfgx4xPpusZU",
-    "name": "Presto restaurant Oostende",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Presto restaurant Oostende, Torhoutsesteenweg 184, 8400 Oostende",
-    "street": "Torhoutsesteenweg 184",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2194302,
-    "longitude": 2.9079528999999997,
-    "phone": "0492 46 86 87",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Presto%20restaurant%20Oostende&query_place_id=ChIJf8JADm-v3EcRfgx4xPpusZU",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeVexfJg0PBMRuiPmPPPe3lTqC2bEQNMR-VWlciVcKY6g1E2tLeoQD-ihcEptYsUaJ5tEVSq9VNjXec049YtzBJUbbaxVr6623HbxJAAq8gsg3ZJR6nOdwQHoKI97oWWtcPBW9JAQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeVexfJg0PBMRuiPmPPPe3lTqC2bEQNMR-VWlciVcKY6g1E2tLeoQD-ihcEptYsUaJ5tEVSq9VNjXec049YtzBJUbbaxVr6623HbxJAAq8gsg3ZJR6nOdwQHoKI97oWWtcPBW9JAQ=w1000-h750-no",
-    "rating": 4.2,
-    "review_count": 23,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJYxCNEXOv3EcREpT3x-hrEJA",
-    "name": "Royal House",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Royal House, Torhoutsesteenweg 72, 8400 Oostende",
-    "street": "Torhoutsesteenweg 72",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2251051,
-    "longitude": 2.9094520999999998,
-    "phone": null,
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Royal%20House&query_place_id=ChIJYxCNEXOv3EcREpT3x-hrEJA",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLclC3SYqWqgk-vdsDRSP7ENYLraQYfsyCuPgeBi2weFNvIMtLizSKI_mAgvwI6TWv-y4dsAPtO-wV92TPkOFhFJPDedCHOHdidV6HWiq-TmaTXIUtoY2UCwCC5ESVd3abd5at7GbchEgqa9=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLclC3SYqWqgk-vdsDRSP7ENYLraQYfsyCuPgeBi2weFNvIMtLizSKI_mAgvwI6TWv-y4dsAPtO-wV92TPkOFhFJPDedCHOHdidV6HWiq-TmaTXIUtoY2UCwCC5ESVd3abd5at7GbchEgqa9=w1000-h750-no",
-    "rating": 4.5,
-    "review_count": 312,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJYbUTjJ-p3EcRQDj7YMVXoeg",
-    "name": "Royal Taste Of India",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Royal Taste Of India, Vlaanderenstraat 64, 8400 Oostende",
-    "street": "Vlaanderenstraat 64",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.233193299999996,
-    "longitude": 2.9157561999999997,
-    "phone": "0472 41 05 86",
-    "website": "https://www.royaltasteofindia.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Royal%20Taste%20Of%20India&query_place_id=ChIJYbUTjJ-p3EcRQDj7YMVXoeg",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcL9Hzxzz0VEpo06ZrXSaUmFCafcCI_z6VxwDt7mEIEdx2AxfYeZEJmM1vJvTcc2nCwF7OChjc6cTgLxjcGKMPYRjL6R2j9JIs2bvf-aW0ays6cKJaCCS6NCavS1KVxxFBz5XAUKhFazD_b=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcL9Hzxzz0VEpo06ZrXSaUmFCafcCI_z6VxwDt7mEIEdx2AxfYeZEJmM1vJvTcc2nCwF7OChjc6cTgLxjcGKMPYRjL6R2j9JIs2bvf-aW0ays6cKJaCCS6NCavS1KVxxFBz5XAUKhFazD_b=w1000-h750-no",
-    "rating": 4.5,
-    "review_count": 104,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJJakFcGyp3EcRu0MXu7HXxQA",
-    "name": "Scopa Focacceria Oostende",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Scopa Focacceria Oostende, Kapellestraat 19, 8400 Ostend",
-    "street": "Kapellestraat 19",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.230991499999995,
-    "longitude": 2.9180292,
-    "phone": null,
-    "website": "https://www.scopafoca.it/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Scopa%20Focacceria%20Oostende&query_place_id=ChIJJakFcGyp3EcRu0MXu7HXxQA",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeDmK_QvO5nEx3_8Ky14BjzBp-neL2JOIL3GoBM6cgLL7Pe_SkZtYb76Dq_udhmutTWfmq8IGR1bCjr_jp4GiE87AYqZhXmDJz8fp6Ld3sBh8U9NEFi_teWZyshJMHjnc4Vy2ZGGVPF9Br9=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeDmK_QvO5nEx3_8Ky14BjzBp-neL2JOIL3GoBM6cgLL7Pe_SkZtYb76Dq_udhmutTWfmq8IGR1bCjr_jp4GiE87AYqZhXmDJz8fp6Ld3sBh8U9NEFi_teWZyshJMHjnc4Vy2ZGGVPF9Br9=w1000-h750-no",
-    "rating": 4.6,
-    "review_count": 266,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJa4F99R6v3EcRCBXTWl5Z1-Q",
-    "name": "Slagerij Al Firdaws",
-    "type": "butcher",
-    "category": "butcher",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Slagerij Al Firdaws, Stuiverstraat 182, 8400 Oostende",
-    "street": "Stuiverstraat 182",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.215623099999995,
-    "longitude": 2.9075770999999997,
-    "phone": "0488 19 31 88",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Slagerij%20Al%20Firdaws&query_place_id=ChIJa4F99R6v3EcRCBXTWl5Z1-Q",
-    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=FcMl7Q-xTodyCt3fq43yIg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=22.126534&pitch=0&thumbfov=w1000-h750-no",
-    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=FcMl7Q-xTodyCt3fq43yIg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=22.126534&pitch=0&thumbfov=w1000-h750-no",
-    "rating": 5.0,
-    "review_count": 3,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJF07x-lqv3EcRDczVL9QU948",
-    "name": "Slagerij Badr 🥩",
-    "type": "butcher",
-    "category": "butcher",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Slagerij Badr 🥩, Torhoutsesteenweg 256, 8400 Oostende",
-    "street": "Torhoutsesteenweg 256",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2169179,
-    "longitude": 2.9073766,
-    "phone": "0465 24 51 48",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Slagerij%20Badr%20%F0%9F%A5%A9&query_place_id=ChIJF07x-lqv3EcRDczVL9QU948",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLehB3n0JAQzHP0nn6mgdqPgELGWzl-7u96GoxMiT1zbAYC6B9fjcKboeDdLU3R377E9mbHF8ND-l7L5_fTFRZsjoxER5Fl8fzzM9I62ipo2NtOgzeKEBqJuhVsiwOckZrIT5WKbjpO7bpw=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLehB3n0JAQzHP0nn6mgdqPgELGWzl-7u96GoxMiT1zbAYC6B9fjcKboeDdLU3R377E9mbHF8ND-l7L5_fTFRZsjoxER5Fl8fzzM9I62ipo2NtOgzeKEBqJuhVsiwOckZrIT5WKbjpO7bpw=w1000-h750-no",
-    "rating": 4.9,
-    "review_count": 49,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJn1juhT2v3EcRUQXvB-NgagU",
-    "name": "Toha Slagerij 🥩",
-    "type": "butcher",
-    "category": "butcher",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Toha Slagerij 🥩, Torhoutsesteenweg 196, 8400 Oostende",
-    "street": "Torhoutsesteenweg 196",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2189139,
-    "longitude": 2.9079230999999996,
-    "phone": "0488 25 09 76",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Toha%20Slagerij%20%F0%9F%A5%A9&query_place_id=ChIJn1juhT2v3EcRUQXvB-NgagU",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc35FFkMnovzzZRQlNTvBLT5_GLoMusB1YL0EPwNKaGgq744GpmxOzAAne3Sv7-rzGHHA0F5mTFyrTGfonxir0QWhO02bzeKmmM_nIRnUwEE0O9HMUgDijdX_z_iqP22_KvZFK-=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc35FFkMnovzzZRQlNTvBLT5_GLoMusB1YL0EPwNKaGgq744GpmxOzAAne3Sv7-rzGHHA0F5mTFyrTGfonxir0QWhO02bzeKmmM_nIRnUwEE0O9HMUgDijdX_z_iqP22_KvZFK-=w1000-h750-no",
-    "rating": 4.6,
-    "review_count": 35,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJhy1-QZiv3EcR0vrHrYRAoZ8",
-    "name": "Wasila Market Oostende",
-    "type": "hypermarket",
-    "category": "hypermarket",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "Wasila Market Oostende, Torhoutsesteenweg 274, 8400 Oostende",
-    "street": "Torhoutsesteenweg 274",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.216234,
-    "longitude": 2.9071349,
-    "phone": "0474 76 23 26",
-    "website": "http://www.globuya.com/BE/Oostende/2272528399638016/Wasila",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wasila%20Market%20Oostende&query_place_id=ChIJhy1-QZiv3EcR0vrHrYRAoZ8",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfkx9eZLGlsRqMY_YTa6A1pDlbhAuWXamymPz8sk3YFQUBcRzcMlT6sSN0edV8JyPzqJtvVv8ATiKjA5UME9rwHvZvQDal9Nkllm7wvmQZpdD0Mq2rinzyyGpZKy0E82zME2NIrQvaGYTpH=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfkx9eZLGlsRqMY_YTa6A1pDlbhAuWXamymPz8sk3YFQUBcRzcMlT6sSN0edV8JyPzqJtvVv8ATiKjA5UME9rwHvZvQDal9Nkllm7wvmQZpdD0Mq2rinzyyGpZKy0E82zME2NIrQvaGYTpH=w1000-h750-no",
-    "rating": 4.1,
-    "review_count": 224,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJZxWrHnav3EcREhyR9ei-Sb0",
-    "name": "d' Ostendsche Baguette - Stene",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "d' Ostendsche Baguette - Stene, Stuiverstraat 318, 8400 Oostende",
-    "street": "Stuiverstraat 318",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2118185,
-    "longitude": 2.9134146,
-    "phone": "0456 23 69 33",
-    "website": "http://dostendschebaguette.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=d%27%20Ostendsche%20Baguette%20-%20Stene&query_place_id=ChIJZxWrHnav3EcREhyR9ei-Sb0",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeGkYmWvrTF60Jn-R26V_tE_bsACtDuZCuYlVZj8TocUcALmn-GM0pVDrsGlUEsr6IAUJ42kK8Uv3WzcPrqlN-eQwdCyKlmAVuBoxNjYkvFT75x93yNEKHxiTt0f21I9rvZs_PVYg=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeGkYmWvrTF60Jn-R26V_tE_bsACtDuZCuYlVZj8TocUcALmn-GM0pVDrsGlUEsr6IAUJ42kK8Uv3WzcPrqlN-eQwdCyKlmAVuBoxNjYkvFT75x93yNEKHxiTt0f21I9rvZs_PVYg=w1000-h750-no",
-    "rating": 4.7,
-    "review_count": 41,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJHTFmFtSo3EcRhXoDT4g9nUg",
-    "name": "pita baba",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostende",
-    "address": "pita baba, Madridstraat 8, 8400 Oostende",
-    "street": "Madridstraat 8",
-    "postal_code": "8400",
-    "region": null,
-    "latitude": 51.2313262,
-    "longitude": 2.9139898,
-    "phone": "059 32 08 88",
-    "website": "https://www.openingsurengids.be/pitta-baba/oostende/1",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=pita%20baba&query_place_id=ChIJHTFmFtSo3EcRhXoDT4g9nUg",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcycZi1phpN9BKFXayplpQ9lBiXC-vZFK1N6VjgU_cp159FqWWMawNZlkQjRed29x2dr_BriLsEkWXODSa0zQVTvmuk7yFpWGjmHjvJHcRUZJJif908owpuqHNie_umqP_QHcPm=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcycZi1phpN9BKFXayplpQ9lBiXC-vZFK1N6VjgU_cp159FqWWMawNZlkQjRed29x2dr_BriLsEkWXODSa0zQVTvmuk7yFpWGjmHjvJHcRUZJJif908owpuqHNie_umqP_QHcPm=w1000-h750-no",
-    "rating": 3.9,
-    "review_count": 213,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJP1FkQsoLw0cRT8D3FVXM2Ko",
-    "name": "Pizza Master",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oosterzele",
-    "address": "Pizza Master, Dorp 38, 9860 Oosterzele",
-    "street": "Dorp 38",
-    "postal_code": "9860",
-    "region": null,
-    "latitude": 50.9460893,
-    "longitude": 3.804318,
-    "phone": "0471 63 17 04",
-    "website": "https://www.pizzamasteroosterzele.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizza%20Master&query_place_id=ChIJP1FkQsoLw0cRT8D3FVXM2Ko",
-    "open_hours_json": {
-      "Monday": [
-        "4:30–10 pm"
-      ],
-      "Tuesday": [
-        "4:30–10 pm"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "4:30–10 pm"
-      ],
-      "Friday": [
-        "4:30–10 pm"
-      ],
-      "Saturday": [
-        "4:30–10 pm"
-      ],
-      "Sunday": [
-        "4:30–10 pm"
-      ]
-    },
-    "review_count": 47,
-    "rating": 4.6,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9YBKDYiusxOmBn03nDSDTvipfHZcBIf0dVn9VYKWVmvWfqoAWUMUWGyPduDaJPU1K5qfAvZ0--q77GBT3q9rXoRx53S-Q4NtY8hdopQo54ldrQ2R9RIOqno24VCZbN0szMpbH3xtTugY=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9YBKDYiusxOmBn03nDSDTvipfHZcBIf0dVn9VYKWVmvWfqoAWUMUWGyPduDaJPU1K5qfAvZ0--q77GBT3q9rXoRx53S-Q4NtY8hdopQo54ldrQ2R9RIOqno24VCZbN0szMpbH3xtTugY=w1000-h750-no",
-    "source_query": "Halal restaurant in Zottegem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "VERIFIED",
-    "verification_evidence": "Explicit Halal keyword indicators in listing metadata"
-  },
-  {
-    "place_id": "ChIJO4W1tDs1w0cRedRLdPPX2O4",
-    "name": "Alvo Oostnieuwkerke",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Oostnieuwkerke",
-    "address": "Alvo Oostnieuwkerke, Polenstraat 2A, 8840 Oostnieuwkerke",
-    "street": "Polenstraat 2A",
-    "postal_code": "8840",
-    "region": null,
-    "latitude": 50.9396829,
-    "longitude": 3.0602568999999997,
-    "phone": "051 97 01 70",
-    "website": "http://www.onzekeuken.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Alvo%20Oostnieuwkerke&query_place_id=ChIJO4W1tDs1w0cRedRLdPPX2O4",
-    "open_hours_json": {
-      "Monday": [
-        "12–7 pm"
-      ],
-      "Tuesday": [
-        "8 am–7 pm"
-      ],
-      "Wednesday": [
-        "8 am–7 pm"
-      ],
-      "Thursday": [
-        "8 am–7 pm"
-      ],
-      "Friday": [
-        "8 am–7 pm"
-      ],
-      "Saturday": [
-        "8 am–7 pm"
-      ],
-      "Sunday": [
-        "8 am–12 pm"
-      ]
-    },
-    "review_count": 108,
-    "rating": 4.6,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLetWgMaS2V-W__w2RFva4Sb29nplNbPpcZ0t6DhzQ6qua8DECZA4Ks-6f0LQCHtlLTomDs_HvGFqsbmnpcdAkXa-G6VfA2d3Uz2vXvhwm3rxZ_kKq4if3yXGeFl7FL6MzPPTewB=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLetWgMaS2V-W__w2RFva4Sb29nplNbPpcZ0t6DhzQ6qua8DECZA4Ks-6f0LQCHtlLTomDs_HvGFqsbmnpcdAkXa-G6VfA2d3Uz2vXvhwm3rxZ_kKq4if3yXGeFl7FL6MzPPTewB=w1000-h750-no",
-    "source_query": "Hypermarket in Roeselare, Flanders, BE",
     "moderation_status": "approved",
     "is_active": true,
     "verification_status": "UNVERIFIED",

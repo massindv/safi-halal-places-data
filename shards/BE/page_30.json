@@ -1,5 +1,885 @@
 [
   {
+    "place_id": "ChIJTZ0ClOT4wEcRDTONwvNH52Y",
+    "name": "Maison Antalya",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Maison Antalya, Rue de Plainevaux 57, 4100 Seraing",
+    "street": "Rue de Plainevaux 57",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.584787399999996,
+    "longitude": 5.506742099999999,
+    "phone": "04 338 43 88",
+    "website": "https://www.maison-antalya.com/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Maison%20Antalya&query_place_id=ChIJTZ0ClOT4wEcRDTONwvNH52Y",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf0OmIajJUAl3z8NwaiRpQ3RJvWIP6bGeshZzBqJus2WD8pMze19Fn7QgB6laTknGVBnnqjrtRIAn1AJoNxtDNXXs0wE9SX-dKXRFVlYULSwMcDKC1-NYWYIVyHGKzfBH-7H0d5Xw=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf0OmIajJUAl3z8NwaiRpQ3RJvWIP6bGeshZzBqJus2WD8pMze19Fn7QgB6laTknGVBnnqjrtRIAn1AJoNxtDNXXs0wE9SX-dKXRFVlYULSwMcDKC1-NYWYIVyHGKzfBH-7H0d5Xw=w1000-h750-no",
+    "rating": 4.1,
+    "review_count": 301,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJbb3leQr5wEcR1Lh3wdiOjBw",
+    "name": "Maison Despriet",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Maison Despriet, Rue du Charbonnage 38, 4100 Seraing",
+    "street": "Rue du Charbonnage 38",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.603205499999994,
+    "longitude": 5.5250713,
+    "phone": "04 337 11 68",
+    "website": "https://www.maisondespriet.com/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Maison%20Despriet&query_place_id=ChIJbb3leQr5wEcR1Lh3wdiOjBw",
+    "open_hours_json": {
+      "Monday": [
+        "8 am–5:30 pm"
+      ],
+      "Tuesday": [
+        "8 am–5:30 pm"
+      ],
+      "Wednesday": [
+        "8 am–5:30 pm"
+      ],
+      "Thursday": [
+        "8 am–5:30 pm"
+      ],
+      "Friday": [
+        "8 am–5:30 pm"
+      ],
+      "Saturday": [
+        "9 am–4 pm"
+      ],
+      "Sunday": [
+        "9 am–12 pm"
+      ]
+    },
+    "review_count": 135,
+    "rating": 4.7,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdl1WRVhEvqit_iUnPDyIvCROJu-039AWTOW1lQ7o9cVCNDRZoMyom_x52YJB0wePm6tZKEgs3LKbL5n0c0sw1BrJ8B4x-Z-I5VfCdFaC6Pz-ugoXYEXgidS6IaZVc32mO4-F-r=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdl1WRVhEvqit_iUnPDyIvCROJu-039AWTOW1lQ7o9cVCNDRZoMyom_x52YJB0wePm6tZKEgs3LKbL5n0c0sw1BrJ8B4x-Z-I5VfCdFaC6Pz-ugoXYEXgidS6IaZVc32mO4-F-r=w1000-h750-no",
+    "source_query": "Hypermarket in Seraing, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJdc9euij5wEcROnogb-5iq80",
+    "name": "Marché du Samedi Seraing",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Marché du Samedi Seraing, Pl. Merlot 18, 4100 Seraing",
+    "street": "Pl. Merlot 18",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.5867763,
+    "longitude": 5.505598,
+    "phone": null,
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=March%C3%A9%20du%20Samedi%20Seraing&query_place_id=ChIJdc9euij5wEcROnogb-5iq80",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "Closed"
+      ],
+      "Wednesday": [
+        "Closed"
+      ],
+      "Thursday": [
+        "Closed"
+      ],
+      "Friday": [
+        "Closed"
+      ],
+      "Saturday": [
+        "8 am–1 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 23,
+    "rating": 4.3,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnwqi3YwH57I1yUZm6fLSaHrqwCYUEIdTsqjDAzvzvWDtss_EpdZS1TFVBi9VlenWUwJCCqlOIEuNGeYaSEMb5aWF07mvyNAALMlj1AiKreNiUR0wP0_G_kcdYnOrduDAd4LrnoQ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnwqi3YwH57I1yUZm6fLSaHrqwCYUEIdTsqjDAzvzvWDtss_EpdZS1TFVBi9VlenWUwJCCqlOIEuNGeYaSEMb5aWF07mvyNAALMlj1AiKreNiUR0wP0_G_kcdYnOrduDAd4LrnoQ=w1000-h750-no",
+    "source_query": "Hypermarket in Seraing, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ-1SSq7b5wEcRGbddPwFY2qA",
+    "name": "Mood’s Seraing (Chicken Mood)",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Mood’s Seraing (Chicken Mood), Rue Cockerill 170, 4100 Seraing",
+    "street": "Rue Cockerill 170",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.610130899999994,
+    "longitude": 5.5123821,
+    "phone": "0477 04 96 44",
+    "website": "https://www.facebook.com/chickenmood/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mood%E2%80%99s%20Seraing%20%28Chicken%20Mood%29&query_place_id=ChIJ-1SSq7b5wEcRGbddPwFY2qA",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcLHBRLz1t34N5GbQRIaTfMSBe9LCfrM523kzwXw9DLvwMi8N5Frdyj80fBxK5wiJnzhj5HE4YUeRiFRb65AGDtbhwFVS8ANrvsiHMBUdnDlic_Q-T93U5Ylazrj54AoHxlPjVU=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcLHBRLz1t34N5GbQRIaTfMSBe9LCfrM523kzwXw9DLvwMi8N5Frdyj80fBxK5wiJnzhj5HE4YUeRiFRb65AGDtbhwFVS8ANrvsiHMBUdnDlic_Q-T93U5Ylazrj54AoHxlPjVU=w1000-h750-no",
+    "rating": 4.1,
+    "review_count": 264,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJH33FYQD5wEcR_HvUXq0AxsI",
+    "name": "Mosquée Daara Al Ilm",
+    "type": "mosque",
+    "category": "mosque",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Mosquée Daara Al Ilm, Rue de Renory 152, 4102 Seraing",
+    "street": "Rue de Renory 152",
+    "postal_code": "4102",
+    "region": null,
+    "latitude": 50.603654,
+    "longitude": 5.5585242,
+    "phone": null,
+    "website": "https://www.facebook.com/share/1AecfxJgZV/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mosqu%C3%A9e%20Daara%20Al%20Ilm&query_place_id=ChIJH33FYQD5wEcR_HvUXq0AxsI",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-sGcWKPmeOKaiYz2iHtV-YEOpss2wrZS0bawCC2ncSuupND7htEbCszX6bacIdOQMzIs-eXH-_nnfzCD5dr9CLlKBk5zAMfwhoRwIXOuryK55khyS0sfO8W1SPnfyzy-3FqVaCQ4eUqmp=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-sGcWKPmeOKaiYz2iHtV-YEOpss2wrZS0bawCC2ncSuupND7htEbCszX6bacIdOQMzIs-eXH-_nnfzCD5dr9CLlKBk5zAMfwhoRwIXOuryK55khyS0sfO8W1SPnfyzy-3FqVaCQ4eUqmp=w1000-h750-no",
+    "rating": 5.0,
+    "review_count": 1,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJ7YfdWbv5wEcRkTQ6_AmMLo8",
+    "name": "Mosquée El-Hijra numero 93",
+    "type": "mosque",
+    "category": "mosque",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Mosquée El-Hijra numero 93, Rue Ferdinand Nicolay 91, 4102 Seraing",
+    "street": "Rue Ferdinand Nicolay 91",
+    "postal_code": "4102",
+    "region": null,
+    "latitude": 50.6048371,
+    "longitude": 5.5387471,
+    "phone": null,
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mosqu%C3%A9e%20El-Hijra%20numero%2093&query_place_id=ChIJ7YfdWbv5wEcRkTQ6_AmMLo8",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLciicySKk8i6VijYLsGtTxgGeSjgIJ2T377lbP683Tuo5pVHaMztmhVYFzk_zzsR60fnsAV8sLHNwK6yy9S1e4Wi6Hj7BTm6uPxC4qVjPKvCbXv4hXoCs8Bec7uA-yB09ja55wUYg=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLciicySKk8i6VijYLsGtTxgGeSjgIJ2T377lbP683Tuo5pVHaMztmhVYFzk_zzsR60fnsAV8sLHNwK6yy9S1e4Wi6Hj7BTm6uPxC4qVjPKvCbXv4hXoCs8Bec7uA-yB09ja55wUYg=w1000-h750-no",
+    "rating": 4.6,
+    "review_count": 38,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJrZ783XD5wEcRa6fbwtRyPyE",
+    "name": "Mosquée Fatih",
+    "type": "mosque",
+    "category": "mosque",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Mosquée Fatih, Rue de Tilleur 140, 4420 Seraing",
+    "street": "Rue de Tilleur 140",
+    "postal_code": "4420",
+    "region": null,
+    "latitude": 50.6296049,
+    "longitude": 5.5452105,
+    "phone": null,
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mosqu%C3%A9e%20Fatih&query_place_id=ChIJrZ783XD5wEcRa6fbwtRyPyE",
+    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=joo7hyuQkm0SftCLPHZBXw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=333.36542&pitch=0&thumbfov=w1000-h750-no",
+    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=joo7hyuQkm0SftCLPHZBXw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=333.36542&pitch=0&thumbfov=w1000-h750-no",
+    "rating": 4.4,
+    "review_count": 7,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJh7PVtSX5wEcRCnfTHbqoxUY",
+    "name": "Mosquée Halil Urrahman",
+    "type": "mosque",
+    "category": "mosque",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Mosquée Halil Urrahman, Rue Chapuis 118, 4100 Seraing",
+    "street": "Rue Chapuis 118",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.5993443,
+    "longitude": 5.5063577,
+    "phone": null,
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mosqu%C3%A9e%20Halil%20Urrahman&query_place_id=ChIJh7PVtSX5wEcRCnfTHbqoxUY",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdrTE7O5o5CRHNgh2KYVI9pDSmlROBrVB9qsfbDiYSNzJTZCvbKCwtCGJPv-ZVzAM4iWsyTcrQqqJ0jZysIeAjYE97FfMp0FoGa10EaGUrtckTT5VWyTw-av2XzVFLMgpkD7JF3HeCBITeA=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdrTE7O5o5CRHNgh2KYVI9pDSmlROBrVB9qsfbDiYSNzJTZCvbKCwtCGJPv-ZVzAM4iWsyTcrQqqJ0jZysIeAjYE97FfMp0FoGa10EaGUrtckTT5VWyTw-av2XzVFLMgpkD7JF3HeCBITeA=w1000-h750-no",
+    "rating": 5.0,
+    "review_count": 14,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJ_7R_9g75wEcRLqLhouGHgLA",
+    "name": "Mosquée Sabr",
+    "type": "mosque",
+    "category": "mosque",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Mosquée Sabr, Rue du Papillon 12, 4100 Seraing",
+    "street": "Rue du Papillon 12",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.604451,
+    "longitude": 5.5157022,
+    "phone": null,
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mosqu%C3%A9e%20Sabr&query_place_id=ChIJ_7R_9g75wEcRLqLhouGHgLA",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd8udcPWxwCSKspafdMNr4s3mE8fkW3eJJywaToUVQgjU-s037zfWGkY9TnFZy29JFBJLR9aLb51-9kH78y7dJoPQq5J5R33MssX8JIhABFUA1ANfc1vV4rpYGxYNaCioZM6Q8N=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd8udcPWxwCSKspafdMNr4s3mE8fkW3eJJywaToUVQgjU-s037zfWGkY9TnFZy29JFBJLR9aLb51-9kH78y7dJoPQq5J5R33MssX8JIhABFUA1ANfc1vV4rpYGxYNaCioZM6Q8N=w1000-h750-no",
+    "rating": 4.9,
+    "review_count": 21,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJ5woZR235wEcRCvFgUfs7acM",
+    "name": "Mosquée de Seraing",
+    "type": "mosque",
+    "category": "mosque",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Mosquée de Seraing, Rue Cockerill 98, 4100 Seraing",
+    "street": "Rue Cockerill 98",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.6123525,
+    "longitude": 5.5121877,
+    "phone": "0475 56 36 82",
+    "website": "https://masjidbadr.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mosqu%C3%A9e%20de%20Seraing&query_place_id=ChIJ5woZR235wEcRCvFgUfs7acM",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfT7MUwUYwifffJANEGIq3iHDsMIhd962Fqnm7x2VMK7E8g0WptU9DVEPn4E_h3vKhWBpMvXOqQh9V2EhwVN1qTLSNOwkWXrPq_KqqC413WLj33NoPxrzypT94DjTk7qKsDRsEb=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfT7MUwUYwifffJANEGIq3iHDsMIhd962Fqnm7x2VMK7E8g0WptU9DVEPn4E_h3vKhWBpMvXOqQh9V2EhwVN1qTLSNOwkWXrPq_KqqC413WLj33NoPxrzypT94DjTk7qKsDRsEb=w1000-h750-no",
+    "rating": 4.6,
+    "review_count": 50,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJmceP9wT5wEcR_TP1lPnyRwA",
+    "name": "Moulin Boland",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Moulin Boland, Rue Wathieu 22, 4100 Seraing",
+    "street": "Rue Wathieu 22",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.5976059,
+    "longitude": 5.5137307,
+    "phone": "04 337 05 88",
+    "website": "http://www.moulinboland.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Moulin%20Boland&query_place_id=ChIJmceP9wT5wEcR_TP1lPnyRwA",
+    "open_hours_json": {
+      "Monday": [
+        "8 am–12:20 pm",
+        "1:30–6 pm"
+      ],
+      "Tuesday": [
+        "8 am–12:20 pm",
+        "1:30–6 pm"
+      ],
+      "Wednesday": [
+        "8 am–12:20 pm",
+        "1:30–6 pm"
+      ],
+      "Thursday": [
+        "8 am–12:20 pm",
+        "1:30–6 pm"
+      ],
+      "Friday": [
+        "8 am–12:20 pm",
+        "1:30–6 pm"
+      ],
+      "Saturday": [
+        "8 am–12:20 pm",
+        "2–6 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 889,
+    "rating": 4.5,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfM-AgZu4hHH2zWs5_suGqcnCWQ3lzWxGldII2dDZFHHOUWisaTO5QJQulMABHhwGPG86Cc5INqKSHEels59LaiMJnZf7izbeIPaNxlJPe3H88VA3IVuUEcy1BKSIcVd23VZQ4t=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfM-AgZu4hHH2zWs5_suGqcnCWQ3lzWxGldII2dDZFHHOUWisaTO5QJQulMABHhwGPG86Cc5INqKSHEels59LaiMJnZf7izbeIPaNxlJPe3H88VA3IVuUEcy1BKSIcVd23VZQ4t=w1000-h750-no",
+    "source_query": "Fish restaurant in Seraing, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJKdkimEH5wEcRSQtSp3eK9Jc",
+    "name": "My fish",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "My fish, Rue de la Station 23, 4101 Seraing",
+    "street": "Rue de la Station 23",
+    "postal_code": "4101",
+    "region": null,
+    "latitude": 50.615209799999995,
+    "longitude": 5.500208799999999,
+    "phone": "0472 06 23 07",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=My%20fish&query_place_id=ChIJKdkimEH5wEcRSQtSp3eK9Jc",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "9:30 am–7 pm"
+      ],
+      "Wednesday": [
+        "9:30 am–7 pm"
+      ],
+      "Thursday": [
+        "9:30 am–7 pm"
+      ],
+      "Friday": [
+        "9:30 am–7 pm"
+      ],
+      "Saturday": [
+        "9:30 am–7 pm"
+      ],
+      "Sunday": [
+        "9:30 am–4 pm"
+      ]
+    },
+    "review_count": 108,
+    "rating": 4.5,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcbqsRU-Hvy_fFzu9KlOZHNc8Q4NgeclywD7SN-YTBR-RFLTbsgcwHOBQkpw3MApExLiIUJUrsWyAhTlfvxbUOM69IZUXhNeE3lKzwSJ0r7LOx9hbRk5BR16h21uP0eKWeEpysX=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcbqsRU-Hvy_fFzu9KlOZHNc8Q4NgeclywD7SN-YTBR-RFLTbsgcwHOBQkpw3MApExLiIUJUrsWyAhTlfvxbUOM69IZUXhNeE3lKzwSJ0r7LOx9hbRk5BR16h21uP0eKWeEpysX=w1000-h750-no",
+    "source_query": "Fish restaurant in Seraing, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJoduI9df5wEcRcGUn5CR1OIw",
+    "name": "Nuri Baba",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Nuri Baba, Bd Pasteur 4, 4100 Seraing",
+    "street": "Bd Pasteur 4",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.5948956,
+    "longitude": 5.4996133,
+    "phone": "04 233 23 29",
+    "website": "https://www.facebook.com/share/1Cdp7zCanD/?mibextid=wwXIfr",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Nuri%20Baba&query_place_id=ChIJoduI9df5wEcRcGUn5CR1OIw",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc8O3RA2FFvZb2jjIcnl1eA6-TEero4KPMZffKelXIS8lOBpNbnwx8MlD_RhLC0fgx39t6x-pk2kV7EFITn79cvejpj6AhVXW54dwTpD1sGpG6yDsQYFBKvRjCm4RwDLyXjJycB=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc8O3RA2FFvZb2jjIcnl1eA6-TEero4KPMZffKelXIS8lOBpNbnwx8MlD_RhLC0fgx39t6x-pk2kV7EFITn79cvejpj6AhVXW54dwTpD1sGpG6yDsQYFBKvRjCm4RwDLyXjJycB=w1000-h750-no",
+    "rating": 4.3,
+    "review_count": 453,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJ00hqlPn5wEcRG6naA_yV4vQ",
+    "name": "O'Tacos Seraing",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "O'Tacos Seraing, Rue Cockerill 150, 4100 Seraing",
+    "street": "Rue Cockerill 150",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.6106183,
+    "longitude": 5.5123806,
+    "phone": null,
+    "website": "https://restaurants.o-tacos.com/belgium/region-wallonne/liege/seraing/liege-seraing?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=O%27Tacos%20Seraing&query_place_id=ChIJ00hqlPn5wEcRG6naA_yV4vQ",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDQFyfEgF-4_GIBKpQ1X6B-ReD5clxUhvmAeJphcozQWiCsbB1OIeUQ5w-feuV9QUOJ3fmJz08TgHq_3bDhe0VgFip7wA6juwD8x3uDsyqQLci0BwWGAVMtwFo7iD4-gkEn6l6=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDQFyfEgF-4_GIBKpQ1X6B-ReD5clxUhvmAeJphcozQWiCsbB1OIeUQ5w-feuV9QUOJ3fmJz08TgHq_3bDhe0VgFip7wA6juwD8x3uDsyqQLci0BwWGAVMtwFo7iD4-gkEn6l6=w1000-h750-no",
+    "rating": 2.4,
+    "review_count": 658,
+    "verification_status": "VERIFIED",
+    "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJgwpl84b5wEcR9wVEEtbvFBM",
+    "name": "Odépanneur",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Odépanneur, Rue Chapuis 25, 4100 Seraing",
+    "street": "Rue Chapuis 25",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.5985693,
+    "longitude": 5.5103535,
+    "phone": "0497 99 37 86",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Od%C3%A9panneur&query_place_id=ChIJgwpl84b5wEcR9wVEEtbvFBM",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "8 am–11 pm"
+      ],
+      "Wednesday": [
+        "8 am–11 pm"
+      ],
+      "Thursday": [
+        "8 am–11 pm"
+      ],
+      "Friday": [
+        "8 am–11 pm"
+      ],
+      "Saturday": [
+        "8 am–11 pm"
+      ],
+      "Sunday": [
+        "8 am–11 pm"
+      ]
+    },
+    "review_count": 8,
+    "rating": 4.5,
+    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=XmuL-5FqND-nftQWEgGnFg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=179.14178&pitch=0&thumbfov=w1000-h750-no",
+    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=XmuL-5FqND-nftQWEgGnFg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=179.14178&pitch=0&thumbfov=w1000-h750-no",
+    "source_query": "Hypermarket in Seraing, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJR7wQ6pf5wEcRm7CGX3gL0cI",
+    "name": "Oishi Yume",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Oishi Yume, R.J.Wettinck 57, 4101 Seraing",
+    "street": "R.J.Wettinck 57",
+    "postal_code": "4101",
+    "region": null,
+    "latitude": 50.615015799999995,
+    "longitude": 5.501680599999999,
+    "phone": "04 234 58 88",
+    "website": "https://mijn.restomanager.net/clients/reservation?businessId=67436d10a41abca734c3e7c6",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Oishi%20Yume&query_place_id=ChIJR7wQ6pf5wEcRm7CGX3gL0cI",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcylnc4yjdlh8xORlAUeSw1Zt_CrDdP5gXkBAbB6OUTRpE8N3ViVJphT1J70FsNtubxD4P3am89J6v58BgguNnm31Uvr3E3644sQvTj6W-LwY6aKUC-yrnZJINLiLBR_JZ9qxZrwVn9EVo=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcylnc4yjdlh8xORlAUeSw1Zt_CrDdP5gXkBAbB6OUTRpE8N3ViVJphT1J70FsNtubxD4P3am89J6v58BgguNnm31Uvr3E3644sQvTj6W-LwY6aKUC-yrnZJINLiLBR_JZ9qxZrwVn9EVo=w1000-h750-no",
+    "rating": 4.8,
+    "review_count": 1880,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJ-1TjZg35wEcRjTwD1GtGC64",
+    "name": "Paradis",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Paradis, Rue Paul Janson 20, 4100 Seraing",
+    "street": "Rue Paul Janson 20",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.609919999999995,
+    "longitude": 5.5140099,
+    "phone": "04 338 12 94",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Paradis&query_place_id=ChIJ-1TjZg35wEcRjTwD1GtGC64",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQqfbucVOoJcAjR9kwJu9aRQP1HvSHp9jOl7n-qYF0W7HEHh86C1nIZwV1QZxm6BDOVP_kuViDaTgnE2O2GMANvMxalqWS0Lo5e6Y63AuqMT2nlJ9_V_z7aR7SnDLEmF_-0hs=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQqfbucVOoJcAjR9kwJu9aRQP1HvSHp9jOl7n-qYF0W7HEHh86C1nIZwV1QZxm6BDOVP_kuViDaTgnE2O2GMANvMxalqWS0Lo5e6Y63AuqMT2nlJ9_V_z7aR7SnDLEmF_-0hs=w1000-h750-no",
+    "rating": 4.0,
+    "review_count": 54,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJnbzyxBX4wEcRVc8BJtIQ-fI",
+    "name": "Petros Le Pelican",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Petros Le Pelican, Rue de Tilff 106, 4100 Seraing",
+    "street": "Rue de Tilff 106",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.566290599999995,
+    "longitude": 5.5479291,
+    "phone": "04 336 06 36",
+    "website": "http://petroslepelican.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Petros%20Le%20Pelican&query_place_id=ChIJnbzyxBX4wEcRVc8BJtIQ-fI",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "6–9:30 pm"
+      ],
+      "Wednesday": [
+        "12–2 pm",
+        "6–9:30 pm"
+      ],
+      "Thursday": [
+        "12–2 pm",
+        "6–9:30 pm"
+      ],
+      "Friday": [
+        "12–2 pm",
+        "6–9:30 pm"
+      ],
+      "Saturday": [
+        "6–9:30 pm"
+      ],
+      "Sunday": [
+        "12–2 pm",
+        "6–9:30 pm"
+      ]
+    },
+    "review_count": 1177,
+    "rating": 4.5,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfObmQdsOTyYntYHplfKRVl-66JvYpMiOZjUvagTvYzFZnQL5YXsF3iWZB-CYH4SR12tm-Lze2ltC8o7IoxRPdcLw8zLXzXo1k_R2lMxMoF6dEzyhF1sjLb71osBG03B5ofqFtTZw=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfObmQdsOTyYntYHplfKRVl-66JvYpMiOZjUvagTvYzFZnQL5YXsF3iWZB-CYH4SR12tm-Lze2ltC8o7IoxRPdcLw8zLXzXo1k_R2lMxMoF6dEzyhF1sjLb71osBG03B5ofqFtTZw=w1000-h750-no",
+    "source_query": "Fish restaurant in Seraing, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJV-DDxRX4wEcRfVF-0Y45cRg",
+    "name": "Pita Istanbul",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Pita Istanbul, Rue de Tilff 110a, 4100 Seraing",
+    "street": "Rue de Tilff 110a",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.566373999999996,
+    "longitude": 5.5482075,
+    "phone": "0492 45 50 29",
+    "website": "https://snackpitaboncelles.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pita%20Istanbul&query_place_id=ChIJV-DDxRX4wEcRfVF-0Y45cRg",
+    "open_hours_json": {
+      "Monday": [
+        "11:30 am–2 pm",
+        "5–10 pm"
+      ],
+      "Tuesday": [
+        "11:30 am–2 pm",
+        "5–10 pm"
+      ],
+      "Wednesday": [
+        "11:30 am–2 pm",
+        "5–10 pm"
+      ],
+      "Thursday": [
+        "11:30 am–2 pm",
+        "5–10 pm"
+      ],
+      "Friday": [
+        "11:30 am–2 pm",
+        "5–10 pm"
+      ],
+      "Saturday": [
+        "11:30 am–2 pm",
+        "5–10 pm"
+      ],
+      "Sunday": [
+        "5–10 pm"
+      ]
+    },
+    "review_count": 258,
+    "rating": 3.6,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcYcfAgwiCOow96o2v6W3iEJtCP9mvagiHlYBB82Pgk71s5vxyrOpz2KgW0APT7SB6mzvpwOiwFPrLc33kQa_IBoabDEzAE1j0x9mfD-Z4tYvgWfo08hsRXGVqxjTsOozS7JIYU=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcYcfAgwiCOow96o2v6W3iEJtCP9mvagiHlYBB82Pgk71s5vxyrOpz2KgW0APT7SB6mzvpwOiwFPrLc33kQa_IBoabDEzAE1j0x9mfD-Z4tYvgWfo08hsRXGVqxjTsOozS7JIYU=w1000-h750-no",
+    "source_query": "Halal restaurant in Seraing, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJF04IDD35wEcR3C8TW7XY96w",
+    "name": "PizzaSpeed Seraing",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "PizzaSpeed Seraing, Rue de Rotheux 64, 4100 Seraing",
+    "street": "Rue de Rotheux 64",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.5861254,
+    "longitude": 5.5049432,
+    "phone": "04 338 36 16",
+    "website": "https://pizzaspeedseraing.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=PizzaSpeed%20Seraing&query_place_id=ChIJF04IDD35wEcR3C8TW7XY96w",
+    "open_hours_json": {
+      "Monday": [
+        "5:30–10 pm"
+      ],
+      "Tuesday": [
+        "5:30–10 pm"
+      ],
+      "Wednesday": [
+        "5:30–10 pm"
+      ],
+      "Thursday": [
+        "5:30–10 pm"
+      ],
+      "Friday": [
+        "5:30–10 pm"
+      ],
+      "Saturday": [
+        "5:30–10 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 120,
+    "rating": 4.6,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd_CKD26FRzil-Vc5dj6ba-XrjKcY4GZhRPePcg6aZdrtLY8zhlA71bpS4sqTMOQ4cLeTS4rRAFhcy2Qm7OmJr_zszT-RqO6k4w47DJQgpLgTzi2ALREdoIpX9KQ35BI9jOGag=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd_CKD26FRzil-Vc5dj6ba-XrjKcY4GZhRPePcg6aZdrtLY8zhlA71bpS4sqTMOQ4cLeTS4rRAFhcy2Qm7OmJr_zszT-RqO6k4w47DJQgpLgTzi2ALREdoIpX9KQ35BI9jOGag=w1000-h750-no",
+    "source_query": "Halal restaurant in Seraing, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJVbhs6yD5wEcRMt4gmzXlHzc",
+    "name": "Pizzeria Amarena - Pizza au Feu de Bois",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Pizzeria Amarena - Pizza au Feu de Bois, Rue de la Bergerie 23, 4100 Seraing",
+    "street": "Rue de la Bergerie 23",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.5929802,
+    "longitude": 5.4930445,
+    "phone": "04 385 11 11",
+    "website": "https://amarena.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizzeria%20Amarena%20-%20Pizza%20au%20Feu%20de%20Bois&query_place_id=ChIJVbhs6yD5wEcRMt4gmzXlHzc",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "Closed"
+      ],
+      "Wednesday": [
+        "5:30–9 pm"
+      ],
+      "Thursday": [
+        "5:30–9 pm"
+      ],
+      "Friday": [
+        "5:30–9 pm"
+      ],
+      "Saturday": [
+        "5:30–9 pm"
+      ],
+      "Sunday": [
+        "5:30–9 pm"
+      ]
+    },
+    "review_count": 487,
+    "rating": 4.6,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcIIbZ2lb3rljMDGrSmR8mLijFsEc4QUwJOlxQ7Y6ptBzAo8_oelAuw9R5T-Oj_I0HOdMpb4oXk-A85OQ8q5QnkVUR9XXYj28pgqcFem2LkBFZRoOWO6RZ7gSky9bhQ20wdeNI=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcIIbZ2lb3rljMDGrSmR8mLijFsEc4QUwJOlxQ7Y6ptBzAo8_oelAuw9R5T-Oj_I0HOdMpb4oXk-A85OQ8q5QnkVUR9XXYj28pgqcFem2LkBFZRoOWO6RZ7gSky9bhQ20wdeNI=w1000-h750-no",
+    "source_query": "Halal restaurant in Seraing, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ47aUraT5wEcRc7mpm3u7nIE",
+    "name": "Pizzeria Gaspare",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Pizzeria Gaspare, Rue de la Fontaine 21, 4100 Seraing",
+    "street": "Rue de la Fontaine 21",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.6012573,
+    "longitude": 5.5281367,
+    "phone": "04 338 18 26",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizzeria%20Gaspare&query_place_id=ChIJ47aUraT5wEcRc7mpm3u7nIE",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "Closed"
+      ],
+      "Wednesday": [
+        "5–9:30 pm"
+      ],
+      "Thursday": [
+        "11:30 am–2 pm",
+        "5–9:30 pm"
+      ],
+      "Friday": [
+        "11:30 am–2 pm",
+        "5–9:30 pm"
+      ],
+      "Saturday": [
+        "5–9:30 pm"
+      ],
+      "Sunday": [
+        "5–9:30 pm"
+      ]
+    },
+    "review_count": 61,
+    "rating": 4.2,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcAW9oK-1BuPC9ndfdCSZn0pl8J3403XsNhrRNPrc-G0bgdYs2w2_5CcVcdfzKQO4Htu_q9ZJacfouAZ4IKcLvnu3xId9pLZXthA-XwX9tCEK8LytLFFwbab0A_M9OAPCDJa0hz7NeTR5eN=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcAW9oK-1BuPC9ndfdCSZn0pl8J3403XsNhrRNPrc-G0bgdYs2w2_5CcVcdfzKQO4Htu_q9ZJacfouAZ4IKcLvnu3xId9pLZXthA-XwX9tCEK8LytLFFwbab0A_M9OAPCDJa0hz7NeTR5eN=w1000-h750-no",
+    "source_query": "Fish restaurant in Seraing, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJtZg1kEP5wEcROyue52v-6RA",
+    "name": "Q8 Charging Station",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Q8 Charging Station, Rue Sualem R. 38, 4101 Seraing",
+    "street": "Rue Sualem R. 38",
+    "postal_code": "4101",
+    "region": null,
+    "latitude": 50.6191983,
+    "longitude": 5.497145199999999,
+    "phone": "03 241 35 35",
+    "website": "https://www.q8.be//stations/q8-jemeppe-s-meuse",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Q8%20Charging%20Station&query_place_id=ChIJtZg1kEP5wEcROyue52v-6RA",
+    "open_hours_json": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "review_count": 0,
+    "rating": null,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLddgymw4g68jgJAYizfi_87qITO0BsSCxYjPYJDRE7DD9povcwrvRRh65YBl05eLYCJm1R5EL9RrzwWeGmyn6jbINdPVtGsibilFcTaIobGnHx8SSydP9WZJ2iCYldsgLDip8kawQNJhQUw=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLddgymw4g68jgJAYizfi_87qITO0BsSCxYjPYJDRE7DD9povcwrvRRh65YBl05eLYCJm1R5EL9RrzwWeGmyn6jbINdPVtGsibilFcTaIobGnHx8SSydP9WZJ2iCYldsgLDip8kawQNJhQUw=w1000-h750-no",
+    "source_query": "Hypermarket in Seraing, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
     "place_id": "ChIJoVEbrW35wEcRCL3oB3LW_A8",
     "name": "Q8 SERAING",
     "type": "restaurant",
@@ -582,8 +1462,8 @@
     "phone": "04 231 14 75",
     "website": "http://www.restaurant-wok-garden.be/",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wok%20Garden&query_place_id=ChIJtyKFhQj5wEcRjfqPlUJRsMU",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcEfHz5PytRMoi8dQPK-iJObIReRksASmuaBl3igAlWqqCHrei3cwfS_RnErjEDhMqxHpEJoT80EFkpMiiNRCzSq9EiGjAgiDn--afR64HtiuZEWA4Fx5ADpoMBqmNpzOQZKtzH=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcEfHz5PytRMoi8dQPK-iJObIReRksASmuaBl3igAlWqqCHrei3cwfS_RnErjEDhMqxHpEJoT80EFkpMiiNRCzSq9EiGjAgiDn--afR64HtiuZEWA4Fx5ADpoMBqmNpzOQZKtzH=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVRtlOX3fA4iFz3tK2pFden15QtKw24RDQUSIhB4vCPCYIJwE4MZRSkaBL0csEzqKxl93ymsNQLl-MQQDHLOQC4mgk7ovEzdh8_yUhUQ3T1NBVCWkjH36AQnYZelGvQe-mysc9=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVRtlOX3fA4iFz3tK2pFden15QtKw24RDQUSIhB4vCPCYIJwE4MZRSkaBL0csEzqKxl93ymsNQLl-MQQDHLOQC4mgk7ovEzdh8_yUhUQ3T1NBVCWkjH36AQnYZelGvQe-mysc9=w1000-h750-no",
     "rating": 3.9,
     "review_count": 1489,
     "verification_status": "UNVERIFIED",
@@ -2176,10 +3056,10 @@
     "phone": "0488 39 51 49",
     "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Beenhouwerij%20Assima&query_place_id=ChIJgU_7cS3Fw0cRx7fjwubxYHY",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLecDV-xK1f1x2bQmQq2qFsDg1cavj_9M320pFVie73UNrfkJOX0qAY8Tnmbkv71jXUOji7_5WVposMa-jJVSaUHUchoF3I2e3XlfOVeEx1h3AYwroxn0Jbk2BJWPvo4RiDar9nX=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLecDV-xK1f1x2bQmQq2qFsDg1cavj_9M320pFVie73UNrfkJOX0qAY8Tnmbkv71jXUOji7_5WVposMa-jJVSaUHUchoF3I2e3XlfOVeEx1h3AYwroxn0Jbk2BJWPvo4RiDar9nX=w1000-h750-no",
-    "rating": 3.8,
-    "review_count": 37,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdWYAzbll8ymukQjWXmhQ99fIfe6NvihS9Zs928tvNZPDhei_mg5A9KYrREDjMA8P_8EuneKXrJLPI7K20DQuDEyOH5EYdY1QHledgrMs5pBW4zkvJHjDG5nEL8YA5U0E1mcpBY=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdWYAzbll8ymukQjWXmhQ99fIfe6NvihS9Zs928tvNZPDhei_mg5A9KYrREDjMA8P_8EuneKXrJLPI7K20DQuDEyOH5EYdY1QHledgrMs5pBW4zkvJHjDG5nEL8YA5U0E1mcpBY=w1000-h750-no",
+    "rating": null,
+    "review_count": 0,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null,
     "is_active": true,
@@ -2206,6 +3086,32 @@
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGK55v0nzmADfJVa2hs0pQUDPmLYoXpcHwZUx2Ryr7O8TJvZLKCK-fCx3wJO8fE5IcR9UeZ4dG4eN2uBsRkaPDwI-UERKFNJK6sJZy29BKLU3JKx2G0sopqgB27cQtOtA0RMft=w1000-h750-no",
     "rating": 4.1,
     "review_count": 143,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJZXpDp1nFw0cRECb1VWETA6Y",
+    "name": "Boucherie-Moutonnerie Tanger",
+    "type": "butcher",
+    "category": "butcher",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Sint-Gillis",
+    "address": "Boucherie-Moutonnerie Tanger, Chau. de Forest 89, 1060 Saint-Gilles",
+    "street": "Vorstse Steenweg 89",
+    "postal_code": "1060",
+    "region": null,
+    "latitude": 50.8310195,
+    "longitude": 4.338868,
+    "phone": "0486 35 28 74",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Boucherie-Moutonnerie%20Tanger&query_place_id=ChIJZXpDp1nFw0cRECb1VWETA6Y",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc4sX3yLFNVtyGXRs6XTQGr4jKcMFxhHHBhZKmm56kvSX2rvXY657sA4De03gGEh7_0a5lkWpAs6lolwL-FjU7fQQ3RKapRKX-kFCcjElBwXbfK5kttTmPJKbvM2oZSLqYNVY5k=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc4sX3yLFNVtyGXRs6XTQGr4jKcMFxhHHBhZKmm56kvSX2rvXY657sA4De03gGEh7_0a5lkWpAs6lolwL-FjU7fQQ3RKapRKX-kFCcjElBwXbfK5kttTmPJKbvM2oZSLqYNVY5k=w1000-h750-no",
+    "rating": 3.9,
+    "review_count": 14,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null,
     "is_active": true,
@@ -2942,6 +3848,32 @@
     "verification_evidence": null
   },
   {
+    "place_id": "ChIJge04iBuJw0cREfVyf6n3TYc",
+    "name": "Moskee Muradiye Camii Sint-Gillis-Waas",
+    "type": "mosque",
+    "category": "mosque",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Sint-Gillis-Waas",
+    "address": "Moskee Muradiye Camii Sint-Gillis-Waas, Stationstraat 197, 9170 Sint-Gillis-Waas",
+    "street": "Stationstraat 197",
+    "postal_code": "9170",
+    "region": null,
+    "latitude": 51.2184989,
+    "longitude": 4.1133206,
+    "phone": "0486 41 25 11",
+    "website": "https://www.facebook.com/muradiyecami/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Moskee%20Muradiye%20Camii%20Sint-Gillis-Waas&query_place_id=ChIJge04iBuJw0cREfVyf6n3TYc",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLexzpXXIdg4f05RuTVAyf2Huw7MNBRJoEV38v0j93EzIGMasjPQWWnC8F29R8Fvdmph8Mnm7sVvWRAvxfgracMo7NznN5zuJ2QX27vM8ksxCKTlnyHSXEUdFsrkWvjOUrcU1kjTWQ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLexzpXXIdg4f05RuTVAyf2Huw7MNBRJoEV38v0j93EzIGMasjPQWWnC8F29R8Fvdmph8Mnm7sVvWRAvxfgracMo7NznN5zuJ2QX27vM8ksxCKTlnyHSXEUdFsrkWvjOUrcU1kjTWQ=w1000-h750-no",
+    "rating": 4.9,
+    "review_count": 20,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
     "place_id": "ChIJ6crcJlaJw0cRXVusm9jBr1I",
     "name": "Photomaton",
     "type": "restaurant",
@@ -3577,7 +4509,7 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc3c_lBv9fSAXT0NxzqyquaPS7gtUcGkXC0BbEApGpYLaApaS9fwvVX-OtvJarXPdADPKQicPTgDd-NOBJkGiMwHQwlEsokB01ei1MUtoRpz9d4X_4AWQAPlkX__0OnASCjWiNByPS5qYjs=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc3c_lBv9fSAXT0NxzqyquaPS7gtUcGkXC0BbEApGpYLaApaS9fwvVX-OtvJarXPdADPKQicPTgDd-NOBJkGiMwHQwlEsokB01ei1MUtoRpz9d4X_4AWQAPlkX__0OnASCjWiNByPS5qYjs=w1000-h750-no",
     "rating": 4.6,
-    "review_count": 842,
+    "review_count": 851,
     "verification_status": "VERIFIED",
     "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
     "is_active": true,
@@ -3704,8 +4636,8 @@
     "phone": "0466 32 08 49",
     "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Boucherie%20De%20l%E2%80%99Ouest&query_place_id=ChIJb1elC9HFw0cRfLZJP-GshHk",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfWTGLN-ShsJ25Ko9jhoZZ2GOeW_SS6bNjeqqLopT2fDCTqlFDXRgtHK3dzTl7e1ckEg32eDl6OEExw9pQGoKT4nd4O7vHYCURvsJX_Ts4IyCZbmQDWzJ7o11T0blegZmALDbk=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfWTGLN-ShsJ25Ko9jhoZZ2GOeW_SS6bNjeqqLopT2fDCTqlFDXRgtHK3dzTl7e1ckEg32eDl6OEExw9pQGoKT4nd4O7vHYCURvsJX_Ts4IyCZbmQDWzJ7o11T0blegZmALDbk=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdgMsfSOV7K6Svh5B7QZcRuIPSdMLxHVIyTO-FB2cUE81RsVTieK9v7czJwtlGs7QCDJ2kYHoG9MK24sp2j25nf0c-Vu_0T6ocfgR-6iztqIq7YdpxNCFc5vau_kGTJ90-EaN8=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdgMsfSOV7K6Svh5B7QZcRuIPSdMLxHVIyTO-FB2cUE81RsVTieK9v7czJwtlGs7QCDJ2kYHoG9MK24sp2j25nf0c-Vu_0T6ocfgR-6iztqIq7YdpxNCFc5vau_kGTJ90-EaN8=w1000-h750-no",
     "rating": 4.8,
     "review_count": 188,
     "verification_status": "UNVERIFIED",
@@ -3758,8 +4690,8 @@
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Boucherie%20Hassan&query_place_id=ChIJS3_rJFLDw0cRHYT-M_eoYo8",
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdlzgGF_U4tCeuXd3eSCECfzYESaaBaF5nIfoVS27z0F6hKFPN_QgmeALo2MeTyoHLPXFaU-AW-DUYtaJtpzLGg5PXr__Gyl8vidaX9JwZt2Yqjarz81i4mlR44ksVGEAjeeKoL8A=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdlzgGF_U4tCeuXd3eSCECfzYESaaBaF5nIfoVS27z0F6hKFPN_QgmeALo2MeTyoHLPXFaU-AW-DUYtaJtpzLGg5PXr__Gyl8vidaX9JwZt2Yqjarz81i4mlR44ksVGEAjeeKoL8A=w1000-h750-no",
-    "rating": 2.1,
-    "review_count": 18,
+    "rating": null,
+    "review_count": 0,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null,
     "is_active": true,
@@ -3863,7 +4795,7 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc153lRteIjioCdhfgSdOPI3U53V1wTnJumlAal2O8WUXJKNlrksxrmmnH1lqINf3YkOX0_r7xEO94qSm3e93kAvIcO5hgIGRgawPPtGg07MqhEpK-yVjohvJyZ0C-Xjf4qUsJWk8M30Ew_=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc153lRteIjioCdhfgSdOPI3U53V1wTnJumlAal2O8WUXJKNlrksxrmmnH1lqINf3YkOX0_r7xEO94qSm3e93kAvIcO5hgIGRgawPPtGg07MqhEpK-yVjohvJyZ0C-Xjf4qUsJWk8M30Ew_=w1000-h750-no",
     "rating": 4.9,
-    "review_count": 218,
+    "review_count": 219,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null,
     "is_active": true,
@@ -3912,8 +4844,8 @@
     "phone": null,
     "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=DARUL%20ULUM%20JAMIA%20ISLAMIA&query_place_id=ChIJw0XLoI3Dw0cRq4A-18DHLS0",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2ZJiZsd4WQVP4k4C5JgzWn_jKiUBzSDdUMj8KQN4ySYeQKVn4XQpL7siVSl-qZzoIGiGxyEmAKYkhcUhTp0HP02YBWNzR5XD1VPbRbdEIE8_6cBUk5UrVuntb8CwedH3KYIff=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2ZJiZsd4WQVP4k4C5JgzWn_jKiUBzSDdUMj8KQN4ySYeQKVn4XQpL7siVSl-qZzoIGiGxyEmAKYkhcUhTp0HP02YBWNzR5XD1VPbRbdEIE8_6cBUk5UrVuntb8CwedH3KYIff=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcvZ92kvyTF3_pmrGo7K_v5rz_0M4NOYWOYOANWncC3KIDihVL739gc_6V7OtMgYDznZ5izG5OHAXkqXxvNuBnQZN3UpRMO69NvsMK8zAJ5C0-7tWlmvsJQjkcmPQ6eXU-DrqYK=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcvZ92kvyTF3_pmrGo7K_v5rz_0M4NOYWOYOANWncC3KIDihVL739gc_6V7OtMgYDznZ5izG5OHAXkqXxvNuBnQZN3UpRMO69NvsMK8zAJ5C0-7tWlmvsJQjkcmPQ6eXU-DrqYK=w1000-h750-no",
     "rating": 4.3,
     "review_count": 27,
     "verification_status": "UNVERIFIED",
@@ -3961,7 +4893,7 @@
     "region": null,
     "latitude": 50.862867099999995,
     "longitude": 4.3429626,
-    "phone": null,
+    "phone": "0495 04 30 50",
     "website": "https://ghostkitchen.be/",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ghost%20Kitchen&query_place_id=ChIJhTAx_4XDw0cREKefOd9a-X4",
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf1LS94D4SSoZo2kf3d5ER0kWVttLS6Gouy18yeK3-ZWLhkp8hLqd1yS0iyR40NMX7vZ76XFuS_iQqCYDoXFOBLlXXzrtEu40c1v91rjM6Cy4o-jw_yMMbHnnq7WNS_kQe2RxpqQmtc7YwL=w1000-h750-no",
@@ -4042,8 +4974,8 @@
     "phone": null,
     "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Islamitische%20beenhouwerij&query_place_id=ChIJ2yKN-pbDw0cRUYq2DSG5ldU",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLflLoRMOU_QQltA0I81b_v-HwyxO94XL4wNwLSnqWEk0n9l67zVMdZy6dsRYcCyfZ25K-hfDA5KzKB1Ou9u7e6BuyQ7HqXG1MtzY_R4LC6-k5V2LeXUWtQrMgcFEusTmZpdlnNG=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLflLoRMOU_QQltA0I81b_v-HwyxO94XL4wNwLSnqWEk0n9l67zVMdZy6dsRYcCyfZ25K-hfDA5KzKB1Ou9u7e6BuyQ7HqXG1MtzY_R4LC6-k5V2LeXUWtQrMgcFEusTmZpdlnNG=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9OZaLnEGM3fxlw9ag0VF6PH04Q83liNopHw7KdWRZS_jyBgZCgfwusGXVfWJoQHiM9hrhm3SRw-vE2jhU5TxWNFxG3rmcQVchcQEG8tjy78j-XYndJ9NjQiTT9ZQQGa0o2Msc=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9OZaLnEGM3fxlw9ag0VF6PH04Q83liNopHw7KdWRZS_jyBgZCgfwusGXVfWJoQHiM9hrhm3SRw-vE2jhU5TxWNFxG3rmcQVchcQEG8tjy78j-XYndJ9NjQiTT9ZQQGa0o2Msc=w1000-h750-no",
     "rating": 3.2,
     "review_count": 11,
     "verification_status": "UNVERIFIED",
@@ -4071,7 +5003,7 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdB3w7rjyyGfyWEkXT1_H2j4CijQQQvtYhaNLAjKhuA9IXWhAp7KOYoaluyTqFXxK-Gjr0YyAVi94knnVmc1qLvvQ5Pel-k1g1tinKU-Aq0VA0rS3v9_ph_ZQkAWzkd2rG6P6iC=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdB3w7rjyyGfyWEkXT1_H2j4CijQQQvtYhaNLAjKhuA9IXWhAp7KOYoaluyTqFXxK-Gjr0YyAVi94knnVmc1qLvvQ5Pel-k1g1tinKU-Aq0VA0rS3v9_ph_ZQkAWzkd2rG6P6iC=w1000-h750-no",
     "rating": 4.1,
-    "review_count": 1168,
+    "review_count": 1173,
     "verification_status": "VERIFIED",
     "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
     "is_active": true,
@@ -4143,7 +5075,7 @@
     "region": null,
     "latitude": 50.8573011,
     "longitude": 4.3331200999999995,
-    "phone": null,
+    "phone": "0470 98 88 56",
     "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le%20go%C3%BBt%20oriental&query_place_id=ChIJVUnKzBnDw0cRGC9MA2cqtz0",
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLet-izJOx-nvQDut-uj1nAZmP4ytnkhaxmHb7i6GT9j42lZxIq7bhkN8dcwAcn592CpJv4KD9cY-agx7L9PEu16OMgtOa7dlsUH6PV5_mxNy-GArKJJE28qA6PTT8VjAWbfP_0pnxS8hL_b=w1000-h750-no",
@@ -4174,8 +5106,8 @@
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les%204%20Saisons&query_place_id=ChIJz6eVhezDw0cRIvRYdQEy_oM",
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc7z55nlb-Di68dP3ZimnxGUx75ywir7AA2ffthFEL9zg-T9hfzmLKihqHoblpcUt_CgHCr4UGEaASYas2XQQqeFSF2TES5GqRijzz7K13S96S_dSztKXi_DodnUjJRFELyMZPlFQ=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc7z55nlb-Di68dP3ZimnxGUx75ywir7AA2ffthFEL9zg-T9hfzmLKihqHoblpcUt_CgHCr4UGEaASYas2XQQqeFSF2TES5GqRijzz7K13S96S_dSztKXi_DodnUjJRFELyMZPlFQ=w1000-h750-no",
-    "rating": null,
-    "review_count": 0,
+    "rating": 4.6,
+    "review_count": 794,
     "verification_status": "VERIFIED",
     "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
     "is_active": true,
@@ -4773,8 +5705,8 @@
     "phone": "0493 37 43 73",
     "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20La%20S%C3%A9n%C3%A9galaise&query_place_id=ChIJW9y08LzFw0cR7STTlTvNdzs",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfn7_tEg37MHUPSBWzX4-jzutxgkPWZZUWUDcOl5iQkeMpj3TB2x2t-poD41yqgRSOsHdxpLQeMGvQrdKauqhaUqrADmIXko8_5F5rFXp688kbj8S3f8-hvecfSIM4-IibIyeSS=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfn7_tEg37MHUPSBWzX4-jzutxgkPWZZUWUDcOl5iQkeMpj3TB2x2t-poD41yqgRSOsHdxpLQeMGvQrdKauqhaUqrADmIXko8_5F5rFXp688kbj8S3f8-hvecfSIM4-IibIyeSS=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfetIFYVc6_i4-Okrj8o2ZnKzm-BXZJPkwrH730-V2dmmsyFn-UlQG3lDhFuUmg8qkq84XdPOJGeGlcZnz7YKAOzBxMTEDdpXWpOg9ie5nezAVdYD9yrIE33tWIzM0oqthWJqS-=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfetIFYVc6_i4-Okrj8o2ZnKzm-BXZJPkwrH730-V2dmmsyFn-UlQG3lDhFuUmg8qkq84XdPOJGeGlcZnz7YKAOzBxMTEDdpXWpOg9ie5nezAVdYD9yrIE33tWIzM0oqthWJqS-=w1000-h750-no",
     "rating": 4.7,
     "review_count": 268,
     "verification_status": "VERIFIED",
@@ -5079,7 +6011,7 @@
     "latitude": 50.8560545,
     "longitude": 4.3392403999999996,
     "phone": "02 410 58 33",
-    "website": "https://shop.easyorderapp.com/boucherie-freres-benmira/fr",
+    "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Slagerij%20Broeders%20Benmira&query_place_id=ChIJg4gAS4zDw0cRGS0FGlIgmbI",
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLevV_7mnC51aHiXIDN5hMK5gpy09zF1qwVfHq9X8CH20riugBzX-q-Vy97yUX0nk_JvFb2WB3TrTMfjyXKNTG549rRElxvYisEDY9526LsyuC-Nwcp06mPLFzb93V0hFAmoPgMK=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLevV_7mnC51aHiXIDN5hMK5gpy09zF1qwVfHq9X8CH20riugBzX-q-Vy97yUX0nk_JvFb2WB3TrTMfjyXKNTG549rRElxvYisEDY9526LsyuC-Nwcp06mPLFzb93V0hFAmoPgMK=w1000-h750-no",
@@ -5290,7 +6222,7 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeP-OQcwZbm86S5QkNepcAXeK-pvqSsyYvY5s4vgsNLKM8HF88YOPXK1rWpvNlj051lsgqrL7VKQL5XMRNbzH14X24O1RDqHezknX-8IF9HeqvB-6TkxVd6E1nS6UhBe4fHDUg25huVZqAv=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeP-OQcwZbm86S5QkNepcAXeK-pvqSsyYvY5s4vgsNLKM8HF88YOPXK1rWpvNlj051lsgqrL7VKQL5XMRNbzH14X24O1RDqHezknX-8IF9HeqvB-6TkxVd6E1nS6UhBe4fHDUg25huVZqAv=w1000-h750-no",
     "rating": 4.7,
-    "review_count": 88,
+    "review_count": 89,
     "verification_status": "VERIFIED",
     "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
     "is_active": true,
@@ -5549,10 +6481,10 @@
     "phone": "02 217 03 62",
     "website": "https://hanedanbruxelles.be/",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hanedan%20Kebap%20%26%20Pizzeria&query_place_id=ChIJR9ItfXrDw0cRXk6BYBnO_bI",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLceGiIA7N2IsqZnRhIq86_CUMdqCgAuU6M8Kgh6so-ZqeATeGNAPxyBkwuxVDyuy5e3RrwYGRSdnmHhKfpta-MHTyXKac3arzw8HRNkz2iOLKVpi8FdP3Xnj-tinVrRu4FLx37PTA=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLceGiIA7N2IsqZnRhIq86_CUMdqCgAuU6M8Kgh6so-ZqeATeGNAPxyBkwuxVDyuy5e3RrwYGRSdnmHhKfpta-MHTyXKac3arzw8HRNkz2iOLKVpi8FdP3Xnj-tinVrRu4FLx37PTA=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeCUrioCwbveSojZ360HDM6E8TqmmUpM0JnnNND_J106-0kBlgwCgKvzXgSfgLzEG9vJESq5wuv2lubk_LDGDlV3WloBKEbBtq28kWEwQrCrCC3Dt6yKLWTLUXUw6DikZCGG1Yt=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeCUrioCwbveSojZ360HDM6E8TqmmUpM0JnnNND_J106-0kBlgwCgKvzXgSfgLzEG9vJESq5wuv2lubk_LDGDlV3WloBKEbBtq28kWEwQrCrCC3Dt6yKLWTLUXUw6DikZCGG1Yt=w1000-h750-no",
     "rating": 4.7,
-    "review_count": 2732,
+    "review_count": 2733,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null,
     "is_active": true,
@@ -5653,8 +6585,8 @@
     "phone": "02 219 10 25",
     "website": "http://www.selimiye.be/",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Moskee%20Selimiye%20Camii&query_place_id=ChIJrYMQaGPDw0cRS5B-jHluCxU",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdbAsMfUQ6b1TX-9bp6OtGhZ_nSFxNSz_cuP_wfMs1ljlRCkk66exFUGTvUwwyuVS45WZy5YaaElACZ4BcMvMu4ZGobEbdbG8hKVDwKfEBMuhdobHRCog1ZfwovDtWeD-l88dya=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdbAsMfUQ6b1TX-9bp6OtGhZ_nSFxNSz_cuP_wfMs1ljlRCkk66exFUGTvUwwyuVS45WZy5YaaElACZ4BcMvMu4ZGobEbdbG8hKVDwKfEBMuhdobHRCog1ZfwovDtWeD-l88dya=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcVAbe7XWvwIyJjqIwfJfMBW0Cuhj8tR3OidBkb4QuwlOjyknnlQ9E1bRO9K6UTnpjr4dSTXP-8Y_-eMUwUg3L5yJ8kAwAXLddAUS3J4d6Vmmh9nMiMc88t6TEEE6qcATkces8=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcVAbe7XWvwIyJjqIwfJfMBW0Cuhj8tR3OidBkb4QuwlOjyknnlQ9E1bRO9K6UTnpjr4dSTXP-8Y_-eMUwUg3L5yJ8kAwAXLddAUS3J4d6Vmmh9nMiMc88t6TEEE6qcATkces8=w1000-h750-no",
     "rating": 4.7,
     "review_count": 176,
     "verification_status": "UNVERIFIED",
@@ -6807,8 +7739,8 @@
     "phone": "011 30 10 70",
     "website": "https://www.jumbo.com/nl-be/winkels/jumbo-sint-lambrechts-herk",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jumbo%20Sint%20Lambrechts%20Herk%20%28Hasselt%29&query_place_id=ChIJYeC4MQAjwUcRyAeaylJLgK4",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcAvhTI4xORTvEkglD5fW_V97oXvfpzoUVQlgrU31ADwRI0Plx_u2W2v9wmTCUFPnguK_mRi-td2JB1NEBeLkoUH_KYT4Fa4lLpESzZOC0uOS8Z7PVJPbECKipWKy1jivhM3A4r=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcAvhTI4xORTvEkglD5fW_V97oXvfpzoUVQlgrU31ADwRI0Plx_u2W2v9wmTCUFPnguK_mRi-td2JB1NEBeLkoUH_KYT4Fa4lLpESzZOC0uOS8Z7PVJPbECKipWKy1jivhM3A4r=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgTYjRhWmqYF0rdiwNAN8AFlA7DIJyNx1BRTcAK5uiufw11Q_N_yrBK67J8QqNNCOKcnTr9M5_JqHU0-CXyeBv_rQmQg_hAT1FlZApYZ8IIng1Km1w4ZZwoVFNPuP4gxTlXHbA=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgTYjRhWmqYF0rdiwNAN8AFlA7DIJyNx1BRTcAK5uiufw11Q_N_yrBK67J8QqNNCOKcnTr9M5_JqHU0-CXyeBv_rQmQg_hAT1FlZApYZ8IIng1Km1w4ZZwoVFNPuP4gxTlXHbA=w1000-h750-no",
     "rating": 4.2,
     "review_count": 752,
     "verification_status": "UNVERIFIED",
@@ -7044,7 +7976,7 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuXyzO_zSA-mkV_H1lnLbHk6oDjV8bB-oYQM0ZJh3MbbutFWQt1ntxnX39ALmn-J5-UNidinn_BtxM95ITLPO53pBO1jjU2RBRNymHXxCluIucwoaPlD9g7IWEvCG5n5KbGJsEW1UmJug=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuXyzO_zSA-mkV_H1lnLbHk6oDjV8bB-oYQM0ZJh3MbbutFWQt1ntxnX39ALmn-J5-UNidinn_BtxM95ITLPO53pBO1jjU2RBRNymHXxCluIucwoaPlD9g7IWEvCG5n5KbGJsEW1UmJug=w1000-h750-no",
     "rating": 4.7,
-    "review_count": 473,
+    "review_count": 474,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null,
     "is_active": true,
@@ -7483,8 +8415,8 @@
     "phone": "02 609 19 73",
     "website": "https://www.topdelice.com/",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Top%20D%C3%A9lice%20-%20Restaurant%20Brussels%20La%20Rasante&query_place_id=ChIJ87hyCF7bw0cRm-oLI0Cs4lk",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQKka36wMR2PFHFm4TldmM59F-PSQjWOEcZ1L-3gGxHCHZXDteD2WrHdJY-AKUjZRChp5pDc5d3UXpriptztPzhZBOpMgXoaqo_kADQmFC4CgP5lB2UMErGDG08h3qqs-ckiOQEWac-bU=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQKka36wMR2PFHFm4TldmM59F-PSQjWOEcZ1L-3gGxHCHZXDteD2WrHdJY-AKUjZRChp5pDc5d3UXpriptztPzhZBOpMgXoaqo_kADQmFC4CgP5lB2UMErGDG08h3qqs-ckiOQEWac-bU=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf7WPsIyGshNK6WJ_tFCoUL_A_1cQmYa_xGBdwx85LUrbnG-MtC3CtHzLs3e0wh-XiqL_Qecw4avRgUWiO-xx93FG95i2i_5g6vT5k_SmJc3cjjsp1aMT9EsdEeSZzbp87BcmDAmBkBbqQ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf7WPsIyGshNK6WJ_tFCoUL_A_1cQmYa_xGBdwx85LUrbnG-MtC3CtHzLs3e0wh-XiqL_Qecw4avRgUWiO-xx93FG95i2i_5g6vT5k_SmJc3cjjsp1aMT9EsdEeSZzbp87BcmDAmBkBbqQ=w1000-h750-no",
     "rating": 4.3,
     "review_count": 61,
     "verification_status": "UNVERIFIED",
@@ -7563,1060 +8495,6 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9lb7U5Ztyb_-pmiL_-UzJL3FSW02FjY4vAl7S6IjTgnlPHbyq-9aZICYgmYX5I59B1K5Pmkg5cDnouSL4o5UpA_oVK99sz_cqKj0fO-1IrGdQ19TJJgPfmx5QUUhfgJUJvsex9w=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9lb7U5Ztyb_-pmiL_-UzJL3FSW02FjY4vAl7S6IjTgnlPHbyq-9aZICYgmYX5I59B1K5Pmkg5cDnouSL4o5UpA_oVK99sz_cqKj0fO-1IrGdQ19TJJgPfmx5QUUhfgJUJvsex9w=w1000-h750-no",
     "source_query": "Halal restaurant in Sint-Lievens-Houtem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJE4o9CwEKw0cRcyULfJQ76QI",
-    "name": "Bistro L'amuse",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lievens-Houtem",
-    "address": "Bistro L'amuse, Edgard Tinelstraat 13, 9520 Sint-Lievens-Houtem",
-    "street": "Edgard Tinelstraat 13",
-    "postal_code": "9520",
-    "region": null,
-    "latitude": 50.9200666,
-    "longitude": 3.8608472,
-    "phone": "0474 90 64 25",
-    "website": "http://bistrolamuse.weebly.com/#",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistro%20L%27amuse&query_place_id=ChIJE4o9CwEKw0cRcyULfJQ76QI",
-    "open_hours_json": {
-      "Monday": [
-        "11:30 am–8 pm"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "Closed"
-      ],
-      "Friday": [
-        "11:30 am–10 pm"
-      ],
-      "Saturday": [
-        "11:30 am–10 pm"
-      ],
-      "Sunday": [
-        "11:30 am–10 pm"
-      ]
-    },
-    "review_count": 282,
-    "rating": 4.5,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2g2iRRyr2uI0OvbDz7DMm_ga4kWD7eFC8YZmhrWXjg55fragENPhQSWndWh07in_03cFxEt1GEtdsabc3NxxzWxgpHh7MHQlzhJoSPVQb4BDXyDZIAV8B7TxRC9DRVgC_UVNB=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2g2iRRyr2uI0OvbDz7DMm_ga4kWD7eFC8YZmhrWXjg55fragENPhQSWndWh07in_03cFxEt1GEtdsabc3NxxzWxgpHh7MHQlzhJoSPVQb4BDXyDZIAV8B7TxRC9DRVgC_UVNB=w1000-h750-no",
-    "source_query": "Halal restaurant in Sint-Lievens-Houtem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJ13orS7Ohw0cRkY98CB_BCdM",
-    "name": "Castelly",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lievens-Houtem",
-    "address": "Castelly, Krabbenijkstraat 102, 9520 Sint-Lievens-Houtem",
-    "street": "Krabbenijkstraat 102",
-    "postal_code": "9520",
-    "region": null,
-    "latitude": 50.9210968,
-    "longitude": 3.8709586,
-    "phone": "0468 15 02 13",
-    "website": "http://www.castelly.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Castelly&query_place_id=ChIJ13orS7Ohw0cRkY98CB_BCdM",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "Closed"
-      ],
-      "Friday": [
-        "9 am–5 pm"
-      ],
-      "Saturday": [
-        "9 am–4 pm"
-      ],
-      "Sunday": [
-        "9 am–4 pm"
-      ]
-    },
-    "review_count": 120,
-    "rating": 4.7,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeysZALTzz4Q1hzCUvcnvcLq6nxkwjnDFOSH-_ckTL7_QmDX3XWcd8bT4MRk4z4Ei46dFdKi8X9ixFTPfVVcYQjtlnFbXWCzSoxL4S_v8qaKMDJDueu4o_ToI_S_iAB2V6jIKQG=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeysZALTzz4Q1hzCUvcnvcLq6nxkwjnDFOSH-_ckTL7_QmDX3XWcd8bT4MRk4z4Ei46dFdKi8X9ixFTPfVVcYQjtlnFbXWCzSoxL4S_v8qaKMDJDueu4o_ToI_S_iAB2V6jIKQG=w1000-h750-no",
-    "source_query": "Halal restaurant in Sint-Lievens-Houtem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJTVvoIXahw0cRa8oOe3FB95k",
-    "name": "Deli-Coupe",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lievens-Houtem",
-    "address": "Deli-Coupe, Polbroek 124, 9520 Sint-Lievens-Houtem",
-    "street": "Polbroek 124",
-    "postal_code": "9520",
-    "region": null,
-    "latitude": 50.9130998,
-    "longitude": 3.8496251,
-    "phone": "09 360 83 48",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Deli-Coupe&query_place_id=ChIJTVvoIXahw0cRa8oOe3FB95k",
-    "open_hours_json": null,
-    "review_count": 0,
-    "rating": null,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdavTcGH3NlP3mtyNQiNkQO9l4HVp87blzo7ym17h8YfMgU884AnFGrqahkSbnxs0Oph4Rr6vRVE7wG8D_DMTbqf_qvjosjO2MULIMp5d60ALoMxn1pVyhecP6xELZtSa4yvYTh=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdavTcGH3NlP3mtyNQiNkQO9l4HVp87blzo7ym17h8YfMgU884AnFGrqahkSbnxs0Oph4Rr6vRVE7wG8D_DMTbqf_qvjosjO2MULIMp5d60ALoMxn1pVyhecP6xELZtSa4yvYTh=w1000-h750-no",
-    "source_query": "Hypermarket in Sint-Lievens-Houtem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJFYINSvOhw0cRbeLaLwr0130",
-    "name": "Houtem Jaarmarkt",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lievens-Houtem",
-    "address": "Houtem Jaarmarkt, Marktplein 46, 9520 Sint-Lievens-Houtem",
-    "street": "Marktplein 46",
-    "postal_code": "9520",
-    "region": null,
-    "latitude": 50.9205872,
-    "longitude": 3.8569657999999998,
-    "phone": null,
-    "website": "http://www.houtemjaarmarkt.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Houtem%20Jaarmarkt&query_place_id=ChIJFYINSvOhw0cRbeLaLwr0130",
-    "open_hours_json": null,
-    "review_count": 12,
-    "rating": 4.5,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdbWB9JoFVsEpOad_xo1JghELRyj3wEY5Trv6uZm3dNiARDYQGnwm5YzyuiAXPRyTRbif0RHTsWigZkOC4q0g-rRpdV-JFBinGdQoz597cHxhAGbz8BGsUJCUqsGpmuE8-f6v32IQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdbWB9JoFVsEpOad_xo1JghELRyj3wEY5Trv6uZm3dNiARDYQGnwm5YzyuiAXPRyTRbif0RHTsWigZkOC4q0g-rRpdV-JFBinGdQoz597cHxhAGbz8BGsUJCUqsGpmuE8-f6v32IQ=w1000-h750-no",
-    "source_query": "Hypermarket in Sint-Lievens-Houtem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJnSg8H7ahw0cRjjOVJOaAnAA",
-    "name": "Kafabel",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lievens-Houtem",
-    "address": "Kafabel, Keiberg 2, 9521 Sint-Lievens-Houtem",
-    "street": "Keiberg 2",
-    "postal_code": "9521",
-    "region": null,
-    "latitude": 50.927211799999995,
-    "longitude": 3.8794084,
-    "phone": "053 62 57 79",
-    "website": "https://nl-nl.facebook.com/restkafabel/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kafabel&query_place_id=ChIJnSg8H7ahw0cRjjOVJOaAnAA",
-    "open_hours_json": null,
-    "review_count": 126,
-    "rating": 4.4,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd62YKfoZYXf8FSKkdcP_zfbbLNW8ZMB0QA5FfK4YPW167jd_BjjvtyZt_gyRdozrOoIdvsMY9nT3BTZr04C4ACvENae_HKYJAnJKZKgf0Mxqa0UBNja4R1hNitj9qzA-E2frIRpw=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd62YKfoZYXf8FSKkdcP_zfbbLNW8ZMB0QA5FfK4YPW167jd_BjjvtyZt_gyRdozrOoIdvsMY9nT3BTZr04C4ACvENae_HKYJAnJKZKgf0Mxqa0UBNja4R1hNitj9qzA-E2frIRpw=w1000-h750-no",
-    "source_query": "Halal restaurant in Sint-Lievens-Houtem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJ3_ppfQGhw0cR8DuPQHUazC8",
-    "name": "MK Food & Drinks",
-    "type": "hypermarket",
-    "category": "hypermarket",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lievens-Houtem",
-    "address": "MK Food & Drinks, Marktplein 59, 9520 Sint-Lievens-Houtem",
-    "street": "Marktplein 59",
-    "postal_code": "9520",
-    "region": null,
-    "latitude": 50.9204929,
-    "longitude": 3.8546853,
-    "phone": null,
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=MK%20Food%20%26%20Drinks&query_place_id=ChIJ3_ppfQGhw0cR8DuPQHUazC8",
-    "open_hours_json": {
-      "Monday": [
-        "11 am–8 pm"
-      ],
-      "Tuesday": [
-        "11 am–8 pm"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "11 am–8 pm"
-      ],
-      "Friday": [
-        "11 am–8 pm"
-      ],
-      "Saturday": [
-        "11 am–8 pm"
-      ],
-      "Sunday": [
-        "11 am–8 pm"
-      ]
-    },
-    "review_count": 3,
-    "rating": 2.3,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLes0R9qPGSXiTL5eXI0uM_BvtEvneI7zNgnpHzwf9lWTb_vWB1VqUdJVnJI9IDJOfx8hINHElkfsZ5RY8Hm0RFe7Wy2WqG1npaeHVeyXz0TIQLOGJncC6_YRpd-9L8wYFexrA4=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLes0R9qPGSXiTL5eXI0uM_BvtEvneI7zNgnpHzwf9lWTb_vWB1VqUdJVnJI9IDJOfx8hINHElkfsZ5RY8Hm0RFe7Wy2WqG1npaeHVeyXz0TIQLOGJncC6_YRpd-9L8wYFexrA4=w1000-h750-no",
-    "source_query": "Hypermarket in Sint-Lievens-Houtem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJf0qzgEWgw0cRaOUY_i-1ipc",
-    "name": "Markthal Sint-Lievens-Houtem",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lievens-Houtem",
-    "address": "Markthal Sint-Lievens-Houtem, Marktplein, 9520 Sint-Lievens-Houtem",
-    "street": "Marktplein",
-    "postal_code": "9520",
-    "region": null,
-    "latitude": 50.9204173,
-    "longitude": 3.8578677999999997,
-    "phone": null,
-    "website": "http://www.sint-lievens-houtem.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Markthal%20Sint-Lievens-Houtem&query_place_id=ChIJf0qzgEWgw0cRaOUY_i-1ipc",
-    "open_hours_json": {
-      "Monday": [
-        "Open 24 hours"
-      ],
-      "Tuesday": [
-        "Open 24 hours"
-      ],
-      "Wednesday": [
-        "Open 24 hours"
-      ],
-      "Thursday": [
-        "Open 24 hours"
-      ],
-      "Friday": [
-        "Open 24 hours"
-      ],
-      "Saturday": [
-        "Open 24 hours"
-      ],
-      "Sunday": [
-        "Open 24 hours"
-      ]
-    },
-    "review_count": 326,
-    "rating": 4.2,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeIqNoJa4pakqe3GGxaxm_VWqG9p8dLXztqhJZuQQEjtlmR33x8rk-pjKc5hKT0DVl_x5cubGmvUWaqcL-hJmytk9Ht1MwJrNV9yhz2K5KxUQxfpGBzZMNhB3iNn_QwyBNzMElX7riZVfPQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeIqNoJa4pakqe3GGxaxm_VWqG9p8dLXztqhJZuQQEjtlmR33x8rk-pjKc5hKT0DVl_x5cubGmvUWaqcL-hJmytk9Ht1MwJrNV9yhz2K5KxUQxfpGBzZMNhB3iNn_QwyBNzMElX7riZVfPQ=w1000-h750-no",
-    "source_query": "Hypermarket in Sint-Lievens-Houtem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJje9dpVWfw0cRf7eOXBemWdc",
-    "name": "Nouveaux Comptoirs Alimentation",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lievens-Houtem",
-    "address": "Nouveaux Comptoirs Alimentation, Strijmeers 89, 9520 Sint-Lievens-Houtem",
-    "street": "Strijmeers 89",
-    "postal_code": "9520",
-    "region": null,
-    "latitude": 50.9486491,
-    "longitude": 3.9202858,
-    "phone": "053 80 95 13",
-    "website": "http://www.comptoirsalbert.com/contact.asp",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Nouveaux%20Comptoirs%20Alimentation&query_place_id=ChIJje9dpVWfw0cRf7eOXBemWdc",
-    "open_hours_json": null,
-    "review_count": 4,
-    "rating": 3.0,
-    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=-oiB8-1_BHc6Ks2WIhCKZw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=318.52222&pitch=0&thumbfov=w1000-h750-no",
-    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=-oiB8-1_BHc6Ks2WIhCKZw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=318.52222&pitch=0&thumbfov=w1000-h750-no",
-    "source_query": "Hypermarket in Sint-Lievens-Houtem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJCQ6jRlugw0cRk0cIcPqEXtw",
-    "name": "Okay Sint-Lievens-Houtem",
-    "type": "hypermarket",
-    "category": "hypermarket",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lievens-Houtem",
-    "address": "Okay Sint-Lievens-Houtem, Polbroek 55, 9520 Sint-Lievens-Houtem",
-    "street": "Polbroek 55",
-    "postal_code": "9520",
-    "region": null,
-    "latitude": 50.9160537,
-    "longitude": 3.8531283999999997,
-    "phone": "053 60 84 59",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Okay%20Sint-Lievens-Houtem&query_place_id=ChIJCQ6jRlugw0cRk0cIcPqEXtw",
-    "open_hours_json": {
-      "Monday": [
-        "8 am–7:30 pm"
-      ],
-      "Tuesday": [
-        "8 am–7:30 pm"
-      ],
-      "Wednesday": [
-        "8 am–7:30 pm"
-      ],
-      "Thursday": [
-        "8 am–7:30 pm"
-      ],
-      "Friday": [
-        "8 am–7:30 pm"
-      ],
-      "Saturday": [
-        "8 am–7:30 pm"
-      ],
-      "Sunday": [
-        "8 am–12:30 pm"
-      ]
-    },
-    "review_count": 345,
-    "rating": 4.2,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdIQySZJ4dkSytirD87cUfOimk4V3ZuF7zPJ-s1g4T4DdalW12EU06cvDm5q0CliFRaUlRxgS_bJVGOe4PXZ2NyKoXvpg8bt6BPtWUMDnqtsw_ZLG_LPPg2ccsMDVAM_22a0I-TCg=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdIQySZJ4dkSytirD87cUfOimk4V3ZuF7zPJ-s1g4T4DdalW12EU06cvDm5q0CliFRaUlRxgS_bJVGOe4PXZ2NyKoXvpg8bt6BPtWUMDnqtsw_ZLG_LPPg2ccsMDVAM_22a0I-TCg=w1000-h750-no",
-    "source_query": "Hypermarket in Sint-Lievens-Houtem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJ3f5QpUWgw0cR4D12HK79O3Y",
-    "name": "Pede",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lievens-Houtem",
-    "address": "Pede, Marktplein 58, 9520 Sint-Lievens-Houtem",
-    "street": "Marktplein 58",
-    "postal_code": "9520",
-    "region": null,
-    "latitude": 50.9207682,
-    "longitude": 3.8562667,
-    "phone": "053 60 70 90",
-    "website": "https://www.facebook.com/goudenleeuwhoutem/?ref=page_internal",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pede&query_place_id=ChIJ3f5QpUWgw0cR4D12HK79O3Y",
-    "open_hours_json": null,
-    "review_count": 1458,
-    "rating": 4.4,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdhHZsT2Epbp9MThy7hrPCFF-CAv-PQXz2-HqaMyOu2U0Q6Wof8Q0NfATfeDo0L2IY9IuYtphA9U44v2MFXpgvXGL4CPFtLocLNFnWSsiwWSAEsDSUBgMHPH7TvUpcJP8JrehI=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdhHZsT2Epbp9MThy7hrPCFF-CAv-PQXz2-HqaMyOu2U0Q6Wof8Q0NfATfeDo0L2IY9IuYtphA9U44v2MFXpgvXGL4CPFtLocLNFnWSsiwWSAEsDSUBgMHPH7TvUpcJP8JrehI=w1000-h750-no",
-    "source_query": "Halal restaurant in Sint-Lievens-Houtem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJhevvzk6gw0cRbb-tBybMs2c",
-    "name": "PedeDrinks Sint-Lievens-Houtem",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lievens-Houtem",
-    "address": "PedeDrinks Sint-Lievens-Houtem, Doelstraat 12, 9520 Sint-Lievens-Houtem",
-    "street": "Doelstraat 12",
-    "postal_code": "9520",
-    "region": null,
-    "latitude": 50.9204258,
-    "longitude": 3.8635496,
-    "phone": "053 62 67 30",
-    "website": "https://www.drankenpede.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=PedeDrinks%20Sint-Lievens-Houtem&query_place_id=ChIJhevvzk6gw0cRbb-tBybMs2c",
-    "open_hours_json": {
-      "Monday": [
-        "1–6 pm"
-      ],
-      "Tuesday": [
-        "9 am–12 pm",
-        "1–6 pm"
-      ],
-      "Wednesday": [
-        "9 am–12 pm",
-        "1–6 pm"
-      ],
-      "Thursday": [
-        "9 am–12 pm",
-        "1–6 pm"
-      ],
-      "Friday": [
-        "9 am–12 pm",
-        "1–6 pm"
-      ],
-      "Saturday": [
-        "8:30 am–12 pm",
-        "1–6 pm"
-      ],
-      "Sunday": [
-        "9 am–12 pm"
-      ]
-    },
-    "review_count": 128,
-    "rating": 4.7,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLek-53q7v0vI_tEEjcz1ht3sC2mVolPon9gqlKcgcjqDASnLs5UqRQK6FBNFb_s8mGEzcbDvcHiPFwp32Og8L-LEn5ffoCYaaahxVO8ZtUqWEwHJvFdzr-nmWsZpQX6RX38ORPJ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLek-53q7v0vI_tEEjcz1ht3sC2mVolPon9gqlKcgcjqDASnLs5UqRQK6FBNFb_s8mGEzcbDvcHiPFwp32Og8L-LEn5ffoCYaaahxVO8ZtUqWEwHJvFdzr-nmWsZpQX6RX38ORPJ=w1000-h750-no",
-    "source_query": "Hypermarket in Sint-Lievens-Houtem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJAU9aV06gw0cRXHvOZmqyyx4",
-    "name": "Pizza Memo",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lievens-Houtem",
-    "address": "Pizza Memo, Fabrieksstraat 1, 9520 Sint-Lievens-Houtem",
-    "street": "Fabrieksstraat 1",
-    "postal_code": "9520",
-    "region": null,
-    "latitude": 50.9197163,
-    "longitude": 3.8618626,
-    "phone": "053 39 04 09",
-    "website": "https://pizzakebabmemo.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizza%20Memo&query_place_id=ChIJAU9aV06gw0cRXHvOZmqyyx4",
-    "open_hours_json": {
-      "Monday": [
-        "5–10 pm"
-      ],
-      "Tuesday": [
-        "5–10 pm"
-      ],
-      "Wednesday": [
-        "5–10 pm"
-      ],
-      "Thursday": [
-        "5–10 pm"
-      ],
-      "Friday": [
-        "4–10 pm"
-      ],
-      "Saturday": [
-        "4–10 pm"
-      ],
-      "Sunday": [
-        "4–10 pm"
-      ]
-    },
-    "review_count": 118,
-    "rating": 3.9,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLelvXSzHzfJ9x3-J82JhATYmo9luY_6ToMRvsVWKXxXz0u0X6oj_2lkE4LCmV_qlQoyiJGGBdVPzvhpCPvGF1oTGTewHaqrec1VYAdG-shfqPCjx-i69rLNagZdcLMlNoEh-c8=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLelvXSzHzfJ9x3-J82JhATYmo9luY_6ToMRvsVWKXxXz0u0X6oj_2lkE4LCmV_qlQoyiJGGBdVPzvhpCPvGF1oTGTewHaqrec1VYAdG-shfqPCjx-i69rLNagZdcLMlNoEh-c8=w1000-h750-no",
-    "source_query": "Halal restaurant in Sint-Lievens-Houtem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJpaR4vyihw0cReEiO4OJiZPg",
-    "name": "Promenade 18",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lievens-Houtem",
-    "address": "Promenade 18, Marktplein 18, 9520 Sint-Lievens-Houtem",
-    "street": "Marktplein 18",
-    "postal_code": "9520",
-    "region": null,
-    "latitude": 50.920752,
-    "longitude": 3.8580736,
-    "phone": "0496 04 74 22",
-    "website": "https://promenade18.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Promenade%2018&query_place_id=ChIJpaR4vyihw0cReEiO4OJiZPg",
-    "open_hours_json": {
-      "Monday": [
-        "11:30 am–6 pm"
-      ],
-      "Tuesday": [
-        "11:30 am–6 pm"
-      ],
-      "Wednesday": [
-        "11:30 am–6 pm"
-      ],
-      "Thursday": [
-        "11:30 am–10 pm"
-      ],
-      "Friday": [
-        "11:30 am–10 pm"
-      ],
-      "Saturday": [
-        "Closed"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 103,
-    "rating": 4.7,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd4U_ZkQYEmcHcVsTA7BI2NrcFebuEXwjuJtzguOwcdd1rupeaSZVP0f6x5xKK4bawBCfUnTGzEsH8XudSAS8311STwt3cPgyckQuOsSwv870vJsOyoLSY5Aegiilen1XwmdTo=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd4U_ZkQYEmcHcVsTA7BI2NrcFebuEXwjuJtzguOwcdd1rupeaSZVP0f6x5xKK4bawBCfUnTGzEsH8XudSAS8311STwt3cPgyckQuOsSwv870vJsOyoLSY5Aegiilen1XwmdTo=w1000-h750-no",
-    "source_query": "Halal restaurant in Sint-Lievens-Houtem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJJ3hkneKhw0cRkxMOe0pJeFU",
-    "name": "Sint Lievens Sushihuis",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lievens-Houtem",
-    "address": "Sint Lievens Sushihuis, Krabbenijkstraat 102A, 9520 Sint-Lievens-Houtem",
-    "street": "Krabbenijkstraat 102A",
-    "postal_code": "9520",
-    "region": null,
-    "latitude": 50.9210548,
-    "longitude": 3.8708242999999998,
-    "phone": "053 39 32 23",
-    "website": "https://www.one2three.app/sintlievenssushihuis/menu",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sint%20Lievens%20Sushihuis&query_place_id=ChIJJ3hkneKhw0cRkxMOe0pJeFU",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "2:30–9:30 pm"
-      ],
-      "Wednesday": [
-        "2:30–9:30 pm"
-      ],
-      "Thursday": [
-        "2:30–9:30 pm"
-      ],
-      "Friday": [
-        "2:30–9:30 pm"
-      ],
-      "Saturday": [
-        "11 am–9:30 pm"
-      ],
-      "Sunday": [
-        "11 am–9:30 pm"
-      ]
-    },
-    "review_count": 88,
-    "rating": 4.2,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdeg9tTT1pGb7T-7ZJZYu3y_Hj4bebwCfocYC-OL8IaxFpndRw1YQ-2zS9y9sor0zhSXTv4HMwtPs-7istdvnvkGVo0jvpd3wUeidMLOzOYR-8vKDkH7fPJE2VJly1kswhrh6rJ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdeg9tTT1pGb7T-7ZJZYu3y_Hj4bebwCfocYC-OL8IaxFpndRw1YQ-2zS9y9sor0zhSXTv4HMwtPs-7istdvnvkGVo0jvpd3wUeidMLOzOYR-8vKDkH7fPJE2VJly1kswhrh6rJ=w1000-h750-no",
-    "source_query": "Halal restaurant in Sint-Lievens-Houtem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJywgkdU-gw0cRiErgSaoYg4A",
-    "name": "Traiteur Roo'ken",
-    "type": "butcher",
-    "category": "butcher",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lievens-Houtem",
-    "address": "Traiteur Roo'ken, Marktplein 23/002, 9520 Sint-Lievens-Houtem",
-    "street": "Marktplein 23/002",
-    "postal_code": "9520",
-    "region": null,
-    "latitude": 50.920226,
-    "longitude": 3.8572382,
-    "phone": "053 62 96 74",
-    "website": "https://slagerijrooken.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Traiteur%20Roo%27ken&query_place_id=ChIJywgkdU-gw0cRiErgSaoYg4A",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "7 am–6 pm"
-      ],
-      "Wednesday": [
-        "7 am–6 pm"
-      ],
-      "Thursday": [
-        "7 am–6 pm"
-      ],
-      "Friday": [
-        "7 am–6 pm"
-      ],
-      "Saturday": [
-        "7 am–4 pm"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 42,
-    "rating": 4.4,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3awtDSbwpfOCGOxynmiaxk_IZUrBq1b-7_AVjB_cj_MPEvEOxDvJKrjF6mByY4SaTQ5iY8elT0cuUAL0p4sOutukuFymfzlKpC1ErjIdeX4TFiy1NJEUuuHx9bU1-Wo7yXBpD=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3awtDSbwpfOCGOxynmiaxk_IZUrBq1b-7_AVjB_cj_MPEvEOxDvJKrjF6mByY4SaTQ5iY8elT0cuUAL0p4sOutukuFymfzlKpC1ErjIdeX4TFiy1NJEUuuHx9bU1-Wo7yXBpD=w1000-h750-no",
-    "source_query": "Hypermarket in Sint-Lievens-Houtem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJM_cyBKRtw0cRIfq85IfKO3k",
-    "name": "Auberge Du Pêcheur",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Martens-Latem",
-    "address": "Auberge Du Pêcheur, Pontstraat 41, 9831 Sint-Martens-Latem",
-    "street": "Pontstraat 41",
-    "postal_code": "9831",
-    "region": null,
-    "latitude": 51.004371799999994,
-    "longitude": 3.6022201999999997,
-    "phone": "09 282 31 44",
-    "website": "http://www.auberge-du-pecheur.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Auberge%20Du%20P%C3%AAcheur&query_place_id=ChIJM_cyBKRtw0cRIfq85IfKO3k",
-    "open_hours_json": null,
-    "review_count": 1247,
-    "rating": 4.3,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-X9UYsSS3Ci7Cb1Bw2euWn9Pah5gNObzvEvVX350fHaMzmeOpHQc3SZNy5MHfqucTji2-0JvCZANlK3qyvSuT1Cb3UcTjloauxwPT62Fw-eaxm34GW9xsBabsYgHTHK5bueeRIg=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-X9UYsSS3Ci7Cb1Bw2euWn9Pah5gNObzvEvVX350fHaMzmeOpHQc3SZNy5MHfqucTji2-0JvCZANlK3qyvSuT1Cb3UcTjloauxwPT62Fw-eaxm34GW9xsBabsYgHTHK5bueeRIg=w1000-h750-no",
-    "source_query": "Fish restaurant in Reninge, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJo2xaR4Jtw0cRk7w_CTb86Y0",
-    "name": "Slagerij De Wilde",
-    "type": "butcher",
-    "category": "butcher",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Martens-Latem",
-    "address": "Slagerij De Wilde, Pontstraat 36, 9831 Sint-Martens-Latem",
-    "street": "Pontstraat 36",
-    "postal_code": "9831",
-    "region": null,
-    "latitude": 51.0001069,
-    "longitude": 3.6056785999999996,
-    "phone": "09 245 78 39",
-    "website": "http://www.dewilde-latem.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Slagerij%20De%20Wilde&query_place_id=ChIJo2xaR4Jtw0cRk7w_CTb86Y0",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcg5hWIhd4WL5RZ-6VjvpewcKldR95khpg3pTVp5pcgdDjRoJNKowKKES9-OCMmfNl8CVGSmRGAjEbQagmP6r__ssZrPFnru9qdx5xqwN8jwYwJ2DbiWfQ82J0HEu677hOJSQj_=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcg5hWIhd4WL5RZ-6VjvpewcKldR95khpg3pTVp5pcgdDjRoJNKowKKES9-OCMmfNl8CVGSmRGAjEbQagmP6r__ssZrPFnru9qdx5xqwN8jwYwJ2DbiWfQ82J0HEu677hOJSQj_=w1000-h750-no",
-    "rating": 4.7,
-    "review_count": 37,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJafhGur2Ow0cRJ5xZH5zpBk0",
-    "name": "'t Fruitparadijs",
-    "type": "hypermarket",
-    "category": "hypermarket",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Niklaas",
-    "address": "'t Fruitparadijs, Driekoningenstraat 3, 9100 Sint-Niklaas",
-    "street": "Driekoningenstraat 3",
-    "postal_code": "9100",
-    "region": null,
-    "latitude": 51.1709499,
-    "longitude": 4.1399995999999994,
-    "phone": "03 765 08 84",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%27t%20Fruitparadijs&query_place_id=ChIJafhGur2Ow0cRJ5xZH5zpBk0",
-    "open_hours_json": {
-      "Monday": [
-        "8:30 am–6 pm"
-      ],
-      "Tuesday": [
-        "8:30 am–6 pm"
-      ],
-      "Wednesday": [
-        "8:30 am–6 pm"
-      ],
-      "Thursday": [
-        "Closed"
-      ],
-      "Friday": [
-        "8:30 am–6 pm"
-      ],
-      "Saturday": [
-        "8:30 am–4 pm"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 20,
-    "rating": 4.3,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc1ghQ8TVs7bFz7y8JRQ3m4cIqQuqtAuJMp6Ooz4jVqcxGUyC3OQN4P26qwO9fvMDViT7XaA8Z5zkj2NY1q4kDd2fTk-JuTmzY6cex_KfjZ30-tSahSDU5MewzztPnOCp_eWPWtuw=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc1ghQ8TVs7bFz7y8JRQ3m4cIqQuqtAuJMp6Ooz4jVqcxGUyC3OQN4P26qwO9fvMDViT7XaA8Z5zkj2NY1q4kDd2fTk-JuTmzY6cex_KfjZ30-tSahSDU5MewzztPnOCp_eWPWtuw=w1000-h750-no",
-    "source_query": "Hypermarket in Sint-Niklaas, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJ98ftvPaLw0cRWTo1bmivL2c",
-    "name": "'t Korennaer",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Niklaas",
-    "address": "'t Korennaer, Nieuwkerkenstraat 4, 9100 Sint-Niklaas",
-    "street": "Nieuwkerkenstraat 4",
-    "postal_code": "9100",
-    "region": null,
-    "latitude": 51.1929034,
-    "longitude": 4.1781897,
-    "phone": "03 778 08 45",
-    "website": "http://www.korennaer.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%27t%20Korennaer&query_place_id=ChIJ98ftvPaLw0cRWTo1bmivL2c",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "12–2 pm",
-        "7–9 pm"
-      ],
-      "Friday": [
-        "12–2 pm",
-        "7–9 pm"
-      ],
-      "Saturday": [
-        "7–9 pm"
-      ],
-      "Sunday": [
-        "12–2 pm",
-        "7–9 pm"
-      ]
-    },
-    "review_count": 410,
-    "rating": 4.7,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcS3yy0mMyJ7cawQTQDKya0zdfNHNwCfsfm8UTTOVDLVK6KrlXKItFJx1_2Wm86N_GydiTOb_plE05osbPpRVmBrnzi5nO_Zvsupg0HSTbkCzUwzZUGoFv9PviWS1tZ-1jskS0=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcS3yy0mMyJ7cawQTQDKya0zdfNHNwCfsfm8UTTOVDLVK6KrlXKItFJx1_2Wm86N_GydiTOb_plE05osbPpRVmBrnzi5nO_Zvsupg0HSTbkCzUwzZUGoFv9PviWS1tZ-1jskS0=w1000-h750-no",
-    "source_query": "Fish restaurant in Sint-Niklaas, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJbwDL2yuMw0cRhc0kH5781SA",
-    "name": "A.S.Adventure",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Niklaas",
-    "address": "A.S.Adventure, Waasland Shopping Center, Kapelstraat 100, 9100 Sint-Niklaas",
-    "street": "Waasland Shopping Center, Kapelstraat 100",
-    "postal_code": "9100",
-    "region": null,
-    "latitude": 51.1542819,
-    "longitude": 4.1539095999999995,
-    "phone": "03 777 04 39",
-    "website": "https://www.asadventure.com/nl/winkels/sint-niklaas.html?utm_source=google&utm_medium=organic&utm_content=BE403&utm_campaign=localmaps",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=A.S.Adventure&query_place_id=ChIJbwDL2yuMw0cRhc0kH5781SA",
-    "open_hours_json": {
-      "Monday": [
-        "10 am–8 pm"
-      ],
-      "Tuesday": [
-        "10 am–8 pm"
-      ],
-      "Wednesday": [
-        "10 am–8 pm"
-      ],
-      "Thursday": [
-        "10 am–8 pm"
-      ],
-      "Friday": [
-        "10 am–9 pm"
-      ],
-      "Saturday": [
-        "10 am–8 pm"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 522,
-    "rating": 4.3,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcmzJymsc-9-7u0KMIbwq20MVvavuGLPE6qIu1-YmJjy3dO3TrJJzmbJbIUaISXgnFrv8ZBSXUUi1yx33s2rTSV7ClyKe7UkwiIdEJ0RDmkxG-OmDg6h7Ep-PeHuevPZoPI6mI=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcmzJymsc-9-7u0KMIbwq20MVvavuGLPE6qIu1-YmJjy3dO3TrJJzmbJbIUaISXgnFrv8ZBSXUUi1yx33s2rTSV7ClyKe7UkwiIdEJ0RDmkxG-OmDg6h7Ep-PeHuevPZoPI6mI=w1000-h750-no",
-    "source_query": "Hypermarket in Sint-Niklaas, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJ7f6Ir-qOw0cR2smQrqJKWII",
-    "name": "Adel Supermarkt",
-    "type": "hypermarket",
-    "category": "hypermarket",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Niklaas",
-    "address": "Adel Supermarkt, Plezantstraat 154, 9100 Sint-Niklaas",
-    "street": "Plezantstraat 154",
-    "postal_code": "9100",
-    "region": null,
-    "latitude": 51.168879999999994,
-    "longitude": 4.130402999999999,
-    "phone": "03 776 70 51",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Adel%20Supermarkt&query_place_id=ChIJ7f6Ir-qOw0cR2smQrqJKWII",
-    "open_hours_json": {
-      "Monday": [
-        "9 am–1 am"
-      ],
-      "Tuesday": [
-        "9 am–1 am"
-      ],
-      "Wednesday": [
-        "9 am–1 am"
-      ],
-      "Thursday": [
-        "9 am–1 am"
-      ],
-      "Friday": [
-        "9 am–2 am"
-      ],
-      "Saturday": [
-        "9 am–2 am"
-      ],
-      "Sunday": [
-        "9 am–1 am"
-      ]
-    },
-    "review_count": 43,
-    "rating": 4.0,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLct5k7Z5pIr8vL-8wwkOZYl_c0w7_7MH-0DiyFrh662CpMOfa0POU3myIxB-LBqlWEuhe8wGi3n5AXbAj9qv5vgqeYAND444C0lsXHWQ_V0Skdn0b4PPWnPFCzcBo5xc2PLaHnt=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLct5k7Z5pIr8vL-8wwkOZYl_c0w7_7MH-0DiyFrh662CpMOfa0POU3myIxB-LBqlWEuhe8wGi3n5AXbAj9qv5vgqeYAND444C0lsXHWQ_V0Skdn0b4PPWnPFCzcBo5xc2PLaHnt=w1000-h750-no",
-    "source_query": "Hypermarket in Sint-Niklaas, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJhUJsn-GPw0cRjF3wtncc1VM",
-    "name": "Afghan Belg Super market",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Niklaas",
-    "address": "Afghan Belg Super market, Houtbriel 2, 9100 Sint-Niklaas",
-    "street": "Houtbriel 2",
-    "postal_code": "9100",
-    "region": null,
-    "latitude": 51.1650755,
-    "longitude": 4.1416955,
-    "phone": "0484 63 28 80",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Afghan%20Belg%20Super%20market&query_place_id=ChIJhUJsn-GPw0cRjF3wtncc1VM",
-    "open_hours_json": {
-      "Monday": [
-        "9 am–9 pm"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "9 am–9 pm"
-      ],
-      "Thursday": [
-        "9 am–9 pm"
-      ],
-      "Friday": [
-        "9 am–9 pm"
-      ],
-      "Saturday": [
-        "9 am–9 pm"
-      ],
-      "Sunday": [
-        "9 am–9 pm"
-      ]
-    },
-    "review_count": 4,
-    "rating": 4.8,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLejA0moq2a4QE_JknhDawRrmZSDXK0rDPDt9T9_d5kaNTvZU60-X_Op30lfLgKL6eGgGUFNP_jtiT_ShB_Vt1vdizZPM1ypQEf9Wc7JPfPGe_m0j-41cArjZyfQsKYdEFO4mVrQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLejA0moq2a4QE_JknhDawRrmZSDXK0rDPDt9T9_d5kaNTvZU60-X_Op30lfLgKL6eGgGUFNP_jtiT_ShB_Vt1vdizZPM1ypQEf9Wc7JPfPGe_m0j-41cArjZyfQsKYdEFO4mVrQ=w1000-h750-no",
-    "source_query": "Hypermarket in Sint-Niklaas, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJA1bbLaKOw0cR08n3w-ixV5A",
-    "name": "Al Salem Slagerij",
-    "type": "butcher",
-    "category": "butcher",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Niklaas",
-    "address": "Al Salem Slagerij, Truweelstraat 122, 9100 Sint-Niklaas",
-    "street": "Truweelstraat 122",
-    "postal_code": "9100",
-    "region": null,
-    "latitude": 51.1711144,
-    "longitude": 4.1497771,
-    "phone": "0467 83 17 45",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Al%20Salem%20Slagerij&query_place_id=ChIJA1bbLaKOw0cR08n3w-ixV5A",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeSajCn4S3lz-Q58L_InhbmNDb7z9x44taFKMl9wDe2bzUuqOQDkKkYa9vJpyBcHKuAcpbkx6W1j_LQMV-51QUknLc9B4CzUk-dIL4rxYcD1lCFxP9XBocwcd1FBlfW9XazO_DCPg=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeSajCn4S3lz-Q58L_InhbmNDb7z9x44taFKMl9wDe2bzUuqOQDkKkYa9vJpyBcHKuAcpbkx6W1j_LQMV-51QUknLc9B4CzUk-dIL4rxYcD1lCFxP9XBocwcd1FBlfW9XazO_DCPg=w1000-h750-no",
-    "rating": 4.4,
-    "review_count": 32,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJ5TvyBkqPw0cR1u5qjMNykow",
-    "name": "Al Taj Market - ماركت السلام",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Niklaas",
-    "address": "Al Taj Market - ماركت السلام, Stationsplein 6C, 9100 Sint-Niklaas",
-    "street": "Stationsplein 6C",
-    "postal_code": "9100",
-    "region": null,
-    "latitude": 51.170780099999995,
-    "longitude": 4.1427855,
-    "phone": null,
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Al%20Taj%20Market%20-%20%D9%85%D8%A7%D8%B1%D9%83%D8%AA%20%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85&query_place_id=ChIJ5TvyBkqPw0cR1u5qjMNykow",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdAhrRdZHjMJ4ZGh7HbvrFjPAsGzEvQf1_MGRPjdB6kQ8yqJDGTjNStx2Fz-iEZ59nCJNqp2Ul0pV-xcOqxg0M4InfT8rzh5S6Hqb4fnTHGVunoX2z4kDY2eWHcHp4Xax9rpU7b9p4ElbRS=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdAhrRdZHjMJ4ZGh7HbvrFjPAsGzEvQf1_MGRPjdB6kQ8yqJDGTjNStx2Fz-iEZ59nCJNqp2Ul0pV-xcOqxg0M4InfT8rzh5S6Hqb4fnTHGVunoX2z4kDY2eWHcHp4Xax9rpU7b9p4ElbRS=w1000-h750-no",
-    "rating": 4.3,
-    "review_count": 23,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJ814EoCiPw0cRyS3ydoGBdJY",
-    "name": "Amazing foods (Asian Supermarkt)",
-    "type": "hypermarket",
-    "category": "hypermarket",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Niklaas",
-    "address": "Amazing foods (Asian Supermarkt), Stationsstraat 112, 9100 Sint-Niklaas",
-    "street": "Stationsstraat 112",
-    "postal_code": "9100",
-    "region": null,
-    "latitude": 51.1698145,
-    "longitude": 4.1422773,
-    "phone": "0469 19 61 11",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Amazing%20foods%20%28Asian%20Supermarkt%29&query_place_id=ChIJ814EoCiPw0cRyS3ydoGBdJY",
-    "open_hours_json": {
-      "Monday": [
-        "10 am–8 pm"
-      ],
-      "Tuesday": [
-        "10 am–8 pm"
-      ],
-      "Wednesday": [
-        "10 am–8 pm"
-      ],
-      "Thursday": [
-        "10 am–8 pm"
-      ],
-      "Friday": [
-        "10 am–8 pm"
-      ],
-      "Saturday": [
-        "10 am–8 pm"
-      ],
-      "Sunday": [
-        "10 am–8 pm"
-      ]
-    },
-    "review_count": 26,
-    "rating": 4.4,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcyKTS1FIKzmsqRSg_YhIE6BHvt3XacD06Ro7HmvlJmUsB2xV_4rDDTvPY82Nr_JIdBc97NwOpLe58PbqdCTR1vLymiZBD0dZHXeToHJUTriD6F07qvblnvRnmPG1d8dHd0L2xp5zj22KYJ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcyKTS1FIKzmsqRSg_YhIE6BHvt3XacD06Ro7HmvlJmUsB2xV_4rDDTvPY82Nr_JIdBc97NwOpLe58PbqdCTR1vLymiZBD0dZHXeToHJUTriD6F07qvblnvRnmPG1d8dHd0L2xp5zj22KYJ=w1000-h750-no",
-    "source_query": "Hypermarket in Sint-Niklaas, Flanders, BE",
     "moderation_status": "approved",
     "is_active": true,
     "verification_status": "UNVERIFIED",
