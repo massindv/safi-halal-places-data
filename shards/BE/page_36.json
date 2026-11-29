@@ -1,5 +1,108 @@
 [
   {
+    "place_id": "ChIJ9RF7feIfwkcRY-xG_FgcDSQ",
+    "name": "La Vache Rouge restaurant",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Walcourt",
+    "address": "La Vache Rouge restaurant, Rue de Charleroi 3, 5650 Walcourt",
+    "street": "Rue de Charleroi 3",
+    "postal_code": "5650",
+    "region": null,
+    "latitude": 50.248279499999995,
+    "longitude": 4.5106825,
+    "phone": "0485 20 02 39",
+    "website": "https://www.lavacherouge.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Vache%20Rouge%20restaurant&query_place_id=ChIJ9RF7feIfwkcRY-xG_FgcDSQ",
+    "open_hours_json": {
+      "Monday": [
+        "6:30–10 pm"
+      ],
+      "Tuesday": [
+        "Closed"
+      ],
+      "Wednesday": [
+        "6:30–10 pm"
+      ],
+      "Thursday": [
+        "6:30–10 pm"
+      ],
+      "Friday": [
+        "12–2:30 pm",
+        "6:30–10 pm"
+      ],
+      "Saturday": [
+        "12–2:30 pm",
+        "6–10 pm"
+      ],
+      "Sunday": [
+        "12–2:30 pm",
+        "6–10 pm"
+      ]
+    },
+    "review_count": 1271,
+    "rating": 3.9,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfG1uD73YKSu-JEMPZ6FoS8Ib0e2No238Ch4ot0GHBLxIJRUedLd33wWH83TDV3Vrk6JgQ-lq1OG30qcdxDir_j0tg_xOuLXo0DdCsGYMLM3DRrPN1v5jT0bO7CgUQ4xo_xN5rA=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfG1uD73YKSu-JEMPZ6FoS8Ib0e2No238Ch4ot0GHBLxIJRUedLd33wWH83TDV3Vrk6JgQ-lq1OG30qcdxDir_j0tg_xOuLXo0DdCsGYMLM3DRrPN1v5jT0bO7CgUQ4xo_xN5rA=w1000-h750-no",
+    "source_query": "Halal restaurant in Walcourt, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ07y9xwofwkcR8Acb5f1YhJY",
+    "name": "La Walcourtoisie",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Walcourt",
+    "address": "La Walcourtoisie, Rue de la Station 124, 5650 Walcourt",
+    "street": "Rue de la Station 124",
+    "postal_code": "5650",
+    "region": null,
+    "latitude": 50.259214899999996,
+    "longitude": 4.4361641999999994,
+    "phone": "0496 29 87 94",
+    "website": "https://lawalcourtoisie.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Walcourtoisie&query_place_id=ChIJ07y9xwofwkcR8Acb5f1YhJY",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "Closed"
+      ],
+      "Wednesday": [
+        "3–6 pm"
+      ],
+      "Thursday": [
+        "3–6 pm"
+      ],
+      "Friday": [
+        "3–6 pm"
+      ],
+      "Saturday": [
+        "10 am–1 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 5,
+    "rating": 4.8,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfp1XSeZkPa52Ot5Lslr4_WNu4_GVntGFRExv64x0sQ2_15swXUyOzVdizwFNZcbxLc12IJobx3TXyUUR-0Bezt5tRGbqXrl_1Jrn8WLJRx0amV8h1bv6JB7YrT8g-qcJoX0AHM2NQ5OG1l=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfp1XSeZkPa52Ot5Lslr4_WNu4_GVntGFRExv64x0sQ2_15swXUyOzVdizwFNZcbxLc12IJobx3TXyUUR-0Bezt5tRGbqXrl_1Jrn8WLJRx0amV8h1bv6JB7YrT8g-qcJoX0AHM2NQ5OG1l=w1000-h750-no",
+    "source_query": "Hypermarket in Walcourt, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
     "place_id": "ChIJVU1JskQfwkcRlY-TUuRJL78",
     "name": "La cuisine des Compagnons",
     "type": "restaurant",
@@ -11586,8 +11689,8 @@
     "phone": "0485 72 13 02",
     "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Slagerij%20Aaliyah%20%26%20algemene%20voeding&query_place_id=ChIJ-3pXCjDvw0cR1xr5HuXjOOU",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_eu_H91Biu3tqo728SNpEX-bKqkTw0UlzzXk_-s-EiyckeYvoXleKdRR8wKukOQpWECfSMOP5yF9OG4fzlZDk8KV3xuzTzlLKmW9_46NTzDGn19DSNu91hMUOyRHGbJ1pSxk=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_eu_H91Biu3tqo728SNpEX-bKqkTw0UlzzXk_-s-EiyckeYvoXleKdRR8wKukOQpWECfSMOP5yF9OG4fzlZDk8KV3xuzTzlLKmW9_46NTzDGn19DSNu91hMUOyRHGbJ1pSxk=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuSGcZ-KgHhMmSshf8KTua30dkW1nPid3jRW56gFDrTsXa1_xelvpLDGOjAQ_GB5q_Fcmn6FHe4oZjzeor6sSdYP75LzJvIrE2dN1ATtjmQNX4TG-Bt1evm0bkxN8s_CYGBRM=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuSGcZ-KgHhMmSshf8KTua30dkW1nPid3jRW56gFDrTsXa1_xelvpLDGOjAQ_GB5q_Fcmn6FHe4oZjzeor6sSdYP75LzJvIrE2dN1ATtjmQNX4TG-Bt1evm0bkxN8s_CYGBRM=w1000-h750-no",
     "rating": 4.3,
     "review_count": 54,
     "verification_status": "UNVERIFIED",
@@ -11724,88 +11827,6 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfErb4lecGLMlSVKKy4BA8Z_H8iYhkLc7l1j2omgNcUQfGRfT_8uzWi1N2niTSTZxiaoJtD6WRI6wiDE1tM6n0bxTVgWa_ag-4YwEgF8EAk4eOqFnhdjiGNCYuZuSLH8uGE1GRv=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfErb4lecGLMlSVKKy4BA8Z_H8iYhkLc7l1j2omgNcUQfGRfT_8uzWi1N2niTSTZxiaoJtD6WRI6wiDE1tM6n0bxTVgWa_ag-4YwEgF8EAk4eOqFnhdjiGNCYuZuSLH8uGE1GRv=w1000-h750-no",
     "source_query": "Mosque in Houffalize, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJlXA0zmoEwEcRk2JkZ-8Yv7E",
-    "name": "Mosquée (Centre Culturel Islamique Du Nord - a.s.b.l.)",
-    "type": "mosque",
-    "category": "mosque",
-    "country": "LU",
-    "country_code": "LU",
-    "city": "Wiltz",
-    "address": "Mosquée (Centre Culturel Islamique Du Nord - a.s.b.l.), 26 Rte de Noertrange, 9543 Wiltz, Luxembourg",
-    "street": "26 Rte de Noertrange",
-    "postal_code": "9543",
-    "region": null,
-    "latitude": 49.9686057,
-    "longitude": 5.9243467999999995,
-    "phone": "+352 26 95 06 81",
-    "website": "https://www.facebook.com/Centre-Culturel-Islamique-du-Nord-709132802545654/?ref=page_internal",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mosqu%C3%A9e%20%28Centre%20Culturel%20Islamique%20Du%20Nord%20-%20a.s.b.l.%29&query_place_id=ChIJlXA0zmoEwEcRk2JkZ-8Yv7E",
-    "open_hours_json": null,
-    "review_count": 9,
-    "rating": 5.0,
-    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=3jmvdQdqi0aqoicUSBiQZw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=352.99384&pitch=0&thumbfov=w1000-h750-no",
-    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=3jmvdQdqi0aqoicUSBiQZw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=352.99384&pitch=0&thumbfov=w1000-h750-no",
-    "source_query": "Mosque in Houffalize, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJwytRi3wWw0cRqQezPfrMj2A",
-    "name": "Bistronoom",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Wortegem-Petegem",
-    "address": "Bistronoom, Waregemseweg 155, 9790 Wortegem-Petegem",
-    "street": "Waregemseweg 155",
-    "postal_code": "9790",
-    "region": null,
-    "latitude": 50.8710975,
-    "longitude": 3.4605555,
-    "phone": "056 61 11 22",
-    "website": "http://www.bistronoom.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistronoom&query_place_id=ChIJwytRi3wWw0cRqQezPfrMj2A",
-    "open_hours_json": {
-      "Monday": [
-        "12–1:30 pm",
-        "7–9 pm"
-      ],
-      "Tuesday": [
-        "12–1:30 pm"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "12–1:30 pm",
-        "7–9 pm"
-      ],
-      "Friday": [
-        "12–1:30 pm",
-        "7–9 pm"
-      ],
-      "Saturday": [
-        "7–9 pm"
-      ],
-      "Sunday": [
-        "12–1:30 pm",
-        "7–8:30 pm"
-      ]
-    },
-    "review_count": 181,
-    "rating": 4.4,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcXwnS-s8419srHviW-qE3FNnPuuTJPWTTESufv5X49wYIMuUjd7iYaMFWk28jtqoJFMd7IPcelFX-p18zw4Hpx4W6a2XXeQd1HjwPExxiMBifmsmWlBPj9CfXkmrAGMfIRfaA0=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcXwnS-s8419srHviW-qE3FNnPuuTJPWTTESufv5X49wYIMuUjd7iYaMFWk28jtqoJFMd7IPcelFX-p18zw4Hpx4W6a2XXeQd1HjwPExxiMBifmsmWlBPj9CfXkmrAGMfIRfaA0=w1000-h750-no",
-    "source_query": "Moroccan restaurant in Waregem, Flanders, BE",
     "moderation_status": "approved",
     "is_active": true,
     "verification_status": "UNVERIFIED",
