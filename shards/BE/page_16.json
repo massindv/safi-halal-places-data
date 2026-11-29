@@ -1,5 +1,105 @@
 [
   {
+    "place_id": "ChIJhWrl1Bzb3EcRcYkTMHMx5bQ",
+    "name": "Van Oost / Pascal",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Heuvelland",
+    "address": "Van Oost / Pascal, Kemmelbergweg 2, 8958 Heuvelland",
+    "street": "Kemmelbergweg 2",
+    "postal_code": "8958",
+    "region": null,
+    "latitude": 50.781607,
+    "longitude": 2.7723172,
+    "phone": "057 44 57 22",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Van%20Oost%20%2F%20Pascal&query_place_id=ChIJhWrl1Bzb3EcRcYkTMHMx5bQ",
+    "open_hours_json": {
+      "Monday": [
+        "8:30 am–7 pm"
+      ],
+      "Tuesday": [
+        "8:30 am–7 pm"
+      ],
+      "Wednesday": [
+        "8:30 am–7 pm"
+      ],
+      "Thursday": [
+        "8:30 am–7 pm"
+      ],
+      "Friday": [
+        "8:30 am–7 pm"
+      ],
+      "Saturday": [
+        "8:30 am–7 pm"
+      ],
+      "Sunday": [
+        "9 am–12 pm"
+      ]
+    },
+    "review_count": 1,
+    "rating": 4.0,
+    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=c0nvNnF4HegxVCGQONOqiA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=134.03133&pitch=0&thumbfov=w1000-h750-no",
+    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=c0nvNnF4HegxVCGQONOqiA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=134.03133&pitch=0&thumbfov=w1000-h750-no",
+    "source_query": "Hypermarket in Reningelst, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJhWrl1Bzb3EcRhwwmRAYPksg",
+    "name": "Voedingszaak Finesse / Lemahieu Els",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Heuvelland",
+    "address": "Voedingszaak Finesse / Lemahieu Els, Kemmelbergweg 2, 8958 Heuvelland",
+    "street": "Kemmelbergweg 2",
+    "postal_code": "8958",
+    "region": null,
+    "latitude": 50.7816395,
+    "longitude": 2.7724238,
+    "phone": "057 44 57 22",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Voedingszaak%20Finesse%20%2F%20Lemahieu%20Els&query_place_id=ChIJhWrl1Bzb3EcRhwwmRAYPksg",
+    "open_hours_json": {
+      "Monday": [
+        "7:30 am–6:30 pm"
+      ],
+      "Tuesday": [
+        "7:30 am–6:30 pm"
+      ],
+      "Wednesday": [
+        "7:30 am–6:30 pm"
+      ],
+      "Thursday": [
+        "Closed"
+      ],
+      "Friday": [
+        "7:30 am–6:30 pm"
+      ],
+      "Saturday": [
+        "7:30 am–6:30 pm"
+      ],
+      "Sunday": [
+        "7:30 am–12:30 pm"
+      ]
+    },
+    "review_count": 28,
+    "rating": 4.8,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdajImprGAe4iiTM-0vD_oIQsbUcxKX19QG7J57Br2PFlpbM6SGEGA-DSD5yxdws7atzKl_GzjkyEg-j-JSZsYTjadjq2DYdJq6m7NQ7qxp8SG61Hm4dWfhF5NAUe_rw_fmO0GD=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdajImprGAe4iiTM-0vD_oIQsbUcxKX19QG7J57Br2PFlpbM6SGEGA-DSD5yxdws7atzKl_GzjkyEg-j-JSZsYTjadjq2DYdJq6m7NQ7qxp8SG61Hm4dWfhF5NAUe_rw_fmO0GD=w1000-h750-no",
+    "source_query": "Hypermarket in Reningelst, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
     "place_id": "ChIJg2QmoWtnwUcR0BXWh3ZsXLc",
     "name": "Vitala Beauty & Wellness",
     "type": "restaurant",
@@ -8147,32 +8247,6 @@
     "verification_evidence": null
   },
   {
-    "place_id": "ChIJG_2rsXA3w0cRUZ2KjbB8V_Y",
-    "name": "Resto & snack Istanbul",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Izegem",
-    "address": "Resto & snack Istanbul, Grote Markt 19, 8870 Izegem",
-    "street": "Grote Markt 19",
-    "postal_code": "8870",
-    "region": null,
-    "latitude": 50.920697999999994,
-    "longitude": 3.2155598999999997,
-    "phone": "0465 58 02 77",
-    "website": "http://www.snack-istanbul.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Resto%20%26%20snack%20Istanbul&query_place_id=ChIJG_2rsXA3w0cRUZ2KjbB8V_Y",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdeSNFUE-Q1dtRUg31WRytRXHA3uoV8l6eo-N1mP_P4Q1R_pagSbZ94hI2bwGbfb8FRUcCDAdbTuLXKBnSt5BfyhsZ0URg9jumistCOel4ApZwTGceyJgNK4MrHBLhzIg7QiTW=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdeSNFUE-Q1dtRUg31WRytRXHA3uoV8l6eo-N1mP_P4Q1R_pagSbZ94hI2bwGbfb8FRUcCDAdbTuLXKBnSt5BfyhsZ0URg9jumistCOel4ApZwTGceyJgNK4MrHBLhzIg7QiTW=w1000-h750-no",
-    "rating": 4.0,
-    "review_count": 425,
-    "verification_status": "VERIFIED",
-    "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
     "place_id": "ChIJjfAb3WQ3w0cRQ0JhtkzYfjk",
     "name": "Ristorante Pizzeria La Vita è bella",
     "type": "restaurant",
@@ -9246,8 +9320,8 @@
     "phone": "0467 88 30 00",
     "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Beenhouwerij%20Hamza&query_place_id=ChIJ0fJlkerDw0cRqWy8wCmYZvI",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEq2bR0Iy66HKJhc6LxXu53WnnaAJrq0mdQmPkFt2Udvfg0RF8lpKxF35DSCtNpm62h6H8ecsSJv0OJoiXDP4J3qKm9qI-rTQzjn_Zs-epd28BGuu7xFlqY-rKBTyFppEYmqElNQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEq2bR0Iy66HKJhc6LxXu53WnnaAJrq0mdQmPkFt2Udvfg0RF8lpKxF35DSCtNpm62h6H8ecsSJv0OJoiXDP4J3qKm9qI-rTQzjn_Zs-epd28BGuu7xFlqY-rKBTyFppEYmqElNQ=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdyFUBM3qD48P_800Y7s5T3HqqyS2KBDn1WUYbHsxaVZ8snFo-IQdZ-kdMEU0QEyIArt047nMLqU6XztU5Fg32SavRn5tsIue5tMaxRFBn6NTMJb3l3BUP7oCImdqpynboo5uVqCA=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdyFUBM3qD48P_800Y7s5T3HqqyS2KBDn1WUYbHsxaVZ8snFo-IQdZ-kdMEU0QEyIArt047nMLqU6XztU5Fg32SavRn5tsIue5tMaxRFBn6NTMJb3l3BUP7oCImdqpynboo5uVqCA=w1000-h750-no",
     "rating": 3.8,
     "review_count": 66,
     "verification_status": "UNVERIFIED",
@@ -11219,56 +11293,6 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdHEpGjAZ9Di-EH7o5xfbRhNXNmq9pvPM0ZEEvWGeylOteq8gDa5DXJiVb8nRgeq8kqAVYYGM87R_aeA7DWedfjK45v00v0y_Y0iWZPRzj7jBYFmfHFaTRAv95seWWOH4J-zaHG=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdHEpGjAZ9Di-EH7o5xfbRhNXNmq9pvPM0ZEEvWGeylOteq8gDa5DXJiVb8nRgeq8kqAVYYGM87R_aeA7DWedfjK45v00v0y_Y0iWZPRzj7jBYFmfHFaTRAv95seWWOH4J-zaHG=w1000-h750-no",
     "source_query": "Hypermarket in Jodoigne, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJmYK2dlVxwUcR-NbbUv6-cgM",
-    "name": "McDonald's",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Jodoigne",
-    "address": "McDonald's, Chau. de Hannut 12, 1370 Jodoigne",
-    "street": "Chau. de Hannut 12",
-    "postal_code": "1370",
-    "region": null,
-    "latitude": 50.7215747,
-    "longitude": 4.877794199999999,
-    "phone": "010 61 33 09",
-    "website": "https://mcdonalds.be/nl/restaurants/jodoigne-drive",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=McDonald%27s&query_place_id=ChIJmYK2dlVxwUcR-NbbUv6-cgM",
-    "open_hours_json": {
-      "Monday": [
-        "10 am–12 am"
-      ],
-      "Tuesday": [
-        "10 am–12 am"
-      ],
-      "Wednesday": [
-        "10 am–12 am"
-      ],
-      "Thursday": [
-        "10 am–12 am"
-      ],
-      "Friday": [
-        "10 am–1 am"
-      ],
-      "Saturday": [
-        "10 am–1 am"
-      ],
-      "Sunday": [
-        "10 am–12 am"
-      ]
-    },
-    "review_count": 656,
-    "rating": 3.7,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLekKpKcJTMZ_mFwVknWvfhyS6ldFeP9bHTQvgaDV-uOipQP99Mv1LB8s_tb-1ouUMt8BEM7kEwsQfkbhuMUDdUCYNPGcHPDaSCPisre0kfmhIC0fO9D2_Uab0GqWTIAnH6UyMlQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLekKpKcJTMZ_mFwVknWvfhyS6ldFeP9bHTQvgaDV-uOipQP99Mv1LB8s_tb-1ouUMt8BEM7kEwsQfkbhuMUDdUCYNPGcHPDaSCPisre0kfmhIC0fO9D2_Uab0GqWTIAnH6UyMlQ=w1000-h750-no",
-    "source_query": "Fish restaurant in Jodoigne, Wallonia, BE",
     "moderation_status": "approved",
     "is_active": true,
     "verification_status": "UNVERIFIED",
