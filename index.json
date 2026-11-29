@@ -78,11 +78,11 @@
     },
     "AT": {
       "name": "Austria",
-      "count": 1459,
+      "count": 1461,
       "total_shards": 6,
       "shards_dir": "shards/AT",
       "cities_file": "shards/AT/cities.json",
-      "updated_at": "2026-11-29T20:58:04.542200+00:00"
+      "updated_at": "2026-11-29T23:50:52.286751+00:00"
     },
     "SE": {
       "name": "Sweden",
@@ -141,6 +141,6 @@
       "updated_at": "2026-11-29T22:11:59.915724+00:00"
     }
   },
-  "updated_at": "2026-11-29T23:44:55.851498+00:00",
-  "total_places": 41422
+  "updated_at": "2026-11-29T23:50:52.286751+00:00",
+  "total_places": 41424
 }
