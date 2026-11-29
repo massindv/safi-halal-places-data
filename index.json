@@ -46,11 +46,11 @@
     },
     "ES": {
       "name": "Spain",
-      "count": 1725,
+      "count": 1734,
       "total_shards": 7,
       "shards_dir": "shards/ES",
       "cities_file": "shards/ES/cities.json",
-      "updated_at": "2026-11-28T23:31:43.601400+00:00"
+      "updated_at": "2026-11-29T02:20:13.053893+00:00"
     },
     "IT": {
       "name": "Italy",
@@ -141,6 +141,6 @@
       "updated_at": "2026-11-29T01:27:50.170285+00:00"
     }
   },
-  "updated_at": "2026-11-29T02:10:32.499163+00:00",
-  "total_places": 40956
+  "updated_at": "2026-11-29T02:20:13.053893+00:00",
+  "total_places": 40965
 }
