@@ -62,11 +62,11 @@
     },
     "GB": {
       "name": "United Kingdom",
-      "count": 4156,
+      "count": 4158,
       "total_shards": 17,
       "shards_dir": "shards/GB",
       "cities_file": "shards/GB/cities.json",
-      "updated_at": "2026-11-29T05:07:57.066250+00:00"
+      "updated_at": "2026-11-29T07:30:00.329159+00:00"
     },
     "CH": {
       "name": "Switzerland",
@@ -141,6 +141,6 @@
       "updated_at": "2026-11-29T06:19:29.282634+00:00"
     }
   },
-  "updated_at": "2026-11-29T07:22:20.854309+00:00",
-  "total_places": 41053
+  "updated_at": "2026-11-29T07:30:00.329159+00:00",
+  "total_places": 41055
 }
