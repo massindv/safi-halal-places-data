@@ -38,11 +38,11 @@
     },
     "DE": {
       "name": "Germany",
-      "count": 4274,
+      "count": 4288,
       "total_shards": 18,
       "shards_dir": "shards/DE",
       "cities_file": "shards/DE/cities.json",
-      "updated_at": "2026-11-30T12:31:31.408169+00:00"
+      "updated_at": "2026-11-30T15:26:32.185189+00:00"
     },
     "ES": {
       "name": "Spain",
@@ -141,6 +141,6 @@
       "updated_at": "2026-11-30T14:44:52.190556+00:00"
     }
   },
-  "updated_at": "2026-11-30T15:16:58.453138+00:00",
-  "total_places": 41714
+  "updated_at": "2026-11-30T15:26:32.185189+00:00",
+  "total_places": 41728
 }
