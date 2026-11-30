@@ -1,5 +1,342 @@
 [
   {
+    "place_id": "ChIJMcGfHLmLwEcRBmWKKjzN-Ko",
+    "name": "Krëfel",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Verviers",
+    "address": "Krëfel, Bd des Gérardchamps 118, 4800 Verviers",
+    "street": "Bd des Gérardchamps 118",
+    "postal_code": "4800",
+    "region": null,
+    "latitude": 50.587842599999995,
+    "longitude": 5.849029499999999,
+    "phone": "087 34 18 05",
+    "website": "https://www.krefel.be/fr/magasins/verviers",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kr%C3%ABfel&query_place_id=ChIJMcGfHLmLwEcRBmWKKjzN-Ko",
+    "open_hours_json": {
+      "Monday": [
+        "9:30 am–6:30 pm"
+      ],
+      "Tuesday": [
+        "9:30 am–6:30 pm"
+      ],
+      "Wednesday": [
+        "9:30 am–6:30 pm"
+      ],
+      "Thursday": [
+        "9:30 am–6:30 pm"
+      ],
+      "Friday": [
+        "9:30 am–6:30 pm"
+      ],
+      "Saturday": [
+        "9:30 am–6 pm"
+      ],
+      "Sunday": [
+        "10 am–6 pm"
+      ]
+    },
+    "review_count": 779,
+    "rating": 4.1,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_Rkrg-nCHLlAwvuGF1sQeKVpsb79e6qxGTDk6SxqCfEnAhMEh7VLtHFaswTbTFPc8P6a1aST0WCz3tjLxHkarloUeFf3rK1wWVWJQgl7cLbTfp9rzsgKRRz4uXw0zBgzvhk6v=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_Rkrg-nCHLlAwvuGF1sQeKVpsb79e6qxGTDk6SxqCfEnAhMEh7VLtHFaswTbTFPc8P6a1aST0WCz3tjLxHkarloUeFf3rK1wWVWJQgl7cLbTfp9rzsgKRRz4uXw0zBgzvhk6v=w1000-h750-no",
+    "source_query": "Hypermarket in Verviers, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJgUD91i2LwEcRi7igELW-Exs",
+    "name": "L'Orchestre à Pots",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Verviers",
+    "address": "L'Orchestre à Pots, Rue de l'Harmonie 18, 4800 Verviers",
+    "street": "Rue de l'Harmonie 18",
+    "postal_code": "4800",
+    "region": null,
+    "latitude": 50.5920852,
+    "longitude": 5.857077599999999,
+    "phone": "0491 73 50 40",
+    "website": "https://lorchestreapots.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%27Orchestre%20%C3%A0%20Pots&query_place_id=ChIJgUD91i2LwEcRi7igELW-Exs",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "12:30–6 pm"
+      ],
+      "Wednesday": [
+        "10 am–6 pm"
+      ],
+      "Thursday": [
+        "10 am–6 pm"
+      ],
+      "Friday": [
+        "10 am–6 pm"
+      ],
+      "Saturday": [
+        "10 am–5:30 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 60,
+    "rating": 4.9,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjgrq-XqOpXRCJ0uAaxKzskM_buU1D3WTt5KtGrlKV9w6juapVF71dSINe7uJiTGF2eWSNmserhnhSUjz5Y8mzUXvbU3JtMCX-umKyEaDAAC30t8MO-hKiKbEta-WTsoIQ0Sx1tS9-2E38=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjgrq-XqOpXRCJ0uAaxKzskM_buU1D3WTt5KtGrlKV9w6juapVF71dSINe7uJiTGF2eWSNmserhnhSUjz5Y8mzUXvbU3JtMCX-umKyEaDAAC30t8MO-hKiKbEta-WTsoIQ0Sx1tS9-2E38=w1000-h750-no",
+    "source_query": "Hypermarket in Verviers, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJCf87KuiLwEcRpaPp7RCFrf0",
+    "name": "L'Étoile",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Verviers",
+    "address": "L'Étoile, Rue du Collège 70, 4800 Verviers",
+    "street": "Rue du Collège 70",
+    "postal_code": "4800",
+    "region": null,
+    "latitude": 50.594389299999996,
+    "longitude": 5.863773699999999,
+    "phone": "087 31 10 54",
+    "website": "http://www.resto-etoile.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%27%C3%89toile&query_place_id=ChIJCf87KuiLwEcRpaPp7RCFrf0",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDdHI0D-lkjwL2L8BpWWcJ1_L1EnuFmdRlj4e0q6ZNS1clr4csnZr3HfW_6qaXxBPyIoOC1KsoiJ4fMzwZ-aGAHlrgXpeDUd9kkpBW96KeL3Wz6okZfovopVMREHUH2OPC9iz3qQ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDdHI0D-lkjwL2L8BpWWcJ1_L1EnuFmdRlj4e0q6ZNS1clr4csnZr3HfW_6qaXxBPyIoOC1KsoiJ4fMzwZ-aGAHlrgXpeDUd9kkpBW96KeL3Wz6okZfovopVMREHUH2OPC9iz3qQ=w1000-h750-no",
+    "rating": 4.4,
+    "review_count": 534,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJWbQWOr6LwEcRKYIjmC7VrBw",
+    "name": "L'épée Gourmande",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Verviers",
+    "address": "L'épée Gourmande, Rue Jules Cerexhe 54, 4800 Verviers",
+    "street": "Rue Jules Cerexhe 54",
+    "postal_code": "4800",
+    "region": null,
+    "latitude": 50.5941944,
+    "longitude": 5.8495687,
+    "phone": "087 63 09 66",
+    "website": "https://www.lepeegourmande.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%27%C3%A9p%C3%A9e%20Gourmande&query_place_id=ChIJWbQWOr6LwEcRKYIjmC7VrBw",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdOtzN6XhnRNPryhZOblXg6co70oM9-AcKGEFzAKWv5_dB2pLzv6fNTBNhu3T8DT9lQnMWB3hveqEhGfi_V66tO6hPkyuZVr4UdXPe2j6EgtXz-CKVNhfKHdOhFQ-mVJkmcBM4=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdOtzN6XhnRNPryhZOblXg6co70oM9-AcKGEFzAKWv5_dB2pLzv6fNTBNhu3T8DT9lQnMWB3hveqEhGfi_V66tO6hPkyuZVr4UdXPe2j6EgtXz-CKVNhfKHdOhFQ-mVJkmcBM4=w1000-h750-no",
+    "rating": 4.6,
+    "review_count": 791,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJWQsi8mqLwEcRyF-THIYJd4w",
+    "name": "LUCIANO TRATTORIA POPOLARE",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Verviers",
+    "address": "LUCIANO TRATTORIA POPOLARE, Rue Jules Cerexhe 78, 4800 Verviers",
+    "street": "Rue Jules Cerexhe 78",
+    "postal_code": "4800",
+    "region": null,
+    "latitude": 50.594254799999995,
+    "longitude": 5.8487770999999995,
+    "phone": "087 33 08 32",
+    "website": "https://lucianotrattoria.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=LUCIANO%20TRATTORIA%20POPOLARE&query_place_id=ChIJWQsi8mqLwEcRyF-THIYJd4w",
+    "open_hours_json": {
+      "Monday": [
+        "12–2:30 pm",
+        "6–10:30 pm"
+      ],
+      "Tuesday": [
+        "12–2:30 pm",
+        "6–10:30 pm"
+      ],
+      "Wednesday": [
+        "12–2:30 pm",
+        "6–10:30 pm"
+      ],
+      "Thursday": [
+        "12–2:30 pm",
+        "6–10:30 pm"
+      ],
+      "Friday": [
+        "12–2:30 pm",
+        "6 pm–2 am"
+      ],
+      "Saturday": [
+        "12–2:30 pm",
+        "6 pm–2 am"
+      ],
+      "Sunday": [
+        "12–2:30 pm",
+        "6–10:30 pm"
+      ]
+    },
+    "review_count": 381,
+    "rating": 4.5,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfwWvyiMeM2UnZpuTqOT41mnMSX1zOR2T-CF1T2w9Ys0P-aw3fblPQOFoaYGkumAjF6wCpQaRBcjN7PBVz80lnNSyumQXTvLYaJR_B9hjhL_JhMg9rO78X5A5H7g2I9mWCjHqJ3v-ALVCF0=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfwWvyiMeM2UnZpuTqOT41mnMSX1zOR2T-CF1T2w9Ys0P-aw3fblPQOFoaYGkumAjF6wCpQaRBcjN7PBVz80lnNSyumQXTvLYaJR_B9hjhL_JhMg9rO78X5A5H7g2I9mWCjHqJ3v-ALVCF0=w1000-h750-no",
+    "source_query": "Fish restaurant in Verviers, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJrWu7xSWKwEcR0UzZ_xHIPTg",
+    "name": "La Caille des Fagnes SCRL",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Verviers",
+    "address": "La Caille des Fagnes SCRL, Rue Georges Albert 79/A, 4800 Verviers",
+    "street": "Rue Georges Albert 79/A",
+    "postal_code": "4800",
+    "region": null,
+    "latitude": 50.561291499999996,
+    "longitude": 5.8647687,
+    "phone": "087 27 08 20",
+    "website": "http://www.lacailledesfagnes.be/contact",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Caille%20des%20Fagnes%20SCRL&query_place_id=ChIJrWu7xSWKwEcR0UzZ_xHIPTg",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "10 am–2:30 pm"
+      ],
+      "Wednesday": [
+        "10 am–2:30 pm"
+      ],
+      "Thursday": [
+        "10 am–2:30 pm"
+      ],
+      "Friday": [
+        "10 am–2:30 pm"
+      ],
+      "Saturday": [
+        "10 am–12 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 14,
+    "rating": 4.8,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdiHt4PxdJBlWMkaS7vJ4R4QAjZyrl1DVIpuMa4CEV5gALjxxUbDijXxFUF7t1Iu0i0O-hOy_ahRppq7i-yex03o4GTdwh0UhYXCh7zOQKQtLMa9lPr3AFu0_yXykCHv8L_aFABjA=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdiHt4PxdJBlWMkaS7vJ4R4QAjZyrl1DVIpuMa4CEV5gALjxxUbDijXxFUF7t1Iu0i0O-hOy_ahRppq7i-yex03o4GTdwh0UhYXCh7zOQKQtLMa9lPr3AFu0_yXykCHv8L_aFABjA=w1000-h750-no",
+    "source_query": "Fish restaurant in Verviers, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJnxXcDFKLwEcRiDpv_ZBDXBU",
+    "name": "La Cucina Verviers",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Verviers",
+    "address": "La Cucina Verviers, Pont Saint-Laurent 33, 4800 Verviers",
+    "street": "Pont Saint-Laurent 33",
+    "postal_code": "4800",
+    "region": null,
+    "latitude": 50.5931436,
+    "longitude": 5.859358299999999,
+    "phone": null,
+    "website": "https://la-cucina-verviers.odoo.com/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Cucina%20Verviers&query_place_id=ChIJnxXcDFKLwEcRiDpv_ZBDXBU",
+    "open_hours_json": null,
+    "review_count": 92,
+    "rating": 4.7,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcAGsaSGe_mdi-qT0nXtrmjWh8sdMyA94PWMLl3Zg48_2AvJSlGx_7XHot8zy6RBzpKea7FVwgGPTv54sZsnXRo_uLsUPWXvKOE9e-7-VjLQZ4zstsaB6xa6rhIsqTtd3FKlk0tUWP3n10Z=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcAGsaSGe_mdi-qT0nXtrmjWh8sdMyA94PWMLl3Zg48_2AvJSlGx_7XHot8zy6RBzpKea7FVwgGPTv54sZsnXRo_uLsUPWXvKOE9e-7-VjLQZ4zstsaB6xa6rhIsqTtd3FKlk0tUWP3n10Z=w1000-h750-no",
+    "source_query": "Halal restaurant in Verviers, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ7dFOALyLwEcRM44Ez4QC40A",
+    "name": "La Maison Bleser",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Verviers",
+    "address": "La Maison Bleser, Rue du Peignage 19, 4800 Verviers",
+    "street": "Rue du Peignage 19",
+    "postal_code": "4800",
+    "region": null,
+    "latitude": 50.5900579,
+    "longitude": 5.8465846,
+    "phone": "087 33 04 77",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Maison%20Bleser&query_place_id=ChIJ7dFOALyLwEcRM44Ez4QC40A",
+    "open_hours_json": {
+      "Monday": [
+        "9:30 am–6 pm"
+      ],
+      "Tuesday": [
+        "9:30 am–6 pm"
+      ],
+      "Wednesday": [
+        "9:30 am–5:50 pm"
+      ],
+      "Thursday": [
+        "9:30 am–6 pm"
+      ],
+      "Friday": [
+        "9:30 am–6 pm"
+      ],
+      "Saturday": [
+        "9:30 am–6 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 105,
+    "rating": 4.7,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDxNDBEHiHKcn3uV9-GL0a58p0ddZVMP38IPnhRiWumE1ketx5srOzvjfYmuqgWSGbdzJdum_hD3hUNyoaBuC-n3q2t5mmSSSd3zNJkN3QoTW9hF5YfsppEmlpV5kq0C741IK_Bg=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDxNDBEHiHKcn3uV9-GL0a58p0ddZVMP38IPnhRiWumE1ketx5srOzvjfYmuqgWSGbdzJdum_hD3hUNyoaBuC-n3q2t5mmSSSd3zNJkN3QoTW9hF5YfsppEmlpV5kq0C741IK_Bg=w1000-h750-no",
+    "source_query": "Fish restaurant in Verviers, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
     "place_id": "ChIJd22xicGLwEcRH0z9EV4RopI",
     "name": "La Seigneurie",
     "type": "restaurant",
@@ -10143,32 +10480,6 @@
     "moderation_status": "approved"
   },
   {
-    "place_id": "ChIJS8VnxpXxwEcRSxnrhGUht2M",
-    "name": "Mosquée Mimar Sinan",
-    "type": "mosque",
-    "category": "mosque",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Vise",
-    "address": "Mosquée Mimar Sinan, Rue de Visé 129, 4602 Visé",
-    "street": "Rue de Visé 129",
-    "postal_code": "4602",
-    "region": null,
-    "latitude": 50.6829505,
-    "longitude": 5.6700933,
-    "phone": "04 362 28 43",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mosqu%C3%A9e%20Mimar%20Sinan&query_place_id=ChIJS8VnxpXxwEcRSxnrhGUht2M",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUUFtpDk71rj8X5ATlu5Np1TSZDhaLjw6pECM4SZofS_ktwcutg-UX4i9i4qD07BOswFwhINskr3J2Ok-YzdEPl3KZswa91yMwLrn1QqQArAQOVrfFfFZDjw0yra5FCkFRZIdV=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUUFtpDk71rj8X5ATlu5Np1TSZDhaLjw6pECM4SZofS_ktwcutg-UX4i9i4qD07BOswFwhINskr3J2Ok-YzdEPl3KZswa91yMwLrn1QqQArAQOVrfFfFZDjw0yra5FCkFRZIdV=w1000-h750-no",
-    "rating": 5.0,
-    "review_count": 26,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
     "place_id": "ChIJxwXgnnruwEcRWhLcghTdA88",
     "name": "Pita Antalya",
     "type": "restaurant",
@@ -10633,338 +10944,6 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdvMecMks3RSz67AWrzQu258xjXxRjZUn063Ld5Ak-APfDCirAazwOy88rS7rs8KsaffKm9FMGe1D_Pgnr4J9-DLRNeOvH-aDP6ud_CIe2nYN1mWmpOcDvtTTDmPI07MwLz0xniF99mH9Q=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdvMecMks3RSz67AWrzQu258xjXxRjZUn063Ld5Ak-APfDCirAazwOy88rS7rs8KsaffKm9FMGe1D_Pgnr4J9-DLRNeOvH-aDP6ud_CIe2nYN1mWmpOcDvtTTDmPI07MwLz0xniF99mH9Q=w1000-h750-no",
     "source_query": "Halal restaurant in Visé, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJNwD5IizB3EcRR2pReOfZRa0",
-    "name": "'t Molenhof",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Vleteren",
-    "address": "'t Molenhof, Veurnestraat 2, 8640 Vleteren",
-    "street": "Veurnestraat 2",
-    "postal_code": "8640",
-    "region": null,
-    "latitude": 50.9319972,
-    "longitude": 2.736125,
-    "phone": "057 40 01 64",
-    "website": "http://www.t-molenhof.com/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%27t%20Molenhof&query_place_id=ChIJNwD5IizB3EcRR2pReOfZRa0",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "11:30 am–11:30 pm"
-      ],
-      "Wednesday": [
-        "11:30 am–11:30 pm"
-      ],
-      "Thursday": [
-        "11:30 am–11:30 pm"
-      ],
-      "Friday": [
-        "11:30 am–11:30 pm"
-      ],
-      "Saturday": [
-        "11:30 am–11:30 pm"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 642,
-    "rating": 4.4,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcBOGbbpNIr-Y3Avdyx2FPbUM_uXkzrp9cxOhWLuWfPAi_s-vIWVBwxSHS6c1P5Oe47-EWN6Y7epWKpIxpv05wyWRZD0o3BZ8y2LemdfXeTlKSkHYAloebz1HbRcsBbkw_SOT58=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcBOGbbpNIr-Y3Avdyx2FPbUM_uXkzrp9cxOhWLuWfPAi_s-vIWVBwxSHS6c1P5Oe47-EWN6Y7epWKpIxpv05wyWRZD0o3BZ8y2LemdfXeTlKSkHYAloebz1HbRcsBbkw_SOT58=w1000-h750-no",
-    "source_query": "Fish restaurant in Reninge, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJ-8zVqtTG3EcRSJcJ_cv3Imw",
-    "name": "Het Witte Paard",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Vleteren",
-    "address": "Het Witte Paard, Oostvleterendorp 1, 8640 Vleteren",
-    "street": "Oostvleterendorp 1",
-    "postal_code": "8640",
-    "region": null,
-    "latitude": 50.9333333,
-    "longitude": 2.7419444,
-    "phone": "057 36 05 95",
-    "website": "https://twittepaard.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Het%20Witte%20Paard&query_place_id=ChIJ-8zVqtTG3EcRSJcJ_cv3Imw",
-    "open_hours_json": {
-      "Monday": [
-        "11:30 am–2 pm",
-        "6–8:30 pm"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "Closed"
-      ],
-      "Friday": [
-        "6–8:30 pm"
-      ],
-      "Saturday": [
-        "11:30 am–2 pm",
-        "6–8:30 pm"
-      ],
-      "Sunday": [
-        "11:30 am–8 pm"
-      ]
-    },
-    "review_count": 192,
-    "rating": 4.7,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdtc1_z-TkLtLl-0aFjTL6v1vXAxL7oqrG-a2mRrkObmsujVtr2VXX_nqyBvzBxfuRMbWMFTvLe9_UrmQUP7PZ8cJYH9mYeYsh-Fciyo-Wu7OIJ5kxK-IDnsrzAN0KGXi5SvWPu=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdtc1_z-TkLtLl-0aFjTL6v1vXAxL7oqrG-a2mRrkObmsujVtr2VXX_nqyBvzBxfuRMbWMFTvLe9_UrmQUP7PZ8cJYH9mYeYsh-Fciyo-Wu7OIJ5kxK-IDnsrzAN0KGXi5SvWPu=w1000-h750-no",
-    "source_query": "Fish restaurant in Reninge, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJAz3udVjB3EcRC_N3Nke4YsU",
-    "name": "In de Vrede",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Vleteren",
-    "address": "In de Vrede, Donkerstraat 13, 8640 Vleteren",
-    "street": "Donkerstraat 13",
-    "postal_code": "8640",
-    "region": null,
-    "latitude": 50.895049199999995,
-    "longitude": 2.7220796999999997,
-    "phone": "057 40 03 77",
-    "website": "http://www.indevrede.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=In%20de%20Vrede&query_place_id=ChIJAz3udVjB3EcRC_N3Nke4YsU",
-    "open_hours_json": {
-      "Monday": [
-        "10 am–6:30 pm"
-      ],
-      "Tuesday": [
-        "10 am–6:30 pm"
-      ],
-      "Wednesday": [
-        "10 am–6:30 pm"
-      ],
-      "Thursday": [
-        "10 am–6:30 pm"
-      ],
-      "Friday": [
-        "Closed"
-      ],
-      "Saturday": [
-        "10 am–8 pm"
-      ],
-      "Sunday": [
-        "10 am–8 pm"
-      ]
-    },
-    "review_count": 3021,
-    "rating": 4.4,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLflNPuF7PxEwXT3mHwM7msR0y0AuCM5LtRKLe5AXGNkJ4W76--QQZHMhliJBjM9N3bNKqk4iKdoK3YaIF-hugqt_U9H4REIUvZ0D0XRyabgvx_yMfYkt-6v22CKmTn229gAah00=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLflNPuF7PxEwXT3mHwM7msR0y0AuCM5LtRKLe5AXGNkJ4W76--QQZHMhliJBjM9N3bNKqk4iKdoK3YaIF-hugqt_U9H4REIUvZ0D0XRyabgvx_yMfYkt-6v22CKmTn229gAah00=w1000-h750-no",
-    "source_query": "Fish restaurant in Reninge, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJa_3oQwDB3EcRYALaA2Xe5OU",
-    "name": "‘t Vissershuis",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Vleteren",
-    "address": "‘t Vissershuis, Elzendamme 23, 8640 Vleteren",
-    "street": "Elzendamme 23",
-    "postal_code": "8640",
-    "region": null,
-    "latitude": 50.950292499999996,
-    "longitude": 2.721511,
-    "phone": "0476 62 59 41",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E2%80%98t%20Vissershuis&query_place_id=ChIJa_3oQwDB3EcRYALaA2Xe5OU",
-    "open_hours_json": {
-      "Monday": [
-        "12–2:30 pm",
-        "5:30–9 pm"
-      ],
-      "Tuesday": [
-        "12–2:30 pm",
-        "5:30–9 pm"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "Closed"
-      ],
-      "Friday": [
-        "12–10 pm"
-      ],
-      "Saturday": [
-        "12–10 pm"
-      ],
-      "Sunday": [
-        "12–10 pm"
-      ]
-    },
-    "review_count": 14,
-    "rating": 4.6,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe4DPMW-W_Wg2AAQqiwTITnPlfLOmQywBokjl3oM0I-3GJs7hP1S9sBVdYpOhl6oRW0BoC8FiDQGDi2gqXVX8nB1H0Z1fGCEGD4qpAGvLbCM7JADGqk1NUcUGBly4JeUYywz_ziEhqExeo=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe4DPMW-W_Wg2AAQqiwTITnPlfLOmQywBokjl3oM0I-3GJs7hP1S9sBVdYpOhl6oRW0BoC8FiDQGDi2gqXVX8nB1H0Z1fGCEGD4qpAGvLbCM7JADGqk1NUcUGBly4JeUYywz_ziEhqExeo=w1000-h750-no",
-    "source_query": "Fish restaurant in Reningelst, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJzyNwmeCZxEcRthSU-xYyrQU",
-    "name": "Touba Moskee",
-    "type": "mosque",
-    "category": "mosque",
-    "country": "NL",
-    "country_code": "NL",
-    "city": "Vlissingen",
-    "address": "Touba Moskee, Schuitvaartstraat 14, 4383 BW Vlissingen, Netherlands",
-    "street": "Schuitvaartstraat 14",
-    "postal_code": "4383 BW",
-    "region": null,
-    "latitude": 51.4571879,
-    "longitude": 3.5678532,
-    "phone": null,
-    "website": "https://www.moskeevlissingen.nl/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Touba%20Moskee&query_place_id=ChIJzyNwmeCZxEcRthSU-xYyrQU",
-    "open_hours_json": null,
-    "review_count": 53,
-    "rating": 4.6,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfmjVK1IFyqlJwX88TEt14XM0G67rKFzBQjGxiokyTOLcv0fSZYJOyVE_wMkkbaf6ECvsYj9hM7Wi_qZIS6Kb4qi6vUISpYe0otDCCQgdMfG690DkxBOLT_X4cKzvrJRCaY9pKgBQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfmjVK1IFyqlJwX88TEt14XM0G67rKFzBQjGxiokyTOLcv0fSZYJOyVE_wMkkbaf6ECvsYj9hM7Wi_qZIS6Kb4qi6vUISpYe0otDCCQgdMfG690DkxBOLT_X4cKzvrJRCaY9pKgBQ=w1000-h750-no",
-    "source_query": "Mosque in Blankenberge, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJe2excSPtwEcRsRXX3Y4W788",
-    "name": "Bistro Berwien",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Voeren",
-    "address": "Bistro Berwien, Withuisstraat 2, 3790 Voeren",
-    "street": "Withuisstraat 2",
-    "postal_code": "3790",
-    "region": null,
-    "latitude": 50.7570912,
-    "longitude": 5.7138086,
-    "phone": "04 381 21 07",
-    "website": "https://bistroberwien.nl/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistro%20Berwien&query_place_id=ChIJe2excSPtwEcRsRXX3Y4W788",
-    "open_hours_json": {
-      "Monday": [
-        "12–10 pm"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "Closed"
-      ],
-      "Friday": [
-        "10 am–10 pm"
-      ],
-      "Saturday": [
-        "10 am–10 pm"
-      ],
-      "Sunday": [
-        "10 am–10 pm"
-      ]
-    },
-    "review_count": 63,
-    "rating": 4.8,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcfMqfTMB4vNo-WrabRMX96aBD-ju5cR3vdkdr33RGUhpYUNCdWgQsV4K2P5x7C1gPOn9ah9qq9zbZqclcSv-nZHjUYb1EMG48-FWsCXYxT9CKAILCUkk0i72_TjKkJqULy1BA4LYP2ZKo6=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcfMqfTMB4vNo-WrabRMX96aBD-ju5cR3vdkdr33RGUhpYUNCdWgQsV4K2P5x7C1gPOn9ah9qq9zbZqclcSv-nZHjUYb1EMG48-FWsCXYxT9CKAILCUkk0i72_TjKkJqULy1BA4LYP2ZKo6=w1000-h750-no",
-    "source_query": "Halal restaurant in Visé, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJC6AdktmSwEcROt6VBt5OHaM",
-    "name": "Commanderie 7",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Voeren",
-    "address": "Commanderie 7, Commanderie 7, 3792 Voeren",
-    "street": "Commanderie 7",
-    "postal_code": "3792",
-    "region": null,
-    "latitude": 50.737596599999996,
-    "longitude": 5.8218457,
-    "phone": "0479 53 90 46",
-    "website": "http://commanderie7.com/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Commanderie%207&query_place_id=ChIJC6AdktmSwEcROt6VBt5OHaM",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "10 am–5 pm"
-      ],
-      "Thursday": [
-        "10 am–5 pm"
-      ],
-      "Friday": [
-        "10 am–5 pm"
-      ],
-      "Saturday": [
-        "10 am–5 pm"
-      ],
-      "Sunday": [
-        "10 am–5 pm"
-      ]
-    },
-    "review_count": 1169,
-    "rating": 4.5,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfKp4NjWW5ltU-lQLgDrM7uFDaMqGPsYunViPQrNcR5x6fSZ3Jfg9UU85YD82wAuMBEIhhzEXfaJdJWqOWnNZLXgx9Z04He_GwbtwtNXpu_ABxQItWqyJkiT0eb3PT-01IZrzlJmA=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfKp4NjWW5ltU-lQLgDrM7uFDaMqGPsYunViPQrNcR5x6fSZ3Jfg9UU85YD82wAuMBEIhhzEXfaJdJWqOWnNZLXgx9Z04He_GwbtwtNXpu_ABxQItWqyJkiT0eb3PT-01IZrzlJmA=w1000-h750-no",
-    "source_query": "Fish restaurant in Limbourg, Wallonia, BE",
     "moderation_status": "approved",
     "is_active": true,
     "verification_status": "UNVERIFIED",

@@ -1,5 +1,305 @@
 [
   {
+    "place_id": "ChIJ-Wwvh4LD3EcRWlH-387LsLY",
+    "name": "Supermarkt Spar De Rynck",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Poperinge",
+    "address": "Supermarkt Spar De Rynck, Gasthuisstraat 1, 8970 Poperinge",
+    "street": "Gasthuisstraat 1",
+    "postal_code": "8970",
+    "region": null,
+    "latitude": 50.8559469,
+    "longitude": 2.7254612,
+    "phone": "057 33 31 91",
+    "website": "https://www.mijnspar.be/winkels/spar-poperinge-gasthuisstraat",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Supermarkt%20Spar%20De%20Rynck&query_place_id=ChIJ-Wwvh4LD3EcRWlH-387LsLY",
+    "open_hours_json": {
+      "Monday": [
+        "8 am–6:30 pm"
+      ],
+      "Tuesday": [
+        "8 am–6:30 pm"
+      ],
+      "Wednesday": [
+        "8 am–6:30 pm"
+      ],
+      "Thursday": [
+        "8 am–6:30 pm"
+      ],
+      "Friday": [
+        "8 am–6:30 pm"
+      ],
+      "Saturday": [
+        "8 am–6 pm"
+      ],
+      "Sunday": [
+        "8 am–12 pm"
+      ]
+    },
+    "review_count": 248,
+    "rating": 4.3,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdvDjiCqrIsQCW_cL0ZzYlY9i0UbxhDdH0oXc7VRRzTbjqFpewQYU7idGYV5dzwL4P1xz-Rg-sq5nTETtHrp7Wghe1d2IdSD57sAXnXEUYrD3wp2yGvo0JOKjLIJ5TpLghxRmzfVQ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdvDjiCqrIsQCW_cL0ZzYlY9i0UbxhDdH0oXc7VRRzTbjqFpewQYU7idGYV5dzwL4P1xz-Rg-sq5nTETtHrp7Wghe1d2IdSD57sAXnXEUYrD3wp2yGvo0JOKjLIJ5TpLghxRmzfVQ=w1000-h750-no",
+    "source_query": "Hypermarket in Reningelst, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ5Y9iHejD3EcR4G56gKlD31I",
+    "name": "S’amuse",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Poperinge",
+    "address": "S’amuse, Grote Markt 29, 8970 Poperinge",
+    "street": "Grote Markt 29",
+    "postal_code": "8970",
+    "region": null,
+    "latitude": 50.8559689,
+    "longitude": 2.7263645999999997,
+    "phone": "0476 48 99 01",
+    "website": "http://www.restaurant-samuse.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=S%E2%80%99amuse&query_place_id=ChIJ5Y9iHejD3EcR4G56gKlD31I",
+    "open_hours_json": {
+      "Monday": [
+        "10:30 am–9 pm"
+      ],
+      "Tuesday": [
+        "10:30 am–4 pm"
+      ],
+      "Wednesday": [
+        "Closed"
+      ],
+      "Thursday": [
+        "Closed"
+      ],
+      "Friday": [
+        "8:30 am–9 pm"
+      ],
+      "Saturday": [
+        "10:30 am–9 pm"
+      ],
+      "Sunday": [
+        "10:30 am–9 pm"
+      ]
+    },
+    "review_count": 46,
+    "rating": 4.7,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdSe2byGZfs_sO3g11izH3upXggKzVvhaf3zk5nlMqr9ZkgYiM4PdcIgkxApLrPHdw7fc6sPs0mN9QReFQ2I5ktZdty9XCah6znpGpFIML-Rbv6r1v20nYj1s5_CzZy9-cUsLTyyY0rJQah=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdSe2byGZfs_sO3g11izH3upXggKzVvhaf3zk5nlMqr9ZkgYiM4PdcIgkxApLrPHdw7fc6sPs0mN9QReFQ2I5ktZdty9XCah6znpGpFIML-Rbv6r1v20nYj1s5_CzZy9-cUsLTyyY0rJQah=w1000-h750-no",
+    "source_query": "Fish restaurant in Reningelst, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ43WdSOPd3EcRUwGR_0mkhPs",
+    "name": "Terminus",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Poperinge",
+    "address": "Terminus, Callecannes 22, 8978 Poperinge",
+    "street": "Callecannes 22",
+    "postal_code": "8978",
+    "region": null,
+    "latitude": 50.8132583,
+    "longitude": 2.6353275,
+    "phone": "057 38 82 87",
+    "website": "https://www.terminus.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Terminus&query_place_id=ChIJ43WdSOPd3EcRUwGR_0mkhPs",
+    "open_hours_json": {
+      "Monday": [
+        "7 am–8 pm"
+      ],
+      "Tuesday": [
+        "7 am–8 pm"
+      ],
+      "Wednesday": [
+        "7 am–8 pm"
+      ],
+      "Thursday": [
+        "7 am–8 pm"
+      ],
+      "Friday": [
+        "7 am–8 pm"
+      ],
+      "Saturday": [
+        "7 am–8 pm"
+      ],
+      "Sunday": [
+        "7 am–8 pm"
+      ]
+    },
+    "review_count": 0,
+    "rating": null,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcUF8JWC3fOGDHfVB-KmzUp87iljTxZDorNZLQ5JLvjRevgIaTAFX_VKZcsCRUUTyUhHII41WE47ofH-XjvPCjuA-w6YNapms5RNSE46XNekGMs80DJUj5nhNNqIAut-cSYkyaCHBlCbfOx=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcUF8JWC3fOGDHfVB-KmzUp87iljTxZDorNZLQ5JLvjRevgIaTAFX_VKZcsCRUUTyUhHII41WE47ofH-XjvPCjuA-w6YNapms5RNSE46XNekGMs80DJUj5nhNNqIAut-cSYkyaCHBlCbfOx=w1000-h750-no",
+    "source_query": "Hypermarket in Reningelst, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJQ0-lk0zd3EcRKV19Y4RiQNc",
+    "name": "Terminus",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Poperinge",
+    "address": "Terminus, Callecannes 16, 8978 Poperinge",
+    "street": "Callecannes 16",
+    "postal_code": "8978",
+    "region": null,
+    "latitude": 50.813531999999995,
+    "longitude": 2.6388016999999997,
+    "phone": null,
+    "website": "https://www.terminus.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Terminus&query_place_id=ChIJQ0-lk0zd3EcRKV19Y4RiQNc",
+    "open_hours_json": {
+      "Monday": [
+        "11:30 am–10 pm"
+      ],
+      "Tuesday": [
+        "11:30 am–10 pm"
+      ],
+      "Wednesday": [
+        "Closed"
+      ],
+      "Thursday": [
+        "11:30 am–10 pm"
+      ],
+      "Friday": [
+        "11:30 am–10 pm"
+      ],
+      "Saturday": [
+        "11:30 am–10 pm"
+      ],
+      "Sunday": [
+        "11:30 am–10 pm"
+      ]
+    },
+    "review_count": 1414,
+    "rating": 4.0,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLck03RNRjuJYKSe122pAzed4dV4DjN6Je0RscgB74hvTpeybZsJcIYNQUWQeZHY2i3dbaMtphBLOhk_4ZP3nC3AW9G2LohD6wKlZoQaNDHTlaBhp_5BCwQ0_JP9WhN_5vblbdZY=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLck03RNRjuJYKSe122pAzed4dV4DjN6Je0RscgB74hvTpeybZsJcIYNQUWQeZHY2i3dbaMtphBLOhk_4ZP3nC3AW9G2LohD6wKlZoQaNDHTlaBhp_5BCwQ0_JP9WhN_5vblbdZY=w1000-h750-no",
+    "source_query": "Fish restaurant in Reningelst, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJQ0-lk0zd3EcRKMTNuIWpCjI",
+    "name": "Tiffany's",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Poperinge",
+    "address": "Tiffany's, Callecannes 20, 8978 Poperinge",
+    "street": "Callecannes 20",
+    "postal_code": "8978",
+    "region": null,
+    "latitude": 50.813206199999996,
+    "longitude": 2.6360349,
+    "phone": "057 38 87 08",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tiffany%27s&query_place_id=ChIJQ0-lk0zd3EcRKMTNuIWpCjI",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "8:30 am–7 pm"
+      ],
+      "Wednesday": [
+        "8:30 am–7 pm"
+      ],
+      "Thursday": [
+        "8:30 am–7 pm"
+      ],
+      "Friday": [
+        "8:30 am–7 pm"
+      ],
+      "Saturday": [
+        "9 am–8 pm"
+      ],
+      "Sunday": [
+        "9 am–7 pm"
+      ]
+    },
+    "review_count": 170,
+    "rating": 4.3,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLec81P3TKajsUmvcbAuOAwh-vJIqwPEA0KR0xWK2DfCrtoKE3XNtQLlqcUjxYY8zOusTknWQayhxKHCHa98uqO6WW2xGPTxnMGgXYjAUsOYwp3N0KdPqWdlVaL1BoCETSY9-Y0PbA=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLec81P3TKajsUmvcbAuOAwh-vJIqwPEA0KR0xWK2DfCrtoKE3XNtQLlqcUjxYY8zOusTknWQayhxKHCHa98uqO6WW2xGPTxnMGgXYjAUsOYwp3N0KdPqWdlVaL1BoCETSY9-Y0PbA=w1000-h750-no",
+    "source_query": "Hypermarket in Reningelst, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJz_V533DD3EcRg9w3cIYASos",
+    "name": "Torreele / Luc",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Poperinge",
+    "address": "Torreele / Luc, Casselstraat 175, 8970 Poperinge",
+    "street": "Casselstraat 175",
+    "postal_code": "8970",
+    "region": null,
+    "latitude": 50.8494058,
+    "longitude": 2.7185373,
+    "phone": "057 33 36 07",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Torreele%20%2F%20Luc&query_place_id=ChIJz_V533DD3EcRg9w3cIYASos",
+    "open_hours_json": {
+      "Monday": [
+        "8:30 am–7 pm"
+      ],
+      "Tuesday": [
+        "8:30 am–7 pm"
+      ],
+      "Wednesday": [
+        "8:30 am–7 pm"
+      ],
+      "Thursday": [
+        "8:30 am–7 pm"
+      ],
+      "Friday": [
+        "8:30 am–7 pm"
+      ],
+      "Saturday": [
+        "8:30 am–7 pm"
+      ],
+      "Sunday": [
+        "8 am–12 pm"
+      ]
+    },
+    "review_count": 3,
+    "rating": 5.0,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLenjYfLPCuPKtlYQPZlPkeixVrjDkRlBYQbspA0eMXWFCCcvXh8jxVgAuWHbDY_EZ3-zKMMhtABlvin0QxIADJXhkdwX3oRwOfLoLx8A1SlhjW_ztU0cQVxkJKFEPdq0ghMmP8=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLenjYfLPCuPKtlYQPZlPkeixVrjDkRlBYQbspA0eMXWFCCcvXh8jxVgAuWHbDY_EZ3-zKMMhtABlvin0QxIADJXhkdwX3oRwOfLoLx8A1SlhjW_ztU0cQVxkJKFEPdq0ghMmP8=w1000-h750-no",
+    "source_query": "Hypermarket in Reningelst, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
     "place_id": "ChIJ151PBijQ3EcRtwTRyIHUNxI",
     "name": "Tuinsappen Lombarts Calville",
     "type": "restaurant",
@@ -3820,32 +4120,6 @@
     "verification_evidence": null
   },
   {
-    "place_id": "ChIJWek5Qt81w0cRC03SZXLbWF0",
-    "name": "Culinaire slagerij Dries Roeselare",
-    "type": "butcher",
-    "category": "butcher",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Roeselare",
-    "address": "Culinaire slagerij Dries Roeselare, Kaaistraat 3, 8800 Roeselare",
-    "street": "Kaaistraat 3",
-    "postal_code": "8800",
-    "region": null,
-    "latitude": 50.945771799999996,
-    "longitude": 3.132681,
-    "phone": "051 69 49 69",
-    "website": "http://www.slagerijdries.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Culinaire%20slagerij%20Dries%20Roeselare&query_place_id=ChIJWek5Qt81w0cRC03SZXLbWF0",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZGKOl1_n0NcyxL3Rh2HV5PfJHytJ-_4JqFv9Vn97r5Nnh4BDj4Is6p2h_qLUfRO98g5gfPO_lmx0paB42Wdq47-lejAxvIGukdIwyXNU_8jOrLGjpNPwBrUD4jPJKxrc0sh19=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZGKOl1_n0NcyxL3Rh2HV5PfJHytJ-_4JqFv9Vn97r5Nnh4BDj4Is6p2h_qLUfRO98g5gfPO_lmx0paB42Wdq47-lejAxvIGukdIwyXNU_8jOrLGjpNPwBrUD4jPJKxrc0sh19=w1000-h750-no",
-    "rating": 4.8,
-    "review_count": 123,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
     "place_id": "ChIJK7ETuY41w0cRoSOimdUOq44",
     "name": "DM Market-Bulgaarse winkel",
     "type": "restaurant",
@@ -4456,8 +4730,8 @@
     "phone": "0473 68 83 17",
     "website": "http://www.grillandfireathome.eu/",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Flanders%20Treasures%20Grill%20And%20Fire%20At%20Home&query_place_id=ChIJ5dTFA-TO3EcR2cKQoeGPJyQ",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdI1LXZJSOJCAnkdkbYUcDWROaG4SE2sd2LYKH8q5rhVCqeIas9HE3cYCI62w2vwWrHI1lvB4Nez3Xoy8XXxG-g_rwOvCJyKXfWyEehtkmXEafj1CkeiXyY7qD7Ak7duFUrSXqqbA=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdI1LXZJSOJCAnkdkbYUcDWROaG4SE2sd2LYKH8q5rhVCqeIas9HE3cYCI62w2vwWrHI1lvB4Nez3Xoy8XXxG-g_rwOvCJyKXfWyEehtkmXEafj1CkeiXyY7qD7Ak7duFUrSXqqbA=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWTrMGYoExtFjXTeprHgp6TABdZRmtAQ3LQ2woJiMN58IwySt84TchGICqAKr698cMTGZ7YCfgMWNPIftP7GmUXNMLqvY_wyRk6Hh16eVVXoE9qSFfxfeh86e6oj4X2E2o4hwr2w=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWTrMGYoExtFjXTeprHgp6TABdZRmtAQ3LQ2woJiMN58IwySt84TchGICqAKr698cMTGZ7YCfgMWNPIftP7GmUXNMLqvY_wyRk6Hh16eVVXoE9qSFfxfeh86e6oj4X2E2o4hwr2w=w1000-h750-no",
     "rating": 5.0,
     "review_count": 5,
     "verification_status": "UNVERIFIED",
@@ -10239,8 +10513,8 @@
     "phone": "055 21 31 16",
     "website": "https://www.facebook.com/masjid9600",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Vereniging%20voor%20Islamitische%20Cultuur&query_place_id=ChIJkezV0dYEw0cRQDCxsvYDiB4",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcSTjqCojnh7UfQSIi6o7lOS6escAMWCH-cphrJu-de3l-uwP1mjRW7eaZ4pO1OCnp86olQNd-JaRUJTaX8EM6lS3a5ie8qU8rdI6yAnerCBhueCcTDp6e5Cy7ZDnoacQ-uxDiZtQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcSTjqCojnh7UfQSIi6o7lOS6escAMWCH-cphrJu-de3l-uwP1mjRW7eaZ4pO1OCnp86olQNd-JaRUJTaX8EM6lS3a5ie8qU8rdI6yAnerCBhueCcTDp6e5Cy7ZDnoacQ-uxDiZtQ=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc1-QDCOKdCKLSBbY-7O3cXYpDhf8wEPxK_cjVtMXBH00lgmMD7AksAQNZJLbyNcWErBtYcCCqVnbeh-gdHV_fWwHLKfeG-c6asM8Pzq7VPY2ZZGkfcfVH3AYofqLk4eTXe7E11UQ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc1-QDCOKdCKLSBbY-7O3cXYpDhf8wEPxK_cjVtMXBH00lgmMD7AksAQNZJLbyNcWErBtYcCCqVnbeh-gdHV_fWwHLKfeG-c6asM8Pzq7VPY2ZZGkfcfVH3AYofqLk4eTXe7E11UQ=w1000-h750-no",
     "rating": 4.8,
     "review_count": 69,
     "verification_status": "UNVERIFIED",
@@ -10683,163 +10957,5 @@
     "is_active": true,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJ18CQPZcow0cR7bRDHaYX03Q",
-    "name": "Boucherie Artisanale La Foire A La Viande",
-    "type": "butcher",
-    "category": "butcher",
-    "country": "FR",
-    "country_code": "FR",
-    "city": "Roubaix",
-    "address": "Boucherie Artisanale La Foire A La Viande, 251 Grande Rue, 59100 Roubaix, Frankrijk",
-    "street": "251 Grande Rue",
-    "postal_code": "59100",
-    "region": null,
-    "latitude": 50.6942208,
-    "longitude": 3.1887358,
-    "phone": "+33 7 51 92 82 87",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Boucherie%20Artisanale%20La%20Foire%20A%20La%20Viande&query_place_id=ChIJ18CQPZcow0cR7bRDHaYX03Q",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcbfa4pZzMyvpKSaje8qv-ddrmUntUPb-LEi35wqLhGLXKyDXCSRJrVM5cFVCy4yh9VC0mlA_Y2hIjmzS2ItQ0jFPyvFG7e7Rx8fdxOH4V8rkvoyNxoI9KkouiBCcJXjkkfv55w=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcbfa4pZzMyvpKSaje8qv-ddrmUntUPb-LEi35wqLhGLXKyDXCSRJrVM5cFVCy4yh9VC0mlA_Y2hIjmzS2ItQ0jFPyvFG7e7Rx8fdxOH4V8rkvoyNxoI9KkouiBCcJXjkkfv55w=w1000-h750-no",
-    "rating": 5.0,
-    "review_count": 388,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJXc16tqwpw0cRxfsjC6mTD_M",
-    "name": "Grande Mosquée Eyüp Sultan",
-    "type": "mosque",
-    "category": "mosque",
-    "country": "FR",
-    "country_code": "FR",
-    "city": "Roubaix",
-    "address": "Grande Mosquée Eyüp Sultan, 178 Rue du Caire, 59100 Roubaix, Frankrijk",
-    "street": "178 Rue du Caire",
-    "postal_code": "59100",
-    "region": null,
-    "latitude": 50.7068896,
-    "longitude": 3.1903897999999997,
-    "phone": null,
-    "website": "http://eyupsultan-roubaix.com/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Grande%20Mosqu%C3%A9e%20Ey%C3%BCp%20Sultan&query_place_id=ChIJXc16tqwpw0cRxfsjC6mTD_M",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdYuJA0ytL7fkmAgP2cfUb9yOFTfYsQKO7n6N27AafXNNV-Hz3lXChOso9Zxua-1TiGmD1iHNvMcZI9FlHqRlf6lmub1YDUgdxAylksMGfsTQLeDFx6vXFaRaHdblCTo1zZ7rBPTw=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdYuJA0ytL7fkmAgP2cfUb9yOFTfYsQKO7n6N27AafXNNV-Hz3lXChOso9Zxua-1TiGmD1iHNvMcZI9FlHqRlf6lmub1YDUgdxAylksMGfsTQLeDFx6vXFaRaHdblCTo1zZ7rBPTw=w1000-h750-no",
-    "rating": 4.9,
-    "review_count": 137,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJaxueaS8pw0cR0tp9iuz3z1E",
-    "name": "LA GRANDE BROCHE",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "FR",
-    "country_code": "FR",
-    "city": "Roubaix",
-    "address": "LA GRANDE BROCHE, 6 Contour de l'Église St Martin, 59100 Roubaix, France",
-    "street": "6 Contour de l'Église St Martin",
-    "postal_code": "59100",
-    "region": null,
-    "latitude": 50.6923186,
-    "longitude": 3.1745919,
-    "phone": "+33 6 64 52 06 69",
-    "website": "https://lagrandebrocherestaurant.eatbu.com/?lang=fr",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=LA%20GRANDE%20BROCHE&query_place_id=ChIJaxueaS8pw0cR0tp9iuz3z1E",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "12–2 pm",
-        "7–9:30 pm"
-      ],
-      "Wednesday": [
-        "12–2 pm",
-        "7–9:30 pm"
-      ],
-      "Thursday": [
-        "12–2 pm",
-        "7–9:30 pm"
-      ],
-      "Friday": [
-        "7–10:30 pm"
-      ],
-      "Saturday": [
-        "12–2 pm",
-        "7–10:30 pm"
-      ],
-      "Sunday": [
-        "7–9:30 pm"
-      ]
-    },
-    "review_count": 859,
-    "rating": 4.6,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdelo1qDp4wMAjGFVo_E9w8U_7Ntnhyqt2hh_VDS2GSyGgnjpy2kQ-ZgITTAg4iYM9tyKdwOEqqI-ooPi4UIx4ZOUk0GFNYmsdHvnlSFBo0zURFgjZ4V6-b5EuT07Rdgtx2Sebi=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdelo1qDp4wMAjGFVo_E9w8U_7Ntnhyqt2hh_VDS2GSyGgnjpy2kQ-ZgITTAg4iYM9tyKdwOEqqI-ooPi4UIx4ZOUk0GFNYmsdHvnlSFBo0zURFgjZ4V6-b5EuT07Rdgtx2Sebi=w1000-h750-no",
-    "source_query": "Halal restaurant in Mouscron, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "VERIFIED",
-    "verification_evidence": "Explicit Halal keyword indicators in listing metadata"
-  },
-  {
-    "place_id": "ChIJHWMFc2Qow0cR-HKaRWEjrZY",
-    "name": "MOLATI - Boucherie Charcuterie éthique",
-    "type": "butcher",
-    "category": "butcher",
-    "country": "FR",
-    "country_code": "FR",
-    "city": "Roubaix",
-    "address": "MOLATI - Boucherie Charcuterie éthique, 114 Bd de Fourmies, 59100 Roubaix, Frankrijk",
-    "street": "114 Bd de Fourmies",
-    "postal_code": "59100",
-    "region": null,
-    "latitude": 50.675025899999994,
-    "longitude": 3.1822573999999997,
-    "phone": "+33 3 74 44 05 42",
-    "website": "http://boucheriemolati.com/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=MOLATI%20-%20Boucherie%20Charcuterie%20%C3%A9thique&query_place_id=ChIJHWMFc2Qow0cR-HKaRWEjrZY",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQSsAoiiDxR4riizawcjQoI71jA-AtUP1FgBtgE8206F3EN9rXbDiIP2Bb6UQVB1thZm4raSQg8g3GuIdO_GBLhzUrcLAaYV8P6ccLX9erQWiykLXoV3jaRMV5cuDEfVWu2AZI=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQSsAoiiDxR4riizawcjQoI71jA-AtUP1FgBtgE8206F3EN9rXbDiIP2Bb6UQVB1thZm4raSQg8g3GuIdO_GBLhzUrcLAaYV8P6ccLX9erQWiykLXoV3jaRMV5cuDEfVWu2AZI=w1000-h750-no",
-    "rating": 4.6,
-    "review_count": 222,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJf4XAxs4pw0cRQ-iK4TtE0zE",
-    "name": "Mosquée (Association Cultuelle Potennerie)",
-    "type": "mosque",
-    "category": "mosque",
-    "country": "FR",
-    "country_code": "FR",
-    "city": "Roubaix",
-    "address": "Mosquée (Association Cultuelle Potennerie), 89 Rue Jouffroy, 59100 Roubaix, Frankrijk",
-    "street": "89 Rue Jouffroy",
-    "postal_code": "59100",
-    "region": null,
-    "latitude": 50.6828012,
-    "longitude": 3.1864649999999997,
-    "phone": null,
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mosqu%C3%A9e%20%28Association%20Cultuelle%20Potennerie%29&query_place_id=ChIJf4XAxs4pw0cRQ-iK4TtE0zE",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLelNemLv9jXerk-nQo4h0jeuLK5CQTjqyKwsvpWFjWBPSNqY_z5y9SNBFzjqFGmHlnpEw0RRrDQF82GKDBtnXCdUxcqR-UMuecholM4Z_m4SgxeKVIbAbPR-8pZUL-32OxDgiMSwF2dwfZH=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLelNemLv9jXerk-nQo4h0jeuLK5CQTjqyKwsvpWFjWBPSNqY_z5y9SNBFzjqFGmHlnpEw0RRrDQF82GKDBtnXCdUxcqR-UMuecholM4Z_m4SgxeKVIbAbPR-8pZUL-32OxDgiMSwF2dwfZH=w1000-h750-no",
-    "rating": 4.9,
-    "review_count": 16,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
   }
 ]
