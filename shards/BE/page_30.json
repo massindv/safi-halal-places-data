@@ -1,5 +1,189 @@
 [
   {
+    "place_id": "ChIJJyFc1AT5wEcRSY9IEMYkhg4",
+    "name": "Les Saveurs d'Asie",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Les Saveurs d'Asie, Rue du Pairay 13, 4100 Seraing",
+    "street": "Rue du Pairay 13",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.5983009,
+    "longitude": 5.5114174,
+    "phone": "04 343 74 82",
+    "website": "http://www.lessaveursdasie.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les%20Saveurs%20d%27Asie&query_place_id=ChIJJyFc1AT5wEcRSY9IEMYkhg4",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "Closed"
+      ],
+      "Wednesday": [
+        "5–10 pm"
+      ],
+      "Thursday": [
+        "5–10 pm"
+      ],
+      "Friday": [
+        "11 am–2:30 pm",
+        "5–10 pm"
+      ],
+      "Saturday": [
+        "11 am–2:30 pm",
+        "5–10 pm"
+      ],
+      "Sunday": [
+        "11 am–2:30 pm",
+        "5–10 pm"
+      ]
+    },
+    "review_count": 247,
+    "rating": 4.1,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLchodjE38uZkecADgVfzLeM1mET6_7CeXcw-C-pWKFzryvpGgKAIco7oIDf8GVYHmp1MHKBEUeDtKpL9lVkS-vxdujQPsebx0v64amP1tpe_B5d66EjazYwrWydIlO1HTgbdtbRRg=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLchodjE38uZkecADgVfzLeM1mET6_7CeXcw-C-pWKFzryvpGgKAIco7oIDf8GVYHmp1MHKBEUeDtKpL9lVkS-vxdujQPsebx0v64amP1tpe_B5d66EjazYwrWydIlO1HTgbdtbRRg=w1000-h750-no",
+    "source_query": "Fish restaurant in Seraing, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJzWHUw435wEcR_tDTd_tqxmo",
+    "name": "M&M Cuisine - Seraing",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "M&M Cuisine - Seraing, Place Du 17 Novembre N 14, 4100 Seraing",
+    "street": "Place Du 17 Novembre N 14",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.614716699999995,
+    "longitude": 5.5096852,
+    "phone": "0465 86 82 53",
+    "website": "https://qr.wwwcafe.de/2025/08/12/mm-cuisine/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=M%26M%20Cuisine%20-%20Seraing&query_place_id=ChIJzWHUw435wEcR_tDTd_tqxmo",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLesgNN8gf2tzZAOUDXUA5B3QOtYujg9RWYaEuu3VnzAMpsdDZmA8_c78nE1cz0oFLi5lMvf2SOEyjM9PRpYx16NnBvbAMeGGHHWqtU8tcsPn6bvR8VoXWZP9qQHCzqOFREd4zQciQ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLesgNN8gf2tzZAOUDXUA5B3QOtYujg9RWYaEuu3VnzAMpsdDZmA8_c78nE1cz0oFLi5lMvf2SOEyjM9PRpYx16NnBvbAMeGGHHWqtU8tcsPn6bvR8VoXWZP9qQHCzqOFREd4zQciQ=w1000-h750-no",
+    "rating": 4.8,
+    "review_count": 164,
+    "verification_status": "VERIFIED",
+    "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJbXS4Lx_5wEcRgHvpRaFLqW4",
+    "name": "MF Carwash",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "MF Carwash, Av. de la Concorde 53, 4100 Seraing",
+    "street": "Av. de la Concorde 53",
+    "postal_code": "4100",
+    "region": null,
+    "latitude": 50.5961596,
+    "longitude": 5.501658,
+    "phone": "0496 04 17 12",
+    "website": "https://mf-carwash.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=MF%20Carwash&query_place_id=ChIJbXS4Lx_5wEcRgHvpRaFLqW4",
+    "open_hours_json": {
+      "Monday": [
+        "8:30 am–7 pm"
+      ],
+      "Tuesday": [
+        "8:30 am–7 pm"
+      ],
+      "Wednesday": [
+        "8:30 am–7 pm"
+      ],
+      "Thursday": [
+        "8:30 am–7 pm"
+      ],
+      "Friday": [
+        "8:30 am–7 pm"
+      ],
+      "Saturday": [
+        "8:30 am–7 pm"
+      ],
+      "Sunday": [
+        "8:30 am–7 pm"
+      ]
+    },
+    "review_count": 119,
+    "rating": 4.1,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_HmQcKCv8tkhmDZBJ5j7O7YnKwLkT-67OwEAsiORkuqKjv46M_ttF-QeB8Hd3Q-UfRzuvI7VmE5AulgIndQXTKtL0e_w9A_u5tKFyu3PCf9tCFnqMjSEm-haHMDlCbSXh-Zo=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_HmQcKCv8tkhmDZBJ5j7O7YnKwLkT-67OwEAsiORkuqKjv46M_ttF-QeB8Hd3Q-UfRzuvI7VmE5AulgIndQXTKtL0e_w9A_u5tKFyu3PCf9tCFnqMjSEm-haHMDlCbSXh-Zo=w1000-h750-no",
+    "source_query": "Hypermarket in Seraing, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ9SabuEH5wEcRXJxSqHqLj5s",
+    "name": "Macaocity",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Seraing",
+    "address": "Macaocity, Rue de la Station 26, 4101 Seraing",
+    "street": "Rue de la Station 26",
+    "postal_code": "4101",
+    "region": null,
+    "latitude": 50.615409899999996,
+    "longitude": 5.5003459999999995,
+    "phone": "04 232 04 97",
+    "website": "http://www.macaocity.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Macaocity&query_place_id=ChIJ9SabuEH5wEcRXJxSqHqLj5s",
+    "open_hours_json": {
+      "Monday": [
+        "11:30 am–2:30 pm",
+        "5–9:30 pm"
+      ],
+      "Tuesday": [
+        "Closed"
+      ],
+      "Wednesday": [
+        "5–10 pm"
+      ],
+      "Thursday": [
+        "11:30 am–2:30 pm",
+        "5–10 pm"
+      ],
+      "Friday": [
+        "11:30 am–2:30 pm",
+        "5–10 pm"
+      ],
+      "Saturday": [
+        "11:30 am–2:30 pm",
+        "5–10 pm"
+      ],
+      "Sunday": [
+        "11:30 am–2:30 pm",
+        "5–10 pm"
+      ]
+    },
+    "review_count": 345,
+    "rating": 3.9,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEoRrH8OnpRF-iJdM2P2EMr-mPIlOO7oPp9GQQSqRGiFsVTzZF-0mf7hXBVlqe3Vpb999L4MTPHPJzl-RBE6aN8R8i3rIJxg9Mgwk9G9AISz-88uv28DaAK7NBLgjL4m0Q66H5=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEoRrH8OnpRF-iJdM2P2EMr-mPIlOO7oPp9GQQSqRGiFsVTzZF-0mf7hXBVlqe3Vpb999L4MTPHPJzl-RBE6aN8R8i3rIJxg9Mgwk9G9AISz-88uv28DaAK7NBLgjL4m0Q66H5=w1000-h750-no",
+    "source_query": "Fish restaurant in Seraing, Wallonia, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
     "place_id": "ChIJTZ0ClOT4wEcRDTONwvNH52Y",
     "name": "Maison Antalya",
     "type": "restaurant",
@@ -558,8 +742,8 @@
     "phone": "04 338 12 94",
     "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Paradis&query_place_id=ChIJ-1TjZg35wEcRjTwD1GtGC64",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQqfbucVOoJcAjR9kwJu9aRQP1HvSHp9jOl7n-qYF0W7HEHh86C1nIZwV1QZxm6BDOVP_kuViDaTgnE2O2GMANvMxalqWS0Lo5e6Y63AuqMT2nlJ9_V_z7aR7SnDLEmF_-0hs=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQqfbucVOoJcAjR9kwJu9aRQP1HvSHp9jOl7n-qYF0W7HEHh86C1nIZwV1QZxm6BDOVP_kuViDaTgnE2O2GMANvMxalqWS0Lo5e6Y63AuqMT2nlJ9_V_z7aR7SnDLEmF_-0hs=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUOGGOWHCF1wBMUQ8Dft0xiJV3kUaMsRZYH62AqI8h3h7q1_z5-ant8hZhA9x9chy05ihqZHAVQHBhOCOqKEYuLU-Rp9LtVWR6oYkUgYrbnl2Oe9MSA1qurjzozszrkI3wYiT8=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUOGGOWHCF1wBMUQ8Dft0xiJV3kUaMsRZYH62AqI8h3h7q1_z5-ant8hZhA9x9chy05ihqZHAVQHBhOCOqKEYuLU-Rp9LtVWR6oYkUgYrbnl2Oe9MSA1qurjzozszrkI3wYiT8=w1000-h750-no",
     "rating": 4.0,
     "review_count": 54,
     "verification_status": "UNVERIFIED",
@@ -1254,8 +1438,8 @@
     "phone": "0484 32 66 26",
     "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tasty%20Food%20Seraing&query_place_id=ChIJydPQeW75wEcRj2IAcVdV0hE",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcxSykzZLLXvzTsmaiuxFztzQlsOvJ_If9JSsYqXURaXO1x-ueSMJv7v10rvBzzE3DJfeoNPgtu90HnspIkGvnMcUIYXZdFGHStgRPAwwicnHjjebMywdjB9F0txbHikcbppNaCHXGpxmg=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcxSykzZLLXvzTsmaiuxFztzQlsOvJ_If9JSsYqXURaXO1x-ueSMJv7v10rvBzzE3DJfeoNPgtu90HnspIkGvnMcUIYXZdFGHStgRPAwwicnHjjebMywdjB9F0txbHikcbppNaCHXGpxmg=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd57Ek5T4McBaI9FYnTjqmALF8qZquaNvzHgIw-zVa6_lht566vinnDXot0o4uVPCEd0Mc3lEI1tMHXYEV0cdwOilAocgUolYIl4ZSlYfsUEF172w301-jbw0S_fTpQjleiD008UZihD5c=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd57Ek5T4McBaI9FYnTjqmALF8qZquaNvzHgIw-zVa6_lht566vinnDXot0o4uVPCEd0Mc3lEI1tMHXYEV0cdwOilAocgUolYIl4ZSlYfsUEF172w301-jbw0S_fTpQjleiD008UZihD5c=w1000-h750-no",
     "rating": 4.7,
     "review_count": 480,
     "verification_status": "UNVERIFIED",
@@ -3848,32 +4032,6 @@
     "verification_evidence": null
   },
   {
-    "place_id": "ChIJge04iBuJw0cREfVyf6n3TYc",
-    "name": "Moskee Muradiye Camii Sint-Gillis-Waas",
-    "type": "mosque",
-    "category": "mosque",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Gillis-Waas",
-    "address": "Moskee Muradiye Camii Sint-Gillis-Waas, Stationstraat 197, 9170 Sint-Gillis-Waas",
-    "street": "Stationstraat 197",
-    "postal_code": "9170",
-    "region": null,
-    "latitude": 51.2184989,
-    "longitude": 4.1133206,
-    "phone": "0486 41 25 11",
-    "website": "https://www.facebook.com/muradiyecami/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Moskee%20Muradiye%20Camii%20Sint-Gillis-Waas&query_place_id=ChIJge04iBuJw0cREfVyf6n3TYc",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLexzpXXIdg4f05RuTVAyf2Huw7MNBRJoEV38v0j93EzIGMasjPQWWnC8F29R8Fvdmph8Mnm7sVvWRAvxfgracMo7NznN5zuJ2QX27vM8ksxCKTlnyHSXEUdFsrkWvjOUrcU1kjTWQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLexzpXXIdg4f05RuTVAyf2Huw7MNBRJoEV38v0j93EzIGMasjPQWWnC8F29R8Fvdmph8Mnm7sVvWRAvxfgracMo7NznN5zuJ2QX27vM8ksxCKTlnyHSXEUdFsrkWvjOUrcU1kjTWQ=w1000-h750-no",
-    "rating": 4.9,
-    "review_count": 20,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
     "place_id": "ChIJ6crcJlaJw0cRXVusm9jBr1I",
     "name": "Photomaton",
     "type": "restaurant",
@@ -4294,8 +4452,8 @@
     "phone": "0488 08 01 84",
     "website": "https://www.almihrab.be/",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Al%20Mihrab%20asbl&query_place_id=ChIJldQUOi_Dw0cRryTvTZszyGw",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLejkIuDFrwQ7XshLoaD2WRhbdmxqWdekCIMU_D-56wlf0V8dZkcjugnhSI2oXxAOR3ktCmBM2D9oqnOfV-OxOI00d55qCGk6sj6s6Rjhwpk3ipFD5AgLxw4mEbM5lBrNxzeLIYSVTYpspoz=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLejkIuDFrwQ7XshLoaD2WRhbdmxqWdekCIMU_D-56wlf0V8dZkcjugnhSI2oXxAOR3ktCmBM2D9oqnOfV-OxOI00d55qCGk6sj6s6Rjhwpk3ipFD5AgLxw4mEbM5lBrNxzeLIYSVTYpspoz=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeMlU6DBFRmSF4NAVlnem4aPG2t1sqTgEQFvqDSFSNzMqUdxFlhf-3SSbhVTYbWbHueg3Cs0_inYgXqe4he80KFm-Kn3R7vC_SkWZlDevo48R4EGvaJTtnW33vMoZR2UqMaL2Qt9zX45qB5=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeMlU6DBFRmSF4NAVlnem4aPG2t1sqTgEQFvqDSFSNzMqUdxFlhf-3SSbhVTYbWbHueg3Cs0_inYgXqe4he80KFm-Kn3R7vC_SkWZlDevo48R4EGvaJTtnW33vMoZR2UqMaL2Qt9zX45qB5=w1000-h750-no",
     "rating": 5.0,
     "review_count": 3,
     "verification_status": "UNVERIFIED",
@@ -4509,7 +4667,7 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc3c_lBv9fSAXT0NxzqyquaPS7gtUcGkXC0BbEApGpYLaApaS9fwvVX-OtvJarXPdADPKQicPTgDd-NOBJkGiMwHQwlEsokB01ei1MUtoRpz9d4X_4AWQAPlkX__0OnASCjWiNByPS5qYjs=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc3c_lBv9fSAXT0NxzqyquaPS7gtUcGkXC0BbEApGpYLaApaS9fwvVX-OtvJarXPdADPKQicPTgDd-NOBJkGiMwHQwlEsokB01ei1MUtoRpz9d4X_4AWQAPlkX__0OnASCjWiNByPS5qYjs=w1000-h750-no",
     "rating": 4.6,
-    "review_count": 851,
+    "review_count": 852,
     "verification_status": "VERIFIED",
     "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
     "is_active": true,
@@ -4636,8 +4794,8 @@
     "phone": "0466 32 08 49",
     "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Boucherie%20De%20l%E2%80%99Ouest&query_place_id=ChIJb1elC9HFw0cRfLZJP-GshHk",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdgMsfSOV7K6Svh5B7QZcRuIPSdMLxHVIyTO-FB2cUE81RsVTieK9v7czJwtlGs7QCDJ2kYHoG9MK24sp2j25nf0c-Vu_0T6ocfgR-6iztqIq7YdpxNCFc5vau_kGTJ90-EaN8=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdgMsfSOV7K6Svh5B7QZcRuIPSdMLxHVIyTO-FB2cUE81RsVTieK9v7czJwtlGs7QCDJ2kYHoG9MK24sp2j25nf0c-Vu_0T6ocfgR-6iztqIq7YdpxNCFc5vau_kGTJ90-EaN8=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcHnv88P2ZSh-YePesMHWf_JAbAGa7NZmzwYIl2BExD6yMyVgacHpiZVCvJ20qrp5nYO00NS12Uq-UuttNz2if1-bCe17ElSKEdlQ5OEhvG34zawYU0jTjsFSrAWvflMiCvImQHiQ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcHnv88P2ZSh-YePesMHWf_JAbAGa7NZmzwYIl2BExD6yMyVgacHpiZVCvJ20qrp5nYO00NS12Uq-UuttNz2if1-bCe17ElSKEdlQ5OEhvG34zawYU0jTjsFSrAWvflMiCvImQHiQ=w1000-h750-no",
     "rating": 4.8,
     "review_count": 188,
     "verification_status": "UNVERIFIED",
@@ -4690,8 +4848,8 @@
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Boucherie%20Hassan&query_place_id=ChIJS3_rJFLDw0cRHYT-M_eoYo8",
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdlzgGF_U4tCeuXd3eSCECfzYESaaBaF5nIfoVS27z0F6hKFPN_QgmeALo2MeTyoHLPXFaU-AW-DUYtaJtpzLGg5PXr__Gyl8vidaX9JwZt2Yqjarz81i4mlR44ksVGEAjeeKoL8A=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdlzgGF_U4tCeuXd3eSCECfzYESaaBaF5nIfoVS27z0F6hKFPN_QgmeALo2MeTyoHLPXFaU-AW-DUYtaJtpzLGg5PXr__Gyl8vidaX9JwZt2Yqjarz81i4mlR44ksVGEAjeeKoL8A=w1000-h750-no",
-    "rating": null,
-    "review_count": 0,
+    "rating": 2.1,
+    "review_count": 18,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null,
     "is_active": true,
@@ -4974,8 +5132,8 @@
     "phone": null,
     "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Islamitische%20beenhouwerij&query_place_id=ChIJ2yKN-pbDw0cRUYq2DSG5ldU",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9OZaLnEGM3fxlw9ag0VF6PH04Q83liNopHw7KdWRZS_jyBgZCgfwusGXVfWJoQHiM9hrhm3SRw-vE2jhU5TxWNFxG3rmcQVchcQEG8tjy78j-XYndJ9NjQiTT9ZQQGa0o2Msc=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9OZaLnEGM3fxlw9ag0VF6PH04Q83liNopHw7KdWRZS_jyBgZCgfwusGXVfWJoQHiM9hrhm3SRw-vE2jhU5TxWNFxG3rmcQVchcQEG8tjy78j-XYndJ9NjQiTT9ZQQGa0o2Msc=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3pO19nUnuUahht67WDPW5MygIkhP978e-HJDdpKXeyV6RlhjziG6lwDkBBokVyIYMcn-PzoLeSMm9rwXs427koCH40xchg1LDJYhC2gXnL2Ak4NZtW3sKNAteelYTl3V6O9YB=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3pO19nUnuUahht67WDPW5MygIkhP978e-HJDdpKXeyV6RlhjziG6lwDkBBokVyIYMcn-PzoLeSMm9rwXs427koCH40xchg1LDJYhC2gXnL2Ak4NZtW3sKNAteelYTl3V6O9YB=w1000-h750-no",
     "rating": 3.2,
     "review_count": 11,
     "verification_status": "UNVERIFIED",
@@ -5338,8 +5496,8 @@
     "phone": null,
     "website": "https://www.annuaire-musulman.com/view.php?id=698&page=1&cat=78",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Moskee%20Arafat&query_place_id=ChIJW3yscN_Dw0cRZt7KAQVDGxM",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfrN_zz6Ry3h3zy3_PY-Sc7oU8w3az2zDuDvevMYVh_QDsxZaUnxQJIpRjnqcNzUdv6dENug3d6XnmuO-E7qYBxGLWRDTUxa4hJeHs43aKNj9DLHevmbul8XfF55G_O3VfaXIdmOVRGjnU-=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfrN_zz6Ry3h3zy3_PY-Sc7oU8w3az2zDuDvevMYVh_QDsxZaUnxQJIpRjnqcNzUdv6dENug3d6XnmuO-E7qYBxGLWRDTUxa4hJeHs43aKNj9DLHevmbul8XfF55G_O3VfaXIdmOVRGjnU-=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLflOv4IfZ7pj4cL4QtNdqV1apDtFNccrbxm2GiUNZ_UMYrRgJP9-CQ8u8YB_smEeCyG2cHkmMCNG_ybi3pzYR9sf8pp465NUJxLU9SpnPh-DjJGPoIde66zdQpIJw4rNEeq-mxWM-ZK6rMZ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLflOv4IfZ7pj4cL4QtNdqV1apDtFNccrbxm2GiUNZ_UMYrRgJP9-CQ8u8YB_smEeCyG2cHkmMCNG_ybi3pzYR9sf8pp465NUJxLU9SpnPh-DjJGPoIde66zdQpIJw4rNEeq-mxWM-ZK6rMZ=w1000-h750-no",
     "rating": 4.6,
     "review_count": 27,
     "verification_status": "UNVERIFIED",
@@ -5601,8 +5759,8 @@
     "phone": null,
     "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=O%E2%80%99karreveld&query_place_id=ChIJ-76OFPvDw0cRSMX1faERyNU",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdLrZaOI-InzJkOS7O15iYYTncb-aLbmkFsGOUfRtYy6-C-OB6r8dwdfPzviSti7OK17DyUaKjvgct6zjcWBJQOherm6z_b2ArSzYXC8Q73FpqWFMgIyXqSItESEgV5LniX60LZ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdLrZaOI-InzJkOS7O15iYYTncb-aLbmkFsGOUfRtYy6-C-OB6r8dwdfPzviSti7OK17DyUaKjvgct6zjcWBJQOherm6z_b2ArSzYXC8Q73FpqWFMgIyXqSItESEgV5LniX60LZ=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLen3zQFHCV60wJlORSU6fG-BvP2nkE1ZE_h_zaToez3PzQlhGeQ2J8Bhoi41JZ-qLAiAN4OCLAgE-462Z543VyK_fveHhx4Li3GjeTPYdH6gP8IERo4eT3o4sel8zshIP8Ah7DnsuypzdeD=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLen3zQFHCV60wJlORSU6fG-BvP2nkE1ZE_h_zaToez3PzQlhGeQ2J8Bhoi41JZ-qLAiAN4OCLAgE-462Z543VyK_fveHhx4Li3GjeTPYdH6gP8IERo4eT3o4sel8zshIP8Ah7DnsuypzdeD=w1000-h750-no",
     "rating": 4.2,
     "review_count": 129,
     "verification_status": "UNVERIFIED",
@@ -6011,7 +6169,7 @@
     "latitude": 50.8560545,
     "longitude": 4.3392403999999996,
     "phone": "02 410 58 33",
-    "website": null,
+    "website": "https://shop.easyorderapp.com/boucherie-freres-benmira/fr",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Slagerij%20Broeders%20Benmira&query_place_id=ChIJg4gAS4zDw0cRGS0FGlIgmbI",
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLevV_7mnC51aHiXIDN5hMK5gpy09zF1qwVfHq9X8CH20riugBzX-q-Vy97yUX0nk_JvFb2WB3TrTMfjyXKNTG549rRElxvYisEDY9526LsyuC-Nwcp06mPLFzb93V0hFAmoPgMK=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLevV_7mnC51aHiXIDN5hMK5gpy09zF1qwVfHq9X8CH20riugBzX-q-Vy97yUX0nk_JvFb2WB3TrTMfjyXKNTG549rRElxvYisEDY9526LsyuC-Nwcp06mPLFzb93V0hFAmoPgMK=w1000-h750-no",
@@ -6245,8 +6403,8 @@
     "phone": "0487 25 11 11",
     "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=boucherie%20Hamza%20slagerij&query_place_id=ChIJNwGUjwXDw0cRmHnuGyfczYU",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLckgplrL7Mk14p-aifSCbHoMb2ERZjXeCy24d7-sAg62UYBLP-BUUXW_8NogMtyXHStnnaVBLaWZYSwo1Rlex4j7NM9WLWMlS8SXLg6fVI5RTSjcV7nbdcMTcghpFcUUZ4JqvFtCQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLckgplrL7Mk14p-aifSCbHoMb2ERZjXeCy24d7-sAg62UYBLP-BUUXW_8NogMtyXHStnnaVBLaWZYSwo1Rlex4j7NM9WLWMlS8SXLg6fVI5RTSjcV7nbdcMTcghpFcUUZ4JqvFtCQ=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLezF9fZmMAsFv1Muv2zhBQFfhh1knndS-GaqAeZT4xmPA8-fm0RxSAHKTRzi24LG_ObWOMfdyxoegAya2xJKaOLcvW4axB9Hg6hlYXOJq8kObgQDNncnflXSEqA8k2BRVmfcpMDUw=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLezF9fZmMAsFv1Muv2zhBQFfhh1knndS-GaqAeZT4xmPA8-fm0RxSAHKTRzi24LG_ObWOMfdyxoegAya2xJKaOLcvW4axB9Hg6hlYXOJq8kObgQDNncnflXSEqA8k2BRVmfcpMDUw=w1000-h750-no",
     "rating": 4.1,
     "review_count": 219,
     "verification_status": "UNVERIFIED",
@@ -6663,8 +6821,8 @@
     "phone": "0472 59 89 05",
     "website": "https://www.instagram.com/omi_brussels?igsh=YWZyb3RiYXBiMjJz&utm_source=qr",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=OMI%20restaurant&query_place_id=ChIJQyeXfgDDw0cRHPuXmXxke2A",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf4a-iPbUA5X6t9xE0mT91y_4f6phH6rPaWiWC6faZS2cJryE4KQOYz5rH8ntRZR7ETC_y1JST4VzYPbvkWp8kYhYt5M2_ambc_NrUbEa0qyJFyNEkYmd_FVoL3xXERvefyhVQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf4a-iPbUA5X6t9xE0mT91y_4f6phH6rPaWiWC6faZS2cJryE4KQOYz5rH8ntRZR7ETC_y1JST4VzYPbvkWp8kYhYt5M2_ambc_NrUbEa0qyJFyNEkYmd_FVoL3xXERvefyhVQ=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7w5adZS_EGsx69H7mIa8GuEK1CK4DnVWCy9Ipa-ngGMA5Pe2vZ8Wq958feBeERN-CXSIr--C26hu1dj7_eaYU7tr_nYrmrjcoyZPBrhBKCHLocgIC8ME4R4PsWCFmQw5p6A04GujR5j25=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7w5adZS_EGsx69H7mIa8GuEK1CK4DnVWCy9Ipa-ngGMA5Pe2vZ8Wq958feBeERN-CXSIr--C26hu1dj7_eaYU7tr_nYrmrjcoyZPBrhBKCHLocgIC8ME4R4PsWCFmQw5p6A04GujR5j25=w1000-h750-no",
     "rating": 4.8,
     "review_count": 907,
     "verification_status": "UNVERIFIED",
@@ -7739,8 +7897,8 @@
     "phone": "011 30 10 70",
     "website": "https://www.jumbo.com/nl-be/winkels/jumbo-sint-lambrechts-herk",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jumbo%20Sint%20Lambrechts%20Herk%20%28Hasselt%29&query_place_id=ChIJYeC4MQAjwUcRyAeaylJLgK4",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgTYjRhWmqYF0rdiwNAN8AFlA7DIJyNx1BRTcAK5uiufw11Q_N_yrBK67J8QqNNCOKcnTr9M5_JqHU0-CXyeBv_rQmQg_hAT1FlZApYZ8IIng1Km1w4ZZwoVFNPuP4gxTlXHbA=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgTYjRhWmqYF0rdiwNAN8AFlA7DIJyNx1BRTcAK5uiufw11Q_N_yrBK67J8QqNNCOKcnTr9M5_JqHU0-CXyeBv_rQmQg_hAT1FlZApYZ8IIng1Km1w4ZZwoVFNPuP4gxTlXHbA=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcAvhTI4xORTvEkglD5fW_V97oXvfpzoUVQlgrU31ADwRI0Plx_u2W2v9wmTCUFPnguK_mRi-td2JB1NEBeLkoUH_KYT4Fa4lLpESzZOC0uOS8Z7PVJPbECKipWKy1jivhM3A4r=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcAvhTI4xORTvEkglD5fW_V97oXvfpzoUVQlgrU31ADwRI0Plx_u2W2v9wmTCUFPnguK_mRi-td2JB1NEBeLkoUH_KYT4Fa4lLpESzZOC0uOS8Z7PVJPbECKipWKy1jivhM3A4r=w1000-h750-no",
     "rating": 4.2,
     "review_count": 752,
     "verification_status": "UNVERIFIED",
@@ -8153,7 +8311,7 @@
     "latitude": 50.844037,
     "longitude": 4.4206674,
     "phone": "02 265 50 36",
-    "website": "http://www.mawal.be/",
+    "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mawal%20-%20Woluwe&query_place_id=ChIJXZ4YIFjbw0cR9jQ_whjj7eo",
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfISbcURWaXLR1m5zybvAJDCh8b47FZxVFwbzgGKxaVBZghRydLvnEbukaQZ8wHKqo1Dscpp2UBKf8rGanW9NRNBmkvPRhXiIYDDG2jy4irlDNlLDvCV0FsGpZTFGFOsfQ3EAm9Sw=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfISbcURWaXLR1m5zybvAJDCh8b47FZxVFwbzgGKxaVBZghRydLvnEbukaQZ8wHKqo1Dscpp2UBKf8rGanW9NRNBmkvPRhXiIYDDG2jy4irlDNlLDvCV0FsGpZTFGFOsfQ3EAm9Sw=w1000-h750-no",
@@ -8397,107 +8555,5 @@
     "verification_evidence": null,
     "is_active": true,
     "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJ87hyCF7bw0cRm-oLI0Cs4lk",
-    "name": "Top Délice - Restaurant Brussels La Rasante",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lambrechts-Woluwe",
-    "address": "Top Délice - Restaurant Brussels La Rasante, Rue Sombre 56, 1200 Woluwe-Saint-Lambert",
-    "street": "Donkerstraat 56",
-    "postal_code": "1200",
-    "region": null,
-    "latitude": 50.839830899999995,
-    "longitude": 4.431608499999999,
-    "phone": "02 609 19 73",
-    "website": "https://www.topdelice.com/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Top%20D%C3%A9lice%20-%20Restaurant%20Brussels%20La%20Rasante&query_place_id=ChIJ87hyCF7bw0cRm-oLI0Cs4lk",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf7WPsIyGshNK6WJ_tFCoUL_A_1cQmYa_xGBdwx85LUrbnG-MtC3CtHzLs3e0wh-XiqL_Qecw4avRgUWiO-xx93FG95i2i_5g6vT5k_SmJc3cjjsp1aMT9EsdEeSZzbp87BcmDAmBkBbqQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf7WPsIyGshNK6WJ_tFCoUL_A_1cQmYa_xGBdwx85LUrbnG-MtC3CtHzLs3e0wh-XiqL_Qecw4avRgUWiO-xx93FG95i2i_5g6vT5k_SmJc3cjjsp1aMT9EsdEeSZzbp87BcmDAmBkBbqQ=w1000-h750-no",
-    "rating": 4.3,
-    "review_count": 61,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJVVWxo4bcw0cRNjXbt2VVUO8",
-    "name": "Universeaty",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lambrechts-Woluwe",
-    "address": "Universeaty, Rue Martin V 33, 1200 Woluwe-Saint-Lambert",
-    "street": "Martinus V-Straat 33",
-    "postal_code": "1200",
-    "region": null,
-    "latitude": 50.8504943,
-    "longitude": 4.453560599999999,
-    "phone": "0487 61 64 79",
-    "website": "https://m.facebook.com/Universeaty1200/?locale2=fr_FR",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Universeaty&query_place_id=ChIJVVWxo4bcw0cRNjXbt2VVUO8",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVLDAU79LBYJyesRa5d5-Tek3F2vyXKEsXhyhXnvISqdyxaFsU1bSJE3hmm0flQcWXtF1vCHK1F-hoaA6LAORx9KjChLlX9ws3u14TnZ-Er49gZfGVBeP5fp9G5b1ng_wYc14U2w=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVLDAU79LBYJyesRa5d5-Tek3F2vyXKEsXhyhXnvISqdyxaFsU1bSJE3hmm0flQcWXtF1vCHK1F-hoaA6LAORx9KjChLlX9ws3u14TnZ-Er49gZfGVBeP5fp9G5b1ng_wYc14U2w=w1000-h750-no",
-    "rating": 2.2,
-    "review_count": 10,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
-    "place_id": "ChIJay0xW0Sgw0cRyNGP4ujatjk",
-    "name": "BISTRO FLAIR",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Sint-Lievens-Houtem",
-    "address": "BISTRO FLAIR, Marktplein 92, 9520 Sint-Lievens-Houtem",
-    "street": "Marktplein 92",
-    "postal_code": "9520",
-    "region": null,
-    "latitude": 50.920899,
-    "longitude": 3.8541646999999997,
-    "phone": "053 63 06 98",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=BISTRO%20FLAIR&query_place_id=ChIJay0xW0Sgw0cRyNGP4ujatjk",
-    "open_hours_json": {
-      "Monday": [
-        "3–9 pm"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "Closed"
-      ],
-      "Friday": [
-        "3–11 pm"
-      ],
-      "Saturday": [
-        "11:30 am–11 pm"
-      ],
-      "Sunday": [
-        "10:30 am–11 pm"
-      ]
-    },
-    "review_count": 42,
-    "rating": 3.7,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9lb7U5Ztyb_-pmiL_-UzJL3FSW02FjY4vAl7S6IjTgnlPHbyq-9aZICYgmYX5I59B1K5Pmkg5cDnouSL4o5UpA_oVK99sz_cqKj0fO-1IrGdQ19TJJgPfmx5QUUhfgJUJvsex9w=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9lb7U5Ztyb_-pmiL_-UzJL3FSW02FjY4vAl7S6IjTgnlPHbyq-9aZICYgmYX5I59B1K5Pmkg5cDnouSL4o5UpA_oVK99sz_cqKj0fO-1IrGdQ19TJJgPfmx5QUUhfgJUJvsex9w=w1000-h750-no",
-    "source_query": "Halal restaurant in Sint-Lievens-Houtem, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
   }
 ]
