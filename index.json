@@ -22,11 +22,11 @@
     },
     "NL": {
       "name": "Netherlands",
-      "count": 3155,
+      "count": 3158,
       "total_shards": 13,
       "shards_dir": "shards/NL",
       "cities_file": "shards/NL/cities.json",
-      "updated_at": "2026-11-30T12:12:48.199853+00:00"
+      "updated_at": "2026-11-30T15:06:45.595444+00:00"
     },
     "FR": {
       "name": "France",
@@ -141,6 +141,6 @@
       "updated_at": "2026-11-30T14:44:52.190556+00:00"
     }
   },
-  "updated_at": "2026-11-30T14:53:18.645698+00:00",
-  "total_places": 41706
+  "updated_at": "2026-11-30T15:06:45.595444+00:00",
+  "total_places": 41709
 }
