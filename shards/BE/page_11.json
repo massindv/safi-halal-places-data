@@ -1,5 +1,567 @@
 [
   {
+    "place_id": "ChIJCaQ9Euhlw0cRCRh59c0nULc",
+    "name": "Pizzeria Sardinia",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Eeklo",
+    "address": "Pizzeria Sardinia, Markt 89, 9900 Eeklo",
+    "street": "Markt 89",
+    "postal_code": "9900",
+    "region": null,
+    "latitude": 51.1848459,
+    "longitude": 3.5643919,
+    "phone": "09 378 07 13",
+    "website": "http://www.pizzeriasardinia.weebly.com/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizzeria%20Sardinia&query_place_id=ChIJCaQ9Euhlw0cRCRh59c0nULc",
+    "open_hours_json": {
+      "Monday": [
+        "5:30–9 pm"
+      ],
+      "Tuesday": [
+        "5:30–9 pm"
+      ],
+      "Wednesday": [
+        "Closed"
+      ],
+      "Thursday": [
+        "5:30–9 pm"
+      ],
+      "Friday": [
+        "12–2 pm",
+        "5:30–9:30 pm"
+      ],
+      "Saturday": [
+        "5:30–9:30 pm"
+      ],
+      "Sunday": [
+        "5:30–9 pm"
+      ]
+    },
+    "review_count": 161,
+    "rating": 4.8,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeblx85v2yDwka9vngoL0UgTccVPvyTdJM2w8GKSYpk3imYdkZ7LsACqBviFOfpPeRZtvMcsC8R9CCHlBLWG7PvBpcVHENbPyE3ee3VBukaVqs1DwuZTARbLdxPWOCRcHEjHrB4=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeblx85v2yDwka9vngoL0UgTccVPvyTdJM2w8GKSYpk3imYdkZ7LsACqBviFOfpPeRZtvMcsC8R9CCHlBLWG7PvBpcVHENbPyE3ee3VBukaVqs1DwuZTARbLdxPWOCRcHEjHrB4=w1000-h750-no",
+    "source_query": "Halal restaurant in Eeklo, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJkY6nBIJnw0cRQsgkRjnZc68",
+    "name": "Restaurant Laan 7",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Eeklo",
+    "address": "Restaurant Laan 7, Leopoldlaan 7, 9900 Eeklo",
+    "street": "Leopoldlaan 7",
+    "postal_code": "9900",
+    "region": null,
+    "latitude": 51.1916702,
+    "longitude": 3.5508973,
+    "phone": "09 233 75 05",
+    "website": "https://laan7.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Laan%207&query_place_id=ChIJkY6nBIJnw0cRQsgkRjnZc68",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "12–11 pm"
+      ],
+      "Wednesday": [
+        "12–11 pm"
+      ],
+      "Thursday": [
+        "12–11 pm"
+      ],
+      "Friday": [
+        "12–11 pm"
+      ],
+      "Saturday": [
+        "12–11 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 290,
+    "rating": 4.8,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLczqt4V0ucfJEsoJJ0nbQYn1zFeX8xR30KQXg_sU3AbNPTu_80OzehSIVoU15GAT-jLYN-KbqIvV--LAx850SJ50ytqRgH4R79Pgh8Iqd4QuBesWKcRJ2XIaAyc2YVsLJbtw5K9=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLczqt4V0ucfJEsoJJ0nbQYn1zFeX8xR30KQXg_sU3AbNPTu_80OzehSIVoU15GAT-jLYN-KbqIvV--LAx850SJ50ytqRgH4R79Pgh8Iqd4QuBesWKcRJ2XIaAyc2YVsLJbtw5K9=w1000-h750-no",
+    "source_query": "Halal restaurant in Eeklo, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJdWSt-uVlw0cRkPgeXltW0Fw",
+    "name": "Safian market",
+    "type": "butcher",
+    "category": "butcher",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Eeklo",
+    "address": "Safian market, Stationsstraat 27, 9900 Eeklo",
+    "street": "Stationsstraat 27",
+    "postal_code": "9900",
+    "region": null,
+    "latitude": 51.183549,
+    "longitude": 3.5687946999999998,
+    "phone": "0465 18 26 53",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Safian%20market&query_place_id=ChIJdWSt-uVlw0cRkPgeXltW0Fw",
+    "open_hours_json": {
+      "Monday": [
+        "9 am–9 pm"
+      ],
+      "Tuesday": [
+        "9 am–9 pm"
+      ],
+      "Wednesday": [
+        "9 am–9 pm"
+      ],
+      "Thursday": [
+        "9 am–9 pm"
+      ],
+      "Friday": [
+        "9 am–9 pm"
+      ],
+      "Saturday": [
+        "9 am–9 pm"
+      ],
+      "Sunday": [
+        "9 am–9 pm"
+      ]
+    },
+    "review_count": 8,
+    "rating": 5.0,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcBdDc4eZgYTQvdfcCVKFwmF12uFxDZG0vExWvqUOQVZyZDeqE5TwUvocmGkcrXIBP5dNosk_Ryd2D-OsRrg_lyCiYg_-zoLQMqesVZVGtO5PAgCDBW6ub9LSIfs-iKA62ow5NUacX8ibKs=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcBdDc4eZgYTQvdfcCVKFwmF12uFxDZG0vExWvqUOQVZyZDeqE5TwUvocmGkcrXIBP5dNosk_Ryd2D-OsRrg_lyCiYg_-zoLQMqesVZVGtO5PAgCDBW6ub9LSIfs-iKA62ow5NUacX8ibKs=w1000-h750-no",
+    "source_query": "Hypermarket in Eeklo, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJNyf5JuJlw0cRCkUbKp_ydxc",
+    "name": "Supermarket 2 Eeklo",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Eeklo",
+    "address": "Supermarket 2 Eeklo, Stationsstraat 12, 9900 Eeklo",
+    "street": "Stationsstraat 12",
+    "postal_code": "9900",
+    "region": null,
+    "latitude": 51.1832469,
+    "longitude": 3.5682302999999997,
+    "phone": "0484 40 54 59",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Supermarket%202%20Eeklo&query_place_id=ChIJNyf5JuJlw0cRCkUbKp_ydxc",
+    "open_hours_json": {
+      "Monday": [
+        "8 am–7 pm"
+      ],
+      "Tuesday": [
+        "Closed"
+      ],
+      "Wednesday": [
+        "8 am–7 pm"
+      ],
+      "Thursday": [
+        "8 am–7 pm"
+      ],
+      "Friday": [
+        "8 am–7 pm"
+      ],
+      "Saturday": [
+        "8 am–7 pm"
+      ],
+      "Sunday": [
+        "8 am–7 pm"
+      ]
+    },
+    "review_count": 56,
+    "rating": 4.7,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVqWpn2EFiIRvESIXzlc4Hz-IdeV0VtoX9y_BXteBTdvHu0g9B-JfCcIp2AZNqsrJ-QcRtzBDRR9DJES1Vn71NyejcV2HVPe39iDrtq-Ld4F-rqWG7Em64GJOg3VEahWhkX9I-=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVqWpn2EFiIRvESIXzlc4Hz-IdeV0VtoX9y_BXteBTdvHu0g9B-JfCcIp2AZNqsrJ-QcRtzBDRR9DJES1Vn71NyejcV2HVPe39iDrtq-Ld4F-rqWG7Em64GJOg3VEahWhkX9I-=w1000-h750-no",
+    "source_query": "Halal restaurant in Eeklo, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJpXsOwj1lw0cRgjyoxSowOxc",
+    "name": "Tandoori N Taco",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Eeklo",
+    "address": "Tandoori N Taco, Gentsesteenweg 58a, 9900 Eeklo",
+    "street": "Gentsesteenweg 58a",
+    "postal_code": "9900",
+    "region": null,
+    "latitude": 51.1740772,
+    "longitude": 3.5817335,
+    "phone": "09 252 34 28",
+    "website": "http://akashiro.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tandoori%20N%20Taco&query_place_id=ChIJpXsOwj1lw0cRgjyoxSowOxc",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "5:30–10:30 pm"
+      ],
+      "Wednesday": [
+        "5:30–10:30 pm"
+      ],
+      "Thursday": [
+        "5:30–10:30 pm"
+      ],
+      "Friday": [
+        "12–3 pm",
+        "5–10:30 pm"
+      ],
+      "Saturday": [
+        "12–3 pm",
+        "5:30–10:30 pm"
+      ],
+      "Sunday": [
+        "12–3 pm",
+        "5:30–10:30 pm"
+      ]
+    },
+    "review_count": 98,
+    "rating": 4.3,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLconpoG-lIY0ZuuO9ZxAmtXRDGtj6TrhbxMYeWlBQJHpYxab9A95XlK_WDv0wWtfsbI28Pcno285STLis4upZnWvsGWLfIJZRvNKuOmWzTBVPTPVbjDL9SxpXsrkkvGcWHn1accjdj33oU=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLconpoG-lIY0ZuuO9ZxAmtXRDGtj6TrhbxMYeWlBQJHpYxab9A95XlK_WDv0wWtfsbI28Pcno285STLis4upZnWvsGWLfIJZRvNKuOmWzTBVPTPVbjDL9SxpXsrkkvGcWHn1accjdj33oU=w1000-h750-no",
+    "source_query": "Halal restaurant in Eeklo, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJdzqC3thlw0cRvro--9j4abg",
+    "name": "Torenhof Eeklo",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Eeklo",
+    "address": "Torenhof Eeklo, Kerkplein 6, 9900 Eeklo",
+    "street": "Kerkplein 6",
+    "postal_code": "9900",
+    "region": null,
+    "latitude": 51.1853823,
+    "longitude": 3.5659484,
+    "phone": "0469 17 91 72",
+    "website": "http://www.torenhof-eeklo.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Torenhof%20Eeklo&query_place_id=ChIJdzqC3thlw0cRvro--9j4abg",
+    "open_hours_json": {
+      "Monday": [
+        "9 am–12 am"
+      ],
+      "Tuesday": [
+        "Closed"
+      ],
+      "Wednesday": [
+        "9 am–12 am"
+      ],
+      "Thursday": [
+        "8:30 am–12 am"
+      ],
+      "Friday": [
+        "9 am–1 am"
+      ],
+      "Saturday": [
+        "9 am–1 am"
+      ],
+      "Sunday": [
+        "9 am–1 am"
+      ]
+    },
+    "review_count": 251,
+    "rating": 4.5,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJ7_mbZuF9DLnts1Hmi0k34CJagU9jniTGJ7X0O5UeYI6FyN9cTACEBkf1-ihz8HZKogmXRKlzL6z93RGWnoE-HzsVR3_aNmqcfxP66TLMdvdPXsDYXIXVsrixl4r8IFfco12uXuG0SiuJ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJ7_mbZuF9DLnts1Hmi0k34CJagU9jniTGJ7X0O5UeYI6FyN9cTACEBkf1-ihz8HZKogmXRKlzL6z93RGWnoE-HzsVR3_aNmqcfxP66TLMdvdPXsDYXIXVsrixl4r8IFfco12uXuG0SiuJ=w1000-h750-no",
+    "source_query": "Moroccan restaurant in Eeklo, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJGxNkpjxkw0cRZHR6C7wDoR4",
+    "name": "YURT TURKSE DOGAL KASAP VE SUPERMARKET",
+    "type": "butcher",
+    "category": "butcher",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Eeklo",
+    "address": "YURT TURKSE DOGAL KASAP VE SUPERMARKET, 9900 Eeklo",
+    "street": null,
+    "postal_code": null,
+    "region": null,
+    "latitude": 51.1829092,
+    "longitude": 3.5707378,
+    "phone": null,
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=YURT%20TURKSE%20DOGAL%20KASAP%20VE%20SUPERMARKET&query_place_id=ChIJGxNkpjxkw0cRZHR6C7wDoR4",
+    "open_hours_json": {
+      "Monday": [
+        "8 am–8 pm"
+      ],
+      "Tuesday": [
+        "8 am–8 pm"
+      ],
+      "Wednesday": [
+        "Closed"
+      ],
+      "Thursday": [
+        "8 am–8 pm"
+      ],
+      "Friday": [
+        "8 am–8 pm"
+      ],
+      "Saturday": [
+        "8 am–8 pm"
+      ],
+      "Sunday": [
+        "8 am–8 pm"
+      ]
+    },
+    "review_count": 3,
+    "rating": 5.0,
+    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=PRMvZahh_WddNc_KFl6Thw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=23.059715&pitch=0&thumbfov=w1000-h750-no",
+    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=PRMvZahh_WddNc_KFl6Thw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=23.059715&pitch=0&thumbfov=w1000-h750-no",
+    "source_query": "Hypermarket in Eeklo, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJPYb-0klkw0cRvTPqqahl9ow",
+    "name": "l'Artiglio",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Eeklo",
+    "address": "l'Artiglio, Gentsesteenweg 58, 9900 Eeklo",
+    "street": "Gentsesteenweg 58",
+    "postal_code": "9900",
+    "region": null,
+    "latitude": 51.1742291,
+    "longitude": 3.5814817,
+    "phone": "09 278 73 63",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=l%27Artiglio&query_place_id=ChIJPYb-0klkw0cRvTPqqahl9ow",
+    "open_hours_json": {
+      "Monday": [
+        "6–10:45 pm"
+      ],
+      "Tuesday": [
+        "6–10:45 pm"
+      ],
+      "Wednesday": [
+        "Closed"
+      ],
+      "Thursday": [
+        "12–2:30 pm",
+        "6–10:45 pm"
+      ],
+      "Friday": [
+        "12–2:30 pm",
+        "6–10:45 pm"
+      ],
+      "Saturday": [
+        "12–2:30 pm",
+        "6–10:45 pm"
+      ],
+      "Sunday": [
+        "12–2:30 pm",
+        "6–10:45 pm"
+      ]
+    },
+    "review_count": 312,
+    "rating": 4.3,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbF0Ilh9yWHZ4vgUzKMRB4DZCGAs5fnCl4ls0o96XWrIsXkGu08DBgikWOfrjM5PDsS_kOJDNLswIwW-ljYzNhPs79qDLVqpVvYz6T56flS7ZGrGUUTDFQPqKnzcQU3K1vMvTidA=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbF0Ilh9yWHZ4vgUzKMRB4DZCGAs5fnCl4ls0o96XWrIsXkGu08DBgikWOfrjM5PDsS_kOJDNLswIwW-ljYzNhPs79qDLVqpVvYz6T56flS7ZGrGUUTDFQPqKnzcQU3K1vMvTidA=w1000-h750-no",
+    "source_query": "Halal restaurant in Eeklo, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJH7UxymSz3EcRHV6v71ILWqc",
+    "name": "Chocomotion",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Eernegem",
+    "address": "Chocomotion, Westkerkestraat 148B, 8480 Eernegem",
+    "street": "Westkerkestraat 148B",
+    "postal_code": "8480",
+    "region": null,
+    "latitude": 51.136733899999996,
+    "longitude": 3.0258146,
+    "phone": "0468 23 93 71",
+    "website": "https://www.chocomotion.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Chocomotion&query_place_id=ChIJH7UxymSz3EcRHV6v71ILWqc",
+    "open_hours_json": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 0,
+    "rating": null,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9JkkOHfJ2YR8vuwjzXEXTmQ7XCs1ctpK5R60ILthKuKXVnxOSxz0GWfH-RUG_FqMbfIn3A3eflVa4iqJUUNRdArdR89UPUlBmLNDtYw0ft--skT9sVYQdg5F9aCuuHP4s5F9csQZ1xp2q=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9JkkOHfJ2YR8vuwjzXEXTmQ7XCs1ctpK5R60ILthKuKXVnxOSxz0GWfH-RUG_FqMbfIn3A3eflVa4iqJUUNRdArdR89UPUlBmLNDtYw0ft--skT9sVYQdg5F9aCuuHP4s5F9csQZ1xp2q=w1000-h750-no",
+    "source_query": "Hypermarket in Oudenburg, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJxbfGm4OEw0cRk0mhrPWkp0E",
+    "name": "SPAR",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Eksaarde",
+    "address": "SPAR, Eksaarde-dorp 44, 9160 Eksaarde",
+    "street": "Eksaarde-dorp 44",
+    "postal_code": "9160",
+    "region": null,
+    "latitude": 51.147056,
+    "longitude": 3.9575373,
+    "phone": "09 346 90 84",
+    "website": "https://www.mijnspar.be/winkels/spar-eksaarde",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SPAR&query_place_id=ChIJxbfGm4OEw0cRk0mhrPWkp0E",
+    "open_hours_json": {
+      "Monday": [
+        "8 am–7 pm"
+      ],
+      "Tuesday": [
+        "8 am–7 pm"
+      ],
+      "Wednesday": [
+        "8 am–7 pm"
+      ],
+      "Thursday": [
+        "8 am–7 pm"
+      ],
+      "Friday": [
+        "8 am–7 pm"
+      ],
+      "Saturday": [
+        "8 am–6 pm"
+      ],
+      "Sunday": [
+        "8 am–12 pm"
+      ]
+    },
+    "review_count": 194,
+    "rating": 4.4,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9AynsCKVM9XvhjhcEE_NEZidf-DG4g5yPiK63FBjKMMHjM-Vq13i8Rk0C3YB9VVhnuWxr5Rm6ZtdgWsvErUVYuXB6Ej16Y25Q2AR1AwE3jIAAOdDKZSAv4JB8tg1qla-dpo0=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9AynsCKVM9XvhjhcEE_NEZidf-DG4g5yPiK63FBjKMMHjM-Vq13i8Rk0C3YB9VVhnuWxr5Rm6ZtdgWsvErUVYuXB6Ej16Y25Q2AR1AwE3jIAAOdDKZSAv4JB8tg1qla-dpo0=w1000-h750-no",
+    "source_query": "Hypermarket in Lokeren, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJJT_T_yQFw0cRSLPc4iIvEMw",
+    "name": "Les Frères Louise",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Ellezelles",
+    "address": "Les Frères Louise, Rue de Renaix 162, 7890 Ellezelles",
+    "street": "Rue de Renaix 162",
+    "postal_code": "7890",
+    "region": null,
+    "latitude": 50.7317422,
+    "longitude": 3.6466132,
+    "phone": "0495 23 73 06",
+    "website": "https://www.les-freres-louise.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Les%20Fr%C3%A8res%20Louise&query_place_id=ChIJJT_T_yQFw0cRSLPc4iIvEMw",
+    "open_hours_json": {
+      "Monday": [
+        "12–2:30 pm",
+        "6–8:30 pm"
+      ],
+      "Tuesday": [
+        "Closed"
+      ],
+      "Wednesday": [
+        "Closed"
+      ],
+      "Thursday": [
+        "6–8:30 pm"
+      ],
+      "Friday": [
+        "12–2:30 pm",
+        "6–8:30 pm"
+      ],
+      "Saturday": [
+        "12–2:30 pm",
+        "6–8:30 pm"
+      ],
+      "Sunday": [
+        "12–2:30 pm",
+        "6–8:30 pm"
+      ]
+    },
+    "review_count": 102,
+    "rating": 4.6,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdrq9-hjuHJr19lzz9uM8Dml43u-fnWb12vOTMLqigrvsraAODVYxkh9rRPri75HPwzQzL-volNPc8-5oTcNrrIQXfnGwr5ieKTQfM69qNJxWxiYFUm8e5HCliieSylox937PE5=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdrq9-hjuHJr19lzz9uM8Dml43u-fnWb12vOTMLqigrvsraAODVYxkh9rRPri75HPwzQzL-volNPc8-5oTcNrrIQXfnGwr5ieKTQfM69qNJxWxiYFUm8e5HCliieSylox937PE5=w1000-h750-no",
+    "source_query": "Fish restaurant in Ronse, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
     "place_id": "ChIJIaJZMC7Fw0cRQJmeACtT8q4",
     "name": "BAD BUN",
     "type": "restaurant",
@@ -666,10 +1228,10 @@
     "phone": "02 640 07 07",
     "website": "https://www.oliban.be/?utm_source=google&utm_medium=my-business&utm_campaign=Ixelle",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Oliban&query_place_id=ChIJQ4ly4O_Ew0cRbufaKKC_zus",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfjvSZrQxwQK4-QJIztvhhdG7ZLV_5O3bWpyv_0EARBwb7Y7B_INXw8X9IEp29wjVEAES3clohExBu1U7eXnuvML9EZPEopWwyX44DYjJRfyERUMdYZC-pYlw8oCY_vZhFAZx4g=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfjvSZrQxwQK4-QJIztvhhdG7ZLV_5O3bWpyv_0EARBwb7Y7B_INXw8X9IEp29wjVEAES3clohExBu1U7eXnuvML9EZPEopWwyX44DYjJRfyERUMdYZC-pYlw8oCY_vZhFAZx4g=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6zdQnNFsTQduEh7gCGTJD396gOia8iwSH05ihdJjipjRIX3glnFrM6mz6dqh0dwJVNt6YzUUfOM3itbX2fda2PqK83jj7kGOzPps3W6U4P-17TUwcHrUxsCiW7jKo762JFc42=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6zdQnNFsTQduEh7gCGTJD396gOia8iwSH05ihdJjipjRIX3glnFrM6mz6dqh0dwJVNt6YzUUfOM3itbX2fda2PqK83jj7kGOzPps3W6U4P-17TUwcHrUxsCiW7jKo762JFc42=w1000-h750-no",
     "rating": 4.3,
-    "review_count": 2945,
+    "review_count": 2944,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null,
     "is_active": true,
@@ -744,8 +1306,8 @@
     "phone": null,
     "website": "https://shezan-restaurant.be/",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Shezan%20Restaurant&query_place_id=ChIJvR-djo_Ew0cRHY9khBSwvcQ",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLevEOP9gGThn_EFe9zhXH9PhccLBg8l1hTGGkrGnVhyDUwMCKbfTPrgLz1un8oahYMF3JHu5Dlq3K6B776tqwicvfD7Tp7b37jzI8zgTJpN9OTlcFkQ2AYm7Gy3NeUS5gcYokq1=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLevEOP9gGThn_EFe9zhXH9PhccLBg8l1hTGGkrGnVhyDUwMCKbfTPrgLz1un8oahYMF3JHu5Dlq3K6B776tqwicvfD7Tp7b37jzI8zgTJpN9OTlcFkQ2AYm7Gy3NeUS5gcYokq1=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLehDPWrJcgJW6BNLgZNPrvKXDXTNLP-XYi-2fzD2s4ZwBGmFjxvuWDPRne8tglwqcA-4SeexgmAOLHyVGOCcnXqAOVezJo8ZK0gmbRGwWO2Ni6QfxP4RJpP_6jObPd2x-FdXLPU=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLehDPWrJcgJW6BNLgZNPrvKXDXTNLP-XYi-2fzD2s4ZwBGmFjxvuWDPRne8tglwqcA-4SeexgmAOLHyVGOCcnXqAOVezJo8ZK0gmbRGwWO2Ni6QfxP4RJpP_6jObPd2x-FdXLPU=w1000-h750-no",
     "rating": 4.7,
     "review_count": 1367,
     "verification_status": "UNVERIFIED",
@@ -822,12 +1384,38 @@
     "phone": null,
     "website": "https://socrousty.com/",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=So%20Crousty%20-%20Bruxelles%20Etterbeek&query_place_id=ChIJX43Jw_nFw0cRmsGbI7IPkXQ",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfjn1Kvc4_5igS_bSje4n67FZjRMK-uIFoBz-8E2yCvxX8XzsjA83NnGOXmknGJvW6ALtI69i5o0yD8sstOkKhMbxraHSznaNMA8MvPuPzOmUcStrTSR55Jm995DROC4UelrSwEdoTW_Eo=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfjn1Kvc4_5igS_bSje4n67FZjRMK-uIFoBz-8E2yCvxX8XzsjA83NnGOXmknGJvW6ALtI69i5o0yD8sstOkKhMbxraHSznaNMA8MvPuPzOmUcStrTSR55Jm995DROC4UelrSwEdoTW_Eo=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUQgDbyZrt7QSoKBDjCsmD6s-iRKDK0XVgDj1uTuBwiZ9b8FqhotMvG51vsE9-gD_dryOy3OeOEyvbE9nVC8iyxWpzeyNGe6W9pQGENVj_2TfiZT8xk7Qy5wMZt_VwCHv7py0l_EsJ-lI=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUQgDbyZrt7QSoKBDjCsmD6s-iRKDK0XVgDj1uTuBwiZ9b8FqhotMvG51vsE9-gD_dryOy3OeOEyvbE9nVC8iyxWpzeyNGe6W9pQGENVj_2TfiZT8xk7Qy5wMZt_VwCHv7py0l_EsJ-lI=w1000-h750-no",
     "rating": 4.4,
-    "review_count": 54,
+    "review_count": 62,
     "verification_status": "VERIFIED",
     "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJ6ZngWfDEw0cR0iafmKRdE88",
+    "name": "Taste of Raaj",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Elsene",
+    "address": "Taste of Raaj, Waterloosesteenweg 591, 1050 Elsene",
+    "street": "Waterloosesteenweg 591",
+    "postal_code": "1050",
+    "region": null,
+    "latitude": 50.818189,
+    "longitude": 4.3636477,
+    "phone": "02 660 10 01",
+    "website": "https://tasteofraaj.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Taste%20of%20Raaj&query_place_id=ChIJ6ZngWfDEw0cR0iafmKRdE88",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQBKg-znAWpsxG8NuvLafQ35EFuUEW3yi4OeRSie4aMGOuro9ywU4kaxeFOncEua53Kd16FXjZRH99nASv5KRWGLc-0PNUlzG0ymAaSrD-HOaDj8h2CWPmDJONfXvkzcQ0doKH2w=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQBKg-znAWpsxG8NuvLafQ35EFuUEW3yi4OeRSie4aMGOuro9ywU4kaxeFOncEua53Kd16FXjZRH99nASv5KRWGLc-0PNUlzG0ymAaSrD-HOaDj8h2CWPmDJONfXvkzcQ0doKH2w=w1000-h750-no",
+    "rating": 4.4,
+    "review_count": 378,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
     "is_active": true,
     "moderation_status": "approved"
   },
@@ -2147,8 +2735,8 @@
     "phone": "0484 82 17 39",
     "website": "http://www.maisonhimi.com/",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=MAISON%20HIMI&query_place_id=ChIJr4P4eLnEw0cRv6kpy1uo2aY",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLep8rDZB-fXKKoDyBeVtsf14SOgTWIK3qC07cJ_D-brxVcEtB2PPaLlkAtVRBSaeW-45Ozs3Nb8JKIY2PP-wFJew2of5D2JBSb1UxCI7g7iynD2Fy2pKsDXtbyaBr3Q5dDkuuxu=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLep8rDZB-fXKKoDyBeVtsf14SOgTWIK3qC07cJ_D-brxVcEtB2PPaLlkAtVRBSaeW-45Ozs3Nb8JKIY2PP-wFJew2of5D2JBSb1UxCI7g7iynD2Fy2pKsDXtbyaBr3Q5dDkuuxu=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVC_iFo6Cl_JgHDzUVeOlXdipaKf59mAw0FdMmLdmauVYS0r50NgeBRexkdL049bFp1z3FaNJ9gVV5SyxsXz_8zQWfiEbjiT6oDenLXsgHVH0_SxEvCiQOWPpA6koyGvKdOcOm4w=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVC_iFo6Cl_JgHDzUVeOlXdipaKf59mAw0FdMmLdmauVYS0r50NgeBRexkdL049bFp1z3FaNJ9gVV5SyxsXz_8zQWfiEbjiT6oDenLXsgHVH0_SxEvCiQOWPpA6koyGvKdOcOm4w=w1000-h750-no",
     "rating": 4.0,
     "review_count": 356,
     "verification_status": "UNVERIFIED",
@@ -2177,6 +2765,32 @@
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0uLwpIqXOBMLTHNW18TPSJSWmywROy5tYksio53hU4wTcpjYLDC59IxO9k7R1IKMAv8yAohnMQGlqUMfHj0Hbv29XHFDvZKhiquTQ3zVMZazDMN7rpV0ICyJc-KcNjAxbKibZDvUYySM=w1000-h750-no",
     "rating": 4.9,
     "review_count": 73,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJITbAxMbFw0cRbRWZF0Lx9hU",
+    "name": "Mine Madeh",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Etterbeek",
+    "address": "Mine Madeh, Chau. de Wavre 390, 1040 Etterbeek",
+    "street": "Waversesteenweg 390",
+    "postal_code": "1040",
+    "region": null,
+    "latitude": 50.8366707,
+    "longitude": 4.3810123999999995,
+    "phone": "02 262 40 47",
+    "website": "https://minemadeh.com/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mine%20Madeh&query_place_id=ChIJITbAxMbFw0cRbRWZF0Lx9hU",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfnH4B5h7Vlf2VTY_Y3Y57m25ommpATnkA-zKFSEfqv1JcVGvA3SBfp1VBTNM1xSnCXP4zpY-Ncx2jXP9lL7UcH7DZYjPvagwR4V9kS1XuZJytmyI_JvJ5cpF1Z5ik7vNRXyTt9rQ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfnH4B5h7Vlf2VTY_Y3Y57m25ommpATnkA-zKFSEfqv1JcVGvA3SBfp1VBTNM1xSnCXP4zpY-Ncx2jXP9lL7UcH7DZYjPvagwR4V9kS1XuZJytmyI_JvJ5cpF1Z5ik7vNRXyTt9rQ=w1000-h750-no",
+    "rating": 4.5,
+    "review_count": 646,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null,
     "is_active": true,
@@ -3854,6 +4468,32 @@
     "verification_evidence": null
   },
   {
+    "place_id": "ChIJP9eHqbPcw0cR8Llwej60EjA",
+    "name": "Beenhouwerij Paduwa BenLefkih",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Evere",
+    "address": "Beenhouwerij Paduwa BenLefkih, Leuvensesteenweg 801, 1140 Evere",
+    "street": "Leuvensesteenweg 801",
+    "postal_code": "1140",
+    "region": null,
+    "latitude": 50.8590041,
+    "longitude": 4.413600199999999,
+    "phone": "02 726 58 78",
+    "website": "https://www.localservices.be/boutique/boucherie-paduwa-boucheries-evere/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Beenhouwerij%20Paduwa%20BenLefkih&query_place_id=ChIJP9eHqbPcw0cR8Llwej60EjA",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnv9zE57nQC8qtbroMZBycNbChMtv06gYTwBfBcTo02bPZ3Bh6DxUfAY-W-ysrR0yn1YwAlYMwFNsVCagFfNrj3PoSA1uGjFhkQpz13VLjZtkymyID4CZ2sKbEbW4ssHhkB81X=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnv9zE57nQC8qtbroMZBycNbChMtv06gYTwBfBcTo02bPZ3Bh6DxUfAY-W-ysrR0yn1YwAlYMwFNsVCagFfNrj3PoSA1uGjFhkQpz13VLjZtkymyID4CZ2sKbEbW4ssHhkB81X=w1000-h750-no",
+    "rating": 4.1,
+    "review_count": 196,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
     "place_id": "ChIJO0moq7HDw0cRLYDMe9LEKqw",
     "name": "Boucherie Evere",
     "type": "butcher",
@@ -4033,6 +4673,32 @@
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeZHAmkXr0SndBzI_Hs8HNqRnND1EEG32alFDc6s9Yj3tMaGc2QTzuKMVmONgQqvRWt9vpN78NL-DIxEWY6QdtK_pW5RHRVkRMNpkdYgXFF8pgNIRb8-tyMm35fRUfIFfNnj0kgWA=w1000-h750-no",
     "rating": 4.7,
     "review_count": 227,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJkQqdx7Pcw0cRCUV2MrMnBGw",
+    "name": "Slagerij Sabrine",
+    "type": "butcher",
+    "category": "butcher",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Evere",
+    "address": "Slagerij Sabrine, Leuvensesteenweg 821, 1140 Evere",
+    "street": "Leuvensesteenweg 821",
+    "postal_code": "1140",
+    "region": null,
+    "latitude": 50.8594144,
+    "longitude": 4.41523,
+    "phone": "0484 75 30 54",
+    "website": "https://boucherie-sabrine.eatbu.com/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Slagerij%20Sabrine&query_place_id=ChIJkQqdx7Pcw0cRCUV2MrMnBGw",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLde1ODpKVWcAJolp5qIdbFrJdUNRwnV1j-j2SiAIkDNhJyzX6s3m_gsIAe5-59mfiRonQagAcCaQiANa9RRBBWaxMA0NyFACJL47ose7d1WGyhGTOZ6QqHMcDGdxhKtXmJ6YhxD=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLde1ODpKVWcAJolp5qIdbFrJdUNRwnV1j-j2SiAIkDNhJyzX6s3m_gsIAe5-59mfiRonQagAcCaQiANa9RRBBWaxMA0NyFACJL47ose7d1WGyhGTOZ6QqHMcDGdxhKtXmJ6YhxD=w1000-h750-no",
+    "rating": 4.4,
+    "review_count": 173,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null,
     "is_active": true,
@@ -10118,762 +10784,6 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-dBEkB3ZeG3wfSf4hJJWY23bWqmKVk10b-9I1_gTMBgAW8iLAe2XGlS1owbQ2jRRi2qjVLkMKlFe1T168KbyQkJhBLbk3-avEX3aF2pIL1zwgSMqi__-4o4OfPWvrlAhAdSvM7z7Oe3c=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-dBEkB3ZeG3wfSf4hJJWY23bWqmKVk10b-9I1_gTMBgAW8iLAe2XGlS1owbQ2jRRi2qjVLkMKlFe1T168KbyQkJhBLbk3-avEX3aF2pIL1zwgSMqi__-4o4OfPWvrlAhAdSvM7z7Oe3c=w1000-h750-no",
     "source_query": "Hypermarket in Geel, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJY7tqCwZKwUcRJkjfmdGo7fc",
-    "name": "La Belle",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Geel",
-    "address": "La Belle, Bel 162, 2440 Geel",
-    "street": "Bel 162",
-    "postal_code": "2440",
-    "region": null,
-    "latitude": 51.1632707,
-    "longitude": 5.0638195999999995,
-    "phone": "014 70 84 51",
-    "website": "http://www.la-belle.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Belle&query_place_id=ChIJY7tqCwZKwUcRJkjfmdGo7fc",
-    "open_hours_json": {
-      "Monday": [
-        "12–1:30 pm",
-        "6:30–8 pm"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "6:30–8 pm"
-      ],
-      "Friday": [
-        "12–1:30 pm",
-        "6:30–8 pm"
-      ],
-      "Saturday": [
-        "6:30–8 pm"
-      ],
-      "Sunday": [
-        "12–1:30 pm",
-        "6:30–8 pm"
-      ]
-    },
-    "review_count": 259,
-    "rating": 4.6,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd0dPGGQZfU0272PrB9HgOhggR-vSiG2Qe1XcBGkqMEiYQMEsvg-drGrd3x-Qf5PGyZhotGZmN8oJS-GULNgh45XQSaj8rAEU-HopNSSKYdGdUG8kjl1cQ1fLtNuZEAO_MzWQ_E3g=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd0dPGGQZfU0272PrB9HgOhggR-vSiG2Qe1XcBGkqMEiYQMEsvg-drGrd3x-Qf5PGyZhotGZmN8oJS-GULNgh45XQSaj8rAEU-HopNSSKYdGdUG8kjl1cQ1fLtNuZEAO_MzWQ_E3g=w1000-h750-no",
-    "source_query": "Moroccan restaurant in Geel, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJAaSiNOdLwUcRUs3VF-UFrkc",
-    "name": "Living",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Geel",
-    "address": "Living, Markt 29, 2440 Geel",
-    "street": "Markt 29",
-    "postal_code": "2440",
-    "region": null,
-    "latitude": 51.1620932,
-    "longitude": 4.9910678,
-    "phone": "0483 41 00 33",
-    "website": "https://www.lunchbaranna.com/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Living&query_place_id=ChIJAaSiNOdLwUcRUs3VF-UFrkc",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "11:30 am–8 pm"
-      ],
-      "Wednesday": [
-        "11:30 am–8 pm"
-      ],
-      "Thursday": [
-        "11:30 am–8 pm"
-      ],
-      "Friday": [
-        "11:30 am–8 pm"
-      ],
-      "Saturday": [
-        "11:30 am–11 pm"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 206,
-    "rating": 4.6,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgtzpkWUoniI0U_8G9oESd60UimQqAZ39nbfYtug_qAiimH7jO1Ij_fS14zIGkgBBJxulNXayeTHvM20_eOlQBRaEJS2CfegO84aZBd-R4EKytgyqvs1-M-hJu8sYc_KwTW_k=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgtzpkWUoniI0U_8G9oESd60UimQqAZ39nbfYtug_qAiimH7jO1Ij_fS14zIGkgBBJxulNXayeTHvM20_eOlQBRaEJS2CfegO84aZBd-R4EKytgyqvs1-M-hJu8sYc_KwTW_k=w1000-h750-no",
-    "source_query": "Halal restaurant in Geel, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJAdYDThdLwUcRy1NNPhgx2MA",
-    "name": "MegaShop",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Geel",
-    "address": "MegaShop, Nieuwstraat 51, 2440 Geel",
-    "street": "Nieuwstraat 51",
-    "postal_code": "2440",
-    "region": null,
-    "latitude": 51.162895,
-    "longitude": 4.993831,
-    "phone": "0493 93 96 71",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=MegaShop&query_place_id=ChIJAdYDThdLwUcRy1NNPhgx2MA",
-    "open_hours_json": {
-      "Monday": [
-        "9 am–7 pm"
-      ],
-      "Tuesday": [
-        "9 am–7 pm"
-      ],
-      "Wednesday": [
-        "9 am–7 pm"
-      ],
-      "Thursday": [
-        "9 am–7 pm"
-      ],
-      "Friday": [
-        "9 am–7 pm"
-      ],
-      "Saturday": [
-        "9 am–7 pm"
-      ],
-      "Sunday": [
-        "9 am–7 pm"
-      ]
-    },
-    "review_count": 8,
-    "rating": 3.0,
-    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=g2GvzEnkF_DeV6UwrR2XYA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=160.60628&pitch=-0.6446234&thumbfov=w1000-h750-no",
-    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=g2GvzEnkF_DeV6UwrR2XYA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=160.60628&pitch=-0.6446234&thumbfov=w1000-h750-no",
-    "source_query": "Hypermarket in Geel, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJpdY5YABJwUcRSl1cNKoNv0w",
-    "name": "Mier shop Geel",
-    "type": "hypermarket",
-    "category": "hypermarket",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Geel",
-    "address": "Mier shop Geel, Diestseweg 186A, 2440 Geel",
-    "street": "Diestseweg 186A",
-    "postal_code": "2440",
-    "region": null,
-    "latitude": 51.154164599999994,
-    "longitude": 4.9939941999999995,
-    "phone": "0472 47 27 28",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mier%20shop%20Geel&query_place_id=ChIJpdY5YABJwUcRSl1cNKoNv0w",
-    "open_hours_json": {
-      "Monday": [
-        "7:30 am–12 am"
-      ],
-      "Tuesday": [
-        "7:30 am–12 am"
-      ],
-      "Wednesday": [
-        "7:30 am–12 am"
-      ],
-      "Thursday": [
-        "7:30 am–12 am"
-      ],
-      "Friday": [
-        "7:30 am–1 am"
-      ],
-      "Saturday": [
-        "9 am–1 am"
-      ],
-      "Sunday": [
-        "10 am–10 pm"
-      ]
-    },
-    "review_count": 69,
-    "rating": 4.8,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDuSOg4HTAKUvJm6zP1u3eul_6XwVb3S-54IiS3WUm0nfAm1ZyJ12sfZ01zjnrftmOhgo23vLiD3CKxK36UEmc68xjqPui1yKb45vUZl_Z1N9-byU7pmWYKbg9Dvb0bAnB-uVTAyK6X0SN=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDuSOg4HTAKUvJm6zP1u3eul_6XwVb3S-54IiS3WUm0nfAm1ZyJ12sfZ01zjnrftmOhgo23vLiD3CKxK36UEmc68xjqPui1yKb45vUZl_Z1N9-byU7pmWYKbg9Dvb0bAnB-uVTAyK6X0SN=w1000-h750-no",
-    "source_query": "Hypermarket in Geel, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJ5fjIuDdPwUcRNPpn8gmAGl8",
-    "name": "Oasis",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Geel",
-    "address": "Oasis, Zammelseweg 238, 2440 Geel",
-    "street": "Zammelseweg 238",
-    "postal_code": "2440",
-    "region": null,
-    "latitude": 51.097339899999994,
-    "longitude": 4.9453723,
-    "phone": "014 54 77 63",
-    "website": "http://www.oasiskebap.com/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Oasis&query_place_id=ChIJ5fjIuDdPwUcRNPpn8gmAGl8",
-    "open_hours_json": {
-      "Monday": [
-        "4–10 pm"
-      ],
-      "Tuesday": [
-        "4–10 pm"
-      ],
-      "Wednesday": [
-        "4–10 pm"
-      ],
-      "Thursday": [
-        "4–10 pm"
-      ],
-      "Friday": [
-        "4 pm–12 am"
-      ],
-      "Saturday": [
-        "4 pm–12 am"
-      ],
-      "Sunday": [
-        "4–10 pm"
-      ]
-    },
-    "review_count": 160,
-    "rating": 4.1,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcfqUVix0V2XxmrfxT_KAeahGkC2SK5YCwokgkIOBzvQjibnNXNFGaKFP0ojesCoNi4IdwGzMQ_NR4-ibymGpgWWTuIbZ1bsBInMsoeQUlObDDQej8tnHUPsoXt9-D0jzVZfuU-katdpxRx=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcfqUVix0V2XxmrfxT_KAeahGkC2SK5YCwokgkIOBzvQjibnNXNFGaKFP0ojesCoNi4IdwGzMQ_NR4-ibymGpgWWTuIbZ1bsBInMsoeQUlObDDQej8tnHUPsoXt9-D0jzVZfuU-katdpxRx=w1000-h750-no",
-    "source_query": "Moroccan restaurant in Geel, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJrct4BVRLwUcRoHjpUpzPp6I",
-    "name": "Paradise Winkel",
-    "type": "hypermarket",
-    "category": "hypermarket",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Geel",
-    "address": "Paradise Winkel, N19 54, 2440 Geel",
-    "street": "N19 54",
-    "postal_code": "2440",
-    "region": null,
-    "latitude": 51.165186299999995,
-    "longitude": 4.9893825,
-    "phone": null,
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Paradise%20Winkel&query_place_id=ChIJrct4BVRLwUcRoHjpUpzPp6I",
-    "open_hours_json": {
-      "Monday": [
-        "9:45 am–8 pm"
-      ],
-      "Tuesday": [
-        "9:45 am–8 pm"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "9:45 am–8 pm"
-      ],
-      "Friday": [
-        "9:45 am–9 pm"
-      ],
-      "Saturday": [
-        "Open 24 hours"
-      ],
-      "Sunday": [
-        "9:45 am–8 pm"
-      ]
-    },
-    "review_count": 4,
-    "rating": 4.0,
-    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=uUhpPvlaELhOtWjYiSJXrQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=275.5076&pitch=0&thumbfov=w1000-h750-no",
-    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=uUhpPvlaELhOtWjYiSJXrQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=275.5076&pitch=0&thumbfov=w1000-h750-no",
-    "source_query": "Hypermarket in Geel, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJr3MqsVJJwUcRsASK_m6ZSGk",
-    "name": "Pas Pizza Geel",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Geel",
-    "address": "Pas Pizza Geel, Pas 118, 2440 Geel",
-    "street": "Pas 118",
-    "postal_code": "2440",
-    "region": null,
-    "latitude": 51.158042699999996,
-    "longitude": 4.9882009,
-    "phone": "014 58 03 43",
-    "website": "http://www.paspizzageel.info/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pas%20Pizza%20Geel&query_place_id=ChIJr3MqsVJJwUcRsASK_m6ZSGk",
-    "open_hours_json": {
-      "Monday": [
-        "4 pm–1 am"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "11 am–1 am"
-      ],
-      "Thursday": [
-        "4 pm–1 am"
-      ],
-      "Friday": [
-        "4 pm–2:30 am"
-      ],
-      "Saturday": [
-        "4 pm–2:30 am"
-      ],
-      "Sunday": [
-        "4 pm–1 am"
-      ]
-    },
-    "review_count": 112,
-    "rating": 4.2,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfUAep_NidZDaRG7mClZgGi9job1rL6_Q-OwCDaSRPrQA10q9KRxyaR1n3XYlQXuM9vYwRAw6RYB3rSPvWKSF63S0hzR2_SxFE7uet64cE4T9OXlBIFhNguesoqLWaWv-H9jQ4c=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfUAep_NidZDaRG7mClZgGi9job1rL6_Q-OwCDaSRPrQA10q9KRxyaR1n3XYlQXuM9vYwRAw6RYB3rSPvWKSF63S0hzR2_SxFE7uet64cE4T9OXlBIFhNguesoqLWaWv-H9jQ4c=w1000-h750-no",
-    "source_query": "Halal restaurant in Geel, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJmecj4uZLwUcRwnmQP3qXTWM",
-    "name": "Patapouf",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Geel",
-    "address": "Patapouf, Stationsstraat 46, 2440 Geel",
-    "street": "Stationsstraat 46",
-    "postal_code": "2440",
-    "region": null,
-    "latitude": 51.163844999999995,
-    "longitude": 4.989968,
-    "phone": "0469 23 60 50",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Patapouf&query_place_id=ChIJmecj4uZLwUcRwnmQP3qXTWM",
-    "open_hours_json": {
-      "Monday": [
-        "10 am–8 pm"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "10 am–8 pm"
-      ],
-      "Thursday": [
-        "10 am–8 pm"
-      ],
-      "Friday": [
-        "10 am–8 pm"
-      ],
-      "Saturday": [
-        "10 am–8 pm"
-      ],
-      "Sunday": [
-        "10 am–8 pm"
-      ]
-    },
-    "review_count": 32,
-    "rating": 3.8,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfCMFtCZ7qEw0a3Si04ANUXBcf5fd11MxcfwAuwtTCjN8kte0awAudHba0NQGTD5bHioPRPYhQHuZwGtBFkJm01MWKENEpQHJqr9b5qIAIHPEODGL7EaQht6GgzFoltelqh5FTb8rHUigou=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfCMFtCZ7qEw0a3Si04ANUXBcf5fd11MxcfwAuwtTCjN8kte0awAudHba0NQGTD5bHioPRPYhQHuZwGtBFkJm01MWKENEpQHJqr9b5qIAIHPEODGL7EaQht6GgzFoltelqh5FTb8rHUigou=w1000-h750-no",
-    "source_query": "Hypermarket in Geel, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJ__p2v91LwUcRa2Qq9V-QF7U",
-    "name": "Pita Geel",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Geel",
-    "address": "Pita Geel, Nieuwstraat 87, 2440 Geel",
-    "street": "Nieuwstraat 87",
-    "postal_code": "2440",
-    "region": null,
-    "latitude": 51.163269199999995,
-    "longitude": 4.9949053,
-    "phone": "014 59 38 19",
-    "website": "http://www.pita-geel.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pita%20Geel&query_place_id=ChIJ__p2v91LwUcRa2Qq9V-QF7U",
-    "open_hours_json": {
-      "Monday": [
-        "11 am–11 pm"
-      ],
-      "Tuesday": [
-        "11 am–11 pm"
-      ],
-      "Wednesday": [
-        "11 am–11 pm"
-      ],
-      "Thursday": [
-        "11 am–11 pm"
-      ],
-      "Friday": [
-        "11 am–11 pm"
-      ],
-      "Saturday": [
-        "11 am–11 pm"
-      ],
-      "Sunday": [
-        "11 am–11 pm"
-      ]
-    },
-    "review_count": 613,
-    "rating": 4.2,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgzWwBLXVgey7r6MoiFAG_AUlYWZrG1WzfStymmE1k3ky3yUbxd6x2QiAMWPL545OE7tFo-PJ7F9Sf5-oT-vhwQOZGRyHw3jnBh4xzEaQJPI-40dr5z7SeBQBim9sgWAW953CQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgzWwBLXVgey7r6MoiFAG_AUlYWZrG1WzfStymmE1k3ky3yUbxd6x2QiAMWPL545OE7tFo-PJ7F9Sf5-oT-vhwQOZGRyHw3jnBh4xzEaQJPI-40dr5z7SeBQBim9sgWAW953CQ=w1000-h750-no",
-    "source_query": "Halal restaurant in Geel, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJvfxINK1OwUcRCqecnUoN0Xo",
-    "name": "Pizza Hut Geel",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Geel",
-    "address": "Pizza Hut Geel, Antwerpseweg 57, 2440 Geel",
-    "street": "Antwerpseweg 57",
-    "postal_code": "2440",
-    "region": null,
-    "latitude": 51.149369,
-    "longitude": 4.964919,
-    "phone": "014 59 22 80",
-    "website": "https://restaurants.pizzahut.be/?utm_campaign=gmb&utm_medium=gmb&utm_source=referral",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pizza%20Hut%20Geel&query_place_id=ChIJvfxINK1OwUcRCqecnUoN0Xo",
-    "open_hours_json": {
-      "Monday": [
-        "11:30 am–9:30 pm"
-      ],
-      "Tuesday": [
-        "11:30 am–9:30 pm"
-      ],
-      "Wednesday": [
-        "11:30 am–9:30 pm"
-      ],
-      "Thursday": [
-        "11:30 am–9:30 pm"
-      ],
-      "Friday": [
-        "11:30 am–10 pm"
-      ],
-      "Saturday": [
-        "11:30 am–10 pm"
-      ],
-      "Sunday": [
-        "11:30 am–9:30 pm"
-      ]
-    },
-    "review_count": 2122,
-    "rating": 3.7,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyhQn8Kp_Ak6hDizv53fYAP46ras1iLy8d2mIqebPwi1lMQkkPaIrD85FewBTMC01UR0Lp_FrFplzxDs8_X5W25v5nK6v7GDsIYG35u8ZuKHPyJBHynSpEm9G_KHlUZe9hubAW=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyhQn8Kp_Ak6hDizv53fYAP46ras1iLy8d2mIqebPwi1lMQkkPaIrD85FewBTMC01UR0Lp_FrFplzxDs8_X5W25v5nK6v7GDsIYG35u8ZuKHPyJBHynSpEm9G_KHlUZe9hubAW=w1000-h750-no",
-    "source_query": "Moroccan restaurant in Geel, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJuYNDAZJLwUcR5w5Ex1EqRvM",
-    "name": "Promo Supermarket Geel",
-    "type": "hypermarket",
-    "category": "hypermarket",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Geel",
-    "address": "Promo Supermarket Geel, Nieuwstraat 44, 2440 Geel",
-    "street": "Nieuwstraat 44",
-    "postal_code": "2440",
-    "region": null,
-    "latitude": 51.1630754,
-    "longitude": 4.9926341999999995,
-    "phone": "014 54 22 04",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Promo%20Supermarket%20Geel&query_place_id=ChIJuYNDAZJLwUcR5w5Ex1EqRvM",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "9 am–8 pm"
-      ],
-      "Wednesday": [
-        "9 am–8 pm"
-      ],
-      "Thursday": [
-        "9 am–8 pm"
-      ],
-      "Friday": [
-        "9 am–8 pm"
-      ],
-      "Saturday": [
-        "9 am–8 pm"
-      ],
-      "Sunday": [
-        "9 am–8 pm"
-      ]
-    },
-    "review_count": 250,
-    "rating": 4.4,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdzOD7qOc6nA_EjXAZd-ayq_Qg_68gypoIihXY_EJfUN0_OI83ZmR2egDRbfPBYXNVsnwtXk4LMk9iO5Gl2_dqxY1Q_ZvwYtp2jL5kcNz4RHRTN5A0W6WgBSqsPUK6RrFQqRGxY=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdzOD7qOc6nA_EjXAZd-ayq_Qg_68gypoIihXY_EJfUN0_OI83ZmR2egDRbfPBYXNVsnwtXk4LMk9iO5Gl2_dqxY1Q_ZvwYtp2jL5kcNz4RHRTN5A0W6WgBSqsPUK6RrFQqRGxY=w1000-h750-no",
-    "source_query": "Hypermarket in Geel, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJl8Jiq95LwUcRI6ZMkq-mZTE",
-    "name": "Quadratura",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Geel",
-    "address": "Quadratura, Kollegestraat 101, 2440 Geel",
-    "street": "Kollegestraat 101",
-    "postal_code": "2440",
-    "region": null,
-    "latitude": 51.1614199,
-    "longitude": 4.9988692,
-    "phone": "014 59 26 70",
-    "website": "http://www.quadratura.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Quadratura&query_place_id=ChIJl8Jiq95LwUcRI6ZMkq-mZTE",
-    "open_hours_json": {
-      "Monday": [
-        "9:30 am–2 pm"
-      ],
-      "Tuesday": [
-        "9:30 am–2 pm"
-      ],
-      "Wednesday": [
-        "9:30 am–2 pm"
-      ],
-      "Thursday": [
-        "9:30 am–2 pm"
-      ],
-      "Friday": [
-        "9:30 am–6 pm"
-      ],
-      "Saturday": [
-        "Closed"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 65,
-    "rating": 4.8,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeG1C9kpu-uMADWLan99UZLNz1JCTYnY38Yp9v7PpBALVxTwnUqNrALLufZaZGleLkQFCGt-61dX5HBUTgsc3rGVRpYL1R8V7zazRmdwHAP1sLFq0yrQn8xJL3uMIc7ZlaDt89G=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeG1C9kpu-uMADWLan99UZLNz1JCTYnY38Yp9v7PpBALVxTwnUqNrALLufZaZGleLkQFCGt-61dX5HBUTgsc3rGVRpYL1R8V7zazRmdwHAP1sLFq0yrQn8xJL3uMIc7ZlaDt89G=w1000-h750-no",
-    "source_query": "Halal restaurant in Geel, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJOUWcsWRJwUcRQzVlQ7HVkg0",
-    "name": "Raf Patat",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Geel",
-    "address": "Raf Patat, Hondstraat 3, 2440 Geel",
-    "street": "Hondstraat 3",
-    "postal_code": "2440",
-    "region": null,
-    "latitude": 51.1498184,
-    "longitude": 5.0030398,
-    "phone": null,
-    "website": "https://www.tourenaar.be/vermelding/hoevewinkel-raf-patat/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Raf%20Patat&query_place_id=ChIJOUWcsWRJwUcRQzVlQ7HVkg0",
-    "open_hours_json": {
-      "Monday": [
-        "8 am–8 pm"
-      ],
-      "Tuesday": [
-        "8 am–8 pm"
-      ],
-      "Wednesday": [
-        "8 am–8 pm"
-      ],
-      "Thursday": [
-        "8 am–8 pm"
-      ],
-      "Friday": [
-        "8 am–8 pm"
-      ],
-      "Saturday": [
-        "8 am–8 pm"
-      ],
-      "Sunday": [
-        "8 am–8 pm"
-      ]
-    },
-    "review_count": 38,
-    "rating": 4.9,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdXxviRbpC5HSN289XgKnJd6Uf6dc56c0v-7C-Ar0nhvNURfWFvcJNPccEbvlFxOtPqfMSMazP_sr6CIZUOun3XGolFfhbLPXY50qDCkgr_9-K4X3kOHj8iR8ZhgVs7Mo8bMBE4GbcjQ-Na=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdXxviRbpC5HSN289XgKnJd6Uf6dc56c0v-7C-Ar0nhvNURfWFvcJNPccEbvlFxOtPqfMSMazP_sr6CIZUOun3XGolFfhbLPXY50qDCkgr_9-K4X3kOHj8iR8ZhgVs7Mo8bMBE4GbcjQ-Na=w1000-h750-no",
-    "source_query": "Hypermarket in Geel, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJfSkF6dtLwUcRy6ea5Im1Ei0",
-    "name": "Rajshop Cvoa",
-    "type": "hypermarket",
-    "category": "hypermarket",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Geel",
-    "address": "Rajshop Cvoa, Sint-Dimpnaplein 8, 2440 Geel",
-    "street": "Sint-Dimpnaplein 8",
-    "postal_code": "2440",
-    "region": null,
-    "latitude": 51.1625723,
-    "longitude": 5.000804,
-    "phone": null,
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Rajshop%20Cvoa&query_place_id=ChIJfSkF6dtLwUcRy6ea5Im1Ei0",
-    "open_hours_json": {
-      "Monday": [
-        "9 am–7:30 pm"
-      ],
-      "Tuesday": [
-        "9 am–7:30 pm"
-      ],
-      "Wednesday": [
-        "9 am–7:30 pm"
-      ],
-      "Thursday": [
-        "9 am–7:30 pm"
-      ],
-      "Friday": [
-        "9 am–7:30 pm"
-      ],
-      "Saturday": [
-        "8:30 am–7 pm"
-      ],
-      "Sunday": [
-        "10 am–12 pm"
-      ]
-    },
-    "review_count": 1,
-    "rating": 5.0,
-    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=UYlIdZOqvShVfdoe8PLwKg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=337.27887&pitch=0&thumbfov=w1000-h750-no",
-    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=UYlIdZOqvShVfdoe8PLwKg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=337.27887&pitch=0&thumbfov=w1000-h750-no",
-    "source_query": "Hypermarket in Geel, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJH8wGSm1JwUcR0PUzkSYtg68",
-    "name": "Restaurant De Cuylhoeve",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Geel",
-    "address": "Restaurant De Cuylhoeve, Hollandsebaan 7, 2440 Geel",
-    "street": "Hollandsebaan 7",
-    "postal_code": "2440",
-    "region": null,
-    "latitude": 51.132871599999994,
-    "longitude": 5.000396299999999,
-    "phone": "014 58 57 35",
-    "website": "https://www.cuylhoeve.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20De%20Cuylhoeve&query_place_id=ChIJH8wGSm1JwUcR0PUzkSYtg68",
-    "open_hours_json": {
-      "Monday": [
-        "12–1:30 pm",
-        "7–8:30 pm"
-      ],
-      "Tuesday": [
-        "12–1:30 pm",
-        "7–8:30 pm"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "Closed"
-      ],
-      "Friday": [
-        "12–1:30 pm",
-        "7–8:30 pm"
-      ],
-      "Saturday": [
-        "7–8:30 pm"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 232,
-    "rating": 4.7,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfdPlB5McOefJedkQw-Pkgi6Qn-tX7aOoGuXgOjDReV-JbqWTRKWikgyWgEZOGsuZrIbMW9-KbJMQYFNoAoq-jejwXjz6T9WlRpFtnPw8q5pXxBJzLOxO-85Qrc5AH-CEx3vKk8Rg=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfdPlB5McOefJedkQw-Pkgi6Qn-tX7aOoGuXgOjDReV-JbqWTRKWikgyWgEZOGsuZrIbMW9-KbJMQYFNoAoq-jejwXjz6T9WlRpFtnPw8q5pXxBJzLOxO-85Qrc5AH-CEx3vKk8Rg=w1000-h750-no",
-    "source_query": "Moroccan restaurant in Geel, Flanders, BE",
     "moderation_status": "approved",
     "is_active": true,
     "verification_status": "UNVERIFIED",

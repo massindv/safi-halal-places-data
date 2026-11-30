@@ -1,5 +1,668 @@
 [
   {
+    "place_id": "ChIJoZM8mtdgwUcRsrM2nHE-4Sg",
+    "name": "Baracca",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Leuven",
+    "address": "Baracca, Tiensestraat 34, 3000 Leuven",
+    "street": "Tiensestraat 34",
+    "postal_code": "3000",
+    "region": null,
+    "latitude": 50.8780614,
+    "longitude": 4.7034508,
+    "phone": null,
+    "website": "https://www.baracca.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Baracca&query_place_id=ChIJoZM8mtdgwUcRsrM2nHE-4Sg",
+    "open_hours_json": {
+      "Monday": [
+        "12–2:30 pm",
+        "5:30–10 pm"
+      ],
+      "Tuesday": [
+        "5:30–10 pm"
+      ],
+      "Wednesday": [
+        "5:30–10 pm"
+      ],
+      "Thursday": [
+        "5:30–10 pm"
+      ],
+      "Friday": [
+        "12–2:30 pm",
+        "5:30–10 pm"
+      ],
+      "Saturday": [
+        "12–2:30 pm",
+        "5:30–10 pm"
+      ],
+      "Sunday": [
+        "12–2:30 pm",
+        "5:30–10 pm"
+      ]
+    },
+    "review_count": 2156,
+    "rating": 4.6,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc1mbNNR3jYQrSPRFm7WQeUuRcmGba48CuhyUi9gbxNg5T-rJkM6U9Tu3QguWHT9xyPI-gyGU4Ux5DG8Pyc00STbno7aTzSCqUw8crvRNfuzBKbygLjN875H_yKUA48fKpBIu8YZA=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc1mbNNR3jYQrSPRFm7WQeUuRcmGba48CuhyUi9gbxNg5T-rJkM6U9Tu3QguWHT9xyPI-gyGU4Ux5DG8Pyc00STbno7aTzSCqUw8crvRNfuzBKbygLjN875H_yKUA48fKpBIu8YZA=w1000-h750-no",
+    "source_query": "Fish restaurant in Leuven, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJa3XKm9lgwUcRvi2eU2CXEIg",
+    "name": "Barba",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Leuven",
+    "address": "Barba, Mechelsestraat 22, 3000 Leuven",
+    "street": "Mechelsestraat 22",
+    "postal_code": "3000",
+    "region": null,
+    "latitude": 50.8805086,
+    "longitude": 4.7002196,
+    "phone": "016 60 65 44",
+    "website": "http://www.barbaleuven.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Barba&query_place_id=ChIJa3XKm9lgwUcRvi2eU2CXEIg",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "12–2:30 pm",
+        "6–9:30 pm"
+      ],
+      "Wednesday": [
+        "12–2:30 pm",
+        "6–9:30 pm"
+      ],
+      "Thursday": [
+        "12–2:30 pm",
+        "6–9:30 pm"
+      ],
+      "Friday": [
+        "12–2:30 pm",
+        "6–9:30 pm"
+      ],
+      "Saturday": [
+        "12–2:30 pm",
+        "6–9:30 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 561,
+    "rating": 4.7,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcrWWQCKx9FrkWuapGXB_7iB9j1vhTHyrp2KPKwZ3xqaEUHLlxGkf7gobRgvhRjtQffJX7U6uEJRo4XLnKCh8yTny8vNFHyIbLwe3ynHolf_A0kmsjZiKFNzgA-nATUqaMrslfVRg=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcrWWQCKx9FrkWuapGXB_7iB9j1vhTHyrp2KPKwZ3xqaEUHLlxGkf7gobRgvhRjtQffJX7U6uEJRo4XLnKCh8yTny8vNFHyIbLwe3ynHolf_A0kmsjZiKFNzgA-nATUqaMrslfVRg=w1000-h750-no",
+    "source_query": "Fish restaurant in Leuven, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJxTSAZkxhwUcRy56kx4uS48U",
+    "name": "Barouche Leuven",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Leuven",
+    "address": "Barouche Leuven, Tiensestraat 11C, 3000 Leuven",
+    "street": "Tiensestraat 11C",
+    "postal_code": "3000",
+    "region": null,
+    "latitude": 50.8785732,
+    "longitude": 4.703425,
+    "phone": "0470 25 35 31",
+    "website": "http://www.barouche.eu/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Barouche%20Leuven&query_place_id=ChIJxTSAZkxhwUcRy56kx4uS48U",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd2_lzE0up2gEqIc0KeAnwe5zxQU56dN3fa33sgBaQuiA-ighY6IhraSlaRWWrOzNxB_qf-5ZrBr4EdOPbQZQGcPwYXCZj7khgejTiIciZRqDd2iG9Ek7eVGUMLumQ4pGtDf-LoTQ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd2_lzE0up2gEqIc0KeAnwe5zxQU56dN3fa33sgBaQuiA-ighY6IhraSlaRWWrOzNxB_qf-5ZrBr4EdOPbQZQGcPwYXCZj7khgejTiIciZRqDd2iG9Ek7eVGUMLumQ4pGtDf-LoTQ=w1000-h750-no",
+    "rating": 4.5,
+    "review_count": 1451,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJ2U44HtdgwUcRwhZrlmagkrI",
+    "name": "Basic-Fit 24/7",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Leuven",
+    "address": "Basic-Fit 24/7, Vital Decosterstraat 19/23, 3000 Leuven",
+    "street": "Vital Decosterstraat 19/23",
+    "postal_code": "3000",
+    "region": null,
+    "latitude": 50.8801437,
+    "longitude": 4.7052711,
+    "phone": "02 588 77 10",
+    "website": "https://www.basic-fit.com/nl-be/clubs/basic-fit-leuven-vital-decosterstraat-24/7-003421f7ca3b4cc69200b1fb89dbc97e.html?utm_medium=yext&utm_source=gmb",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Basic-Fit%2024%2F7&query_place_id=ChIJ2U44HtdgwUcRwhZrlmagkrI",
+    "open_hours_json": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "review_count": 734,
+    "rating": 4.1,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeaPIWkl-VNyVGR6zxLQKmRZkMfREra6b8YigF2HvndWOWyJHMy9HAMknL6XYoqjtN_Wnd1b_M9WO89j943R9lV2oly5bCiWAiy0RJKFaJnX9tcuMwbfjSfC1Toy-QPyzbUGbJd_snHXetr=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeaPIWkl-VNyVGR6zxLQKmRZkMfREra6b8YigF2HvndWOWyJHMy9HAMknL6XYoqjtN_Wnd1b_M9WO89j943R9lV2oly5bCiWAiy0RJKFaJnX9tcuMwbfjSfC1Toy-QPyzbUGbJd_snHXetr=w1000-h750-no",
+    "source_query": "Hypermarket in Leuven, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJOwRlrNVgwUcR3W7-4AO-39M",
+    "name": "Beenhouwerij Mediterranee",
+    "type": "butcher",
+    "category": "butcher",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Leuven",
+    "address": "Beenhouwerij Mediterranee, Maria Theresiastraat 45, 3000 Leuven",
+    "street": "Maria Theresiastraat 45",
+    "postal_code": "3000",
+    "region": null,
+    "latitude": 50.8781228,
+    "longitude": 4.7114883,
+    "phone": "0479 57 74 96",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Beenhouwerij%20Mediterranee&query_place_id=ChIJOwRlrNVgwUcR3W7-4AO-39M",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd8rVSVtt0tIY6AJ4hgin4uvOONGR8rCkhwooKEoJTmI6Rkyi9Ehji3vAHBEWmYeCSFcoN1UGXK07Y0L2tw6pMwPT0ell-PwZ3h1HGT2U0gAQf1JRoleGXRGv6KyKtcGxlQZL3Wig=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd8rVSVtt0tIY6AJ4hgin4uvOONGR8rCkhwooKEoJTmI6Rkyi9Ehji3vAHBEWmYeCSFcoN1UGXK07Y0L2tw6pMwPT0ell-PwZ3h1HGT2U0gAQf1JRoleGXRGv6KyKtcGxlQZL3Wig=w1000-h750-no",
+    "rating": 4.6,
+    "review_count": 53,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJdU0y8zphwUcRTx8CCbXRiEs",
+    "name": "Belchicken Leuven | Taste Matters",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Leuven",
+    "address": "Belchicken Leuven | Taste Matters, Rector de Somerplein 14, 3000 Leuven",
+    "street": "Rector de Somerplein 14",
+    "postal_code": "3000",
+    "region": null,
+    "latitude": 50.8789933,
+    "longitude": 4.7030689,
+    "phone": "016 19 64 08",
+    "website": "https://belchicken.com/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Belchicken%20Leuven%20%7C%20Taste%20Matters&query_place_id=ChIJdU0y8zphwUcRTx8CCbXRiEs",
+    "open_hours_json": null,
+    "review_count": 472,
+    "rating": 4.0,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfAf87hwW8xdWASjjHim0edBe5tmxJ9qut3W2TrZTG-jRkEOXYesctQYS2GCIvx1tcXMb0aMUfF0oya0c3ZkfagTECD9t70kSQ8hNJ3_a8gPmbpg01lEwFKy57mL3we44Btu86n=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfAf87hwW8xdWASjjHim0edBe5tmxJ9qut3W2TrZTG-jRkEOXYesctQYS2GCIvx1tcXMb0aMUfF0oya0c3ZkfagTECD9t70kSQ8hNJ3_a8gPmbpg01lEwFKy57mL3we44Btu86n=w1000-h750-no",
+    "source_query": "Halal restaurant in Leuven, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJeS4FXNhgwUcRmeK0fsVXbJw",
+    "name": "Beluga Fish Restaurant",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Leuven",
+    "address": "Beluga Fish Restaurant, Hogeschoolplein 8, 3000 Leuven",
+    "street": "Hogeschoolplein 8",
+    "postal_code": "3000",
+    "region": null,
+    "latitude": 50.877493199999996,
+    "longitude": 4.7013073,
+    "phone": null,
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Beluga%20Fish%20Restaurant&query_place_id=ChIJeS4FXNhgwUcRmeK0fsVXbJw",
+    "open_hours_json": null,
+    "review_count": 5,
+    "rating": 4.8,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeoBT3ecz5sIg4aem0190lp37cYziYvu0JiBDnVeVhO49ZAwlOTmgnHNCHjaz_04QlPCGKz4J0q-Ne8TZvNp8mSuyInVZa1ji1cIflhwiGm9zM8HQIiDhToidcM_iLPMsY24fyN=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeoBT3ecz5sIg4aem0190lp37cYziYvu0JiBDnVeVhO49ZAwlOTmgnHNCHjaz_04QlPCGKz4J0q-Ne8TZvNp8mSuyInVZa1ji1cIflhwiGm9zM8HQIiDhToidcM_iLPMsY24fyN=w1000-h750-no",
+    "source_query": "Fish restaurant in Leuven, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJuzIeAABhwUcRbN7k3gJpW88",
+    "name": "Bethlehem supermarkt",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Leuven",
+    "address": "Bethlehem supermarkt, Diestsestraat 208, 3000 Leuven",
+    "street": "Diestsestraat 208",
+    "postal_code": "3000",
+    "region": null,
+    "latitude": 50.8818367,
+    "longitude": 4.7123921,
+    "phone": "0465 64 49 09",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bethlehem%20supermarkt&query_place_id=ChIJuzIeAABhwUcRbN7k3gJpW88",
+    "open_hours_json": {
+      "Monday": [
+        "9 am–8 pm"
+      ],
+      "Tuesday": [
+        "9 am–8 pm"
+      ],
+      "Wednesday": [
+        "9 am–8 pm"
+      ],
+      "Thursday": [
+        "9 am–8 pm"
+      ],
+      "Friday": [
+        "9 am–8 pm"
+      ],
+      "Saturday": [
+        "9 am–8 pm"
+      ],
+      "Sunday": [
+        "9 am–7 pm"
+      ]
+    },
+    "review_count": 9,
+    "rating": 5.0,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJzTyk1oiB_wRoBs8-_UlA-AdnoBDhescz4DpX3r_VeyjrOOwNwjXrLLiZK9Hm7WrRIq0b2QfWrzHf6eRQUspNlDpVlSHSlr4kgGBUDBYyNeZu96S9ZKm7ZVJwg998jgCyHDj7aUSnvK2H=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJzTyk1oiB_wRoBs8-_UlA-AdnoBDhescz4DpX3r_VeyjrOOwNwjXrLLiZK9Hm7WrRIq0b2QfWrzHf6eRQUspNlDpVlSHSlr4kgGBUDBYyNeZu96S9ZKm7ZVJwg998jgCyHDj7aUSnvK2H=w1000-h750-no",
+    "source_query": "Hypermarket in Leuven, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJeTvr-uZmwUcRqwhBPwv9Kr4",
+    "name": "Bio-Planet Leuven",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Leuven",
+    "address": "Bio-Planet Leuven, Tiensesteenweg 371, 3010 Leuven",
+    "street": "Tiensesteenweg 371",
+    "postal_code": "3010",
+    "region": null,
+    "latitude": 50.8673035,
+    "longitude": 4.7430335999999995,
+    "phone": "016 26 00 64",
+    "website": "http://www.bioplanet.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bio-Planet%20Leuven&query_place_id=ChIJeTvr-uZmwUcRqwhBPwv9Kr4",
+    "open_hours_json": null,
+    "review_count": 535,
+    "rating": 4.3,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYUhq7oSpMSu4pZGdbS1pAzGOH-FCxU-xurmfCZK9KIqsSL5pyx2cDXR-f67N0jXfb7iNYkk9Ds5mlz2K4kwGjm3UhooIvbqmF07UMcGV5VXdmEvjzo9J1LNSBqs9AofL4xxE=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYUhq7oSpMSu4pZGdbS1pAzGOH-FCxU-xurmfCZK9KIqsSL5pyx2cDXR-f67N0jXfb7iNYkk9Ds5mlz2K4kwGjm3UhooIvbqmF07UMcGV5VXdmEvjzo9J1LNSBqs9AofL4xxE=w1000-h750-no",
+    "source_query": "Hypermarket in Leuven, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJZ6CbfS1nwUcRXv5MEztKm0o",
+    "name": "Bioshop Moedertje Natuur",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Leuven",
+    "address": "Bioshop Moedertje Natuur, Baron August de Becker Remyplein 35, 3010 Leuven",
+    "street": "Baron August de Becker Remyplein 35",
+    "postal_code": "3010",
+    "region": null,
+    "latitude": 50.8858306,
+    "longitude": 4.7189,
+    "phone": "016 25 09 59",
+    "website": "https://bioshop.be/nl/bioshop-kessel-lo",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bioshop%20Moedertje%20Natuur&query_place_id=ChIJZ6CbfS1nwUcRXv5MEztKm0o",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "9:30 am–6 pm"
+      ],
+      "Wednesday": [
+        "9:30 am–6 pm"
+      ],
+      "Thursday": [
+        "9:30 am–6 pm"
+      ],
+      "Friday": [
+        "9:30 am–6 pm"
+      ],
+      "Saturday": [
+        "9:30 am–5:30 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 88,
+    "rating": 4.4,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6s-QWJAGdURmc_ecEObx0FdoaGftIEZopRD-jC6dUS49mQcTn5YveM5zJZ3Ffetd4qHgMVH0Xi9HMcuA7Az_QiagisPWHCoyBjBi7w6plNJmCkqjy_c552l1EIqyYic8YVY5c=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6s-QWJAGdURmc_ecEObx0FdoaGftIEZopRD-jC6dUS49mQcTn5YveM5zJZ3Ffetd4qHgMVH0Xi9HMcuA7Az_QiagisPWHCoyBjBi7w6plNJmCkqjy_c552l1EIqyYic8YVY5c=w1000-h750-no",
+    "source_query": "Hypermarket in Kortrijk-Dutsel, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJr4Vg8NlgwUcR9TXV6wdOlyk",
+    "name": "Bistro Tribunal \"Chez Yf\"",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Leuven",
+    "address": "Bistro Tribunal \"Chez Yf\", Vaartstraat 9, 3000 Leuven",
+    "street": "Vaartstraat 9",
+    "postal_code": "3000",
+    "region": null,
+    "latitude": 50.8808333,
+    "longitude": 4.7019443999999995,
+    "phone": "016 89 66 55",
+    "website": "http://www.bistrotribunal.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bistro%20Tribunal%20%22Chez%20Yf%22&query_place_id=ChIJr4Vg8NlgwUcR9TXV6wdOlyk",
+    "open_hours_json": {
+      "Monday": [
+        "6–9 pm"
+      ],
+      "Tuesday": [
+        "12–1:30 pm",
+        "6–9 pm"
+      ],
+      "Wednesday": [
+        "12–1:30 pm",
+        "6–9 pm"
+      ],
+      "Thursday": [
+        "12–1:30 pm",
+        "6–9 pm"
+      ],
+      "Friday": [
+        "12–1:30 pm",
+        "6–9 pm"
+      ],
+      "Saturday": [
+        "Closed"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 713,
+    "rating": 4.6,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe5NGNvUQgAXJ3YTHlDRr4VYgCD4dwnl01waDpwUtNNa53aDJ24-3HMRpGLLqJocjyDjtLxZktwWYYpwS0_L-iNfGlAfvVYZDfanextqASPtSkvVmuXcYk7iix3EINcWAmymFIY1Q=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe5NGNvUQgAXJ3YTHlDRr4VYgCD4dwnl01waDpwUtNNa53aDJ24-3HMRpGLLqJocjyDjtLxZktwWYYpwS0_L-iNfGlAfvVYZDfanextqASPtSkvVmuXcYk7iix3EINcWAmymFIY1Q=w1000-h750-no",
+    "source_query": "Halal restaurant in Leuven, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJReH3ndtgwUcRVw2kOGmy8-E",
+    "name": "Bral Herlinde",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Leuven",
+    "address": "Bral Herlinde, Mechelsestraat 126, 3000 Leuven",
+    "street": "Mechelsestraat 126",
+    "postal_code": "3000",
+    "region": null,
+    "latitude": 50.883958899999996,
+    "longitude": 4.6985775,
+    "phone": "016 43 86 77",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bral%20Herlinde&query_place_id=ChIJReH3ndtgwUcRVw2kOGmy8-E",
+    "open_hours_json": null,
+    "review_count": 0,
+    "rating": null,
+    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ny7R0blxZHzamk2MOtRzBQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=66.874695&pitch=0&thumbfov=w1000-h750-no",
+    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ny7R0blxZHzamk2MOtRzBQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=66.874695&pitch=0&thumbfov=w1000-h750-no",
+    "source_query": "Pharmacy in Leuven, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJN-5hwsNhwUcRS1iYxSWuuT8",
+    "name": "Broth & Bold 汤烫麻辣烫",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Leuven",
+    "address": "Broth & Bold 汤烫麻辣烫, Tiensestraat 130, 3000 Leuven",
+    "street": "Tiensestraat 130",
+    "postal_code": "3000",
+    "region": null,
+    "latitude": 50.875594299999996,
+    "longitude": 4.7085131,
+    "phone": "0494 18 11 20",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Broth%20%26%20Bold%20%E6%B1%A4%E7%83%AB%E9%BA%BB%E8%BE%A3%E7%83%AB&query_place_id=ChIJN-5hwsNhwUcRS1iYxSWuuT8",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "11:30 am–2:30 pm",
+        "5:30–8:30 pm"
+      ],
+      "Wednesday": [
+        "11:30 am–2:30 pm",
+        "5:30–8:30 pm"
+      ],
+      "Thursday": [
+        "11:30 am–2:30 pm",
+        "5:30–8:30 pm"
+      ],
+      "Friday": [
+        "11:30 am–2:30 pm",
+        "5:30–8:30 pm"
+      ],
+      "Saturday": [
+        "12–3 pm",
+        "5:30–8:30 pm"
+      ],
+      "Sunday": [
+        "12–3 pm",
+        "5:30–8:30 pm"
+      ]
+    },
+    "review_count": 68,
+    "rating": 4.7,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2JUnGFPE-_KD2qcVXoHdxll1jHvQpDAYp2ASU_zymlL3n_vEfyKZ03DvhIaxkSceXAUrVzgsxegKl_PABjnbwfOpwA_p6FnX-5HgQDPnj9wuXK3sSodpa63r2yu7kjAvLLpF7F7neT-x6=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2JUnGFPE-_KD2qcVXoHdxll1jHvQpDAYp2ASU_zymlL3n_vEfyKZ03DvhIaxkSceXAUrVzgsxegKl_PABjnbwfOpwA_p6FnX-5HgQDPnj9wuXK3sSodpa63r2yu7kjAvLLpF7F7neT-x6=w1000-h750-no",
+    "source_query": "Fish restaurant in Leuven, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ_cw_MfthwUcRvWZJYoJ04cw",
+    "name": "Bánh Mì Chhen",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Leuven",
+    "address": "Bánh Mì Chhen, Brusselsestraat 47, 3000 Leuven",
+    "street": "Brusselsestraat 47",
+    "postal_code": "3000",
+    "region": null,
+    "latitude": 50.879781099999995,
+    "longitude": 4.6980344,
+    "phone": null,
+    "website": "https://banhmichhen.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20M%C3%AC%20Chhen&query_place_id=ChIJ_cw_MfthwUcRvWZJYoJ04cw",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfAz1w0MIa8Opd-1lN7QO-fBW9SPWncmi5gbAqd8eI5VjMljXUHKw3eEiR5hi4TmVSZeL-_RN1lCIJvyltpEhSFHBBMBxFQ2WZs610paN7O1yCuzPiSvJjccaUWUHvu7rpOkVFRT-wEc_0-=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfAz1w0MIa8Opd-1lN7QO-fBW9SPWncmi5gbAqd8eI5VjMljXUHKw3eEiR5hi4TmVSZeL-_RN1lCIJvyltpEhSFHBBMBxFQ2WZs610paN7O1yCuzPiSvJjccaUWUHvu7rpOkVFRT-wEc_0-=w1000-h750-no",
+    "rating": 4.9,
+    "review_count": 228,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJ8dJRbpthwUcRmL--dSHl_ao",
+    "name": "CHICKEN CRUNCH",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Leuven",
+    "address": "CHICKEN CRUNCH, Louis Melsensstraat 5, 3000 Leuven",
+    "street": "Louis Melsensstraat 5",
+    "postal_code": "3000",
+    "region": null,
+    "latitude": 50.8810082,
+    "longitude": 4.708956199999999,
+    "phone": "0491 49 46 06",
+    "website": "https://www.kababsahtain.be/nl",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=CHICKEN%20CRUNCH&query_place_id=ChIJ8dJRbpthwUcRmL--dSHl_ao",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdI0kQwM4k_aM5cD1ZSRS4ET-0iwFTqFFliscpxUis6X5A2QVNZD5DJKH8iu9KdozGNYMI6uZzdI-Z_edBePMojASsXkbkz1wI3lyHeXVMzKjWNGlXLBVmWjA_ut6k5Qy7poCVC=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdI0kQwM4k_aM5cD1ZSRS4ET-0iwFTqFFliscpxUis6X5A2QVNZD5DJKH8iu9KdozGNYMI6uZzdI-Z_edBePMojASsXkbkz1wI3lyHeXVMzKjWNGlXLBVmWjA_ut6k5Qy7poCVC=w1000-h750-no",
+    "rating": 4.2,
+    "review_count": 232,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJZwWjQwBhwUcR4eOMUoVtrHY",
+    "name": "CRU Leuven",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Leuven",
+    "address": "CRU Leuven, Jan Stasstraat 20, 3000 Leuven",
+    "street": "Jan Stasstraat 20",
+    "postal_code": "3000",
+    "region": null,
+    "latitude": 50.879777,
+    "longitude": 4.707317199999999,
+    "phone": null,
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=CRU%20Leuven&query_place_id=ChIJZwWjQwBhwUcR4eOMUoVtrHY",
+    "open_hours_json": null,
+    "review_count": 0,
+    "rating": null,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2TL9LApL9lqAr2KSTPln8yPW-4O401XPPGY3gl62WTgId3EqI0EHrJFF0baP_AsL-4gpmSVvFFzuUvysXawwHmXk6BZgHS7sLTy_gwmvc0E_Bgs7DK-4QaAy-OT6pd8CHdYyryqXkuPuY=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2TL9LApL9lqAr2KSTPln8yPW-4O401XPPGY3gl62WTgId3EqI0EHrJFF0baP_AsL-4gpmSVvFFzuUvysXawwHmXk6BZgHS7sLTy_gwmvc0E_Bgs7DK-4QaAy-OT6pd8CHdYyryqXkuPuY=w1000-h750-no",
+    "source_query": "Hypermarket in Leuven, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJrTA2ZwBhwUcRov_3rwAdT3I",
+    "name": "Cantinho Português",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Leuven",
+    "address": "Cantinho Português, Tiensestraat 176, 3000 Leuven",
+    "street": "Tiensestraat 176",
+    "postal_code": "3000",
+    "region": null,
+    "latitude": 50.874903599999996,
+    "longitude": 4.7103516,
+    "phone": "0466 18 01 79",
+    "website": "https://cantinhoportugues.buk.pt/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cantinho%20Portugu%C3%AAs&query_place_id=ChIJrTA2ZwBhwUcRov_3rwAdT3I",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "5:30–10:30 pm"
+      ],
+      "Wednesday": [
+        "5:30–10:30 pm"
+      ],
+      "Thursday": [
+        "5:30–10:30 pm"
+      ],
+      "Friday": [
+        "5:30–10:30 pm"
+      ],
+      "Saturday": [
+        "5:30–10:30 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 118,
+    "rating": 4.5,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8YDdcryL45hEsZ0NtHKzdxEjcBs21D8AdFL-SP90qEjCvKk3DaPeeZgtpsXP5SUB02f1H1k-RyCwEczXt-SS1nxD_X_FZveRrYteGSXP1GCTQKuH5xX4IT-a5Ns-7J_5lEUdPIKnD52mu=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8YDdcryL45hEsZ0NtHKzdxEjcBs21D8AdFL-SP90qEjCvKk3DaPeeZgtpsXP5SUB02f1H1k-RyCwEczXt-SS1nxD_X_FZveRrYteGSXP1GCTQKuH5xX4IT-a5Ns-7J_5lEUdPIKnD52mu=w1000-h750-no",
+    "source_query": "Fish restaurant in Leuven, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
     "place_id": "ChIJ8dNfb95gwUcRFTyFYW_qIns",
     "name": "Cappadocia",
     "type": "restaurant",
@@ -1119,8 +1782,8 @@
     "phone": "0485 20 22 08",
     "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Erbil%20Restaurant&query_place_id=ChIJY_96KgBnwUcRgORbf11h15k",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGaoRgoZCScbOuq8YzE8zsDEcVbu7C4LxH40o6TbV5y_v_DqwpcTA7wEOPJLo1n9-Mf89ZTywhjGe3YOz-ridqBJs1j67uEkwWY1F3HFuXBDxE5LYRQ16Dn_iuGZafEDlTzL1RL6cn9mTT=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGaoRgoZCScbOuq8YzE8zsDEcVbu7C4LxH40o6TbV5y_v_DqwpcTA7wEOPJLo1n9-Mf89ZTywhjGe3YOz-ridqBJs1j67uEkwWY1F3HFuXBDxE5LYRQ16Dn_iuGZafEDlTzL1RL6cn9mTT=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLconaZlGSS3sHr4ITZQDai6nylrYVpskM5Fm2_HUG2eapgY4laqinU6yRDXx1a31YB50VC7KgrEAKAP3yHc_rEfJfNMMTSlOARQbFBWfrKj3zNfue4rRERd48A_Kbrjm0o6n08XZDp-eeJr=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLconaZlGSS3sHr4ITZQDai6nylrYVpskM5Fm2_HUG2eapgY4laqinU6yRDXx1a31YB50VC7KgrEAKAP3yHc_rEfJfNMMTSlOARQbFBWfrKj3zNfue4rRERd48A_Kbrjm0o6n08XZDp-eeJr=w1000-h750-no",
     "rating": 5.0,
     "review_count": 10,
     "verification_status": "UNVERIFIED",
@@ -1742,8 +2405,8 @@
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Grill%26Service&query_place_id=ChIJFQw09YBhwUcR9Sf3dIYDhJE",
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2FP28Y5T-zrzfAr0Zy6Hb9UbaNvX0M9MfeTtyzPDRbeLeXeaB_R9coxS0ccgCZ7DjEXjzMLUsDzKZi5ftLR0eUNgQgpcIecWRXo_Gus88M6AbdfzAJYV7TzBSMfIsg3tLYnE=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2FP28Y5T-zrzfAr0Zy6Hb9UbaNvX0M9MfeTtyzPDRbeLeXeaB_R9coxS0ccgCZ7DjEXjzMLUsDzKZi5ftLR0eUNgQgpcIecWRXo_Gus88M6AbdfzAJYV7TzBSMfIsg3tLYnE=w1000-h750-no",
-    "rating": null,
-    "review_count": 0,
+    "rating": 4.2,
+    "review_count": 170,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null,
     "is_active": true,
@@ -2464,8 +3127,8 @@
     "phone": null,
     "website": "https://www.kuleuven.be/english/studentservices/religion/reflection",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=KUL%20Multi-faith%20prayer%20room%20-%20Students%27%20Mosque&query_place_id=ChIJt6bq3xBhwUcRRD-4fbEd-Dg",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLff8nX_EJVpWB67pSvDOSdFMonDrFEkPDoObMEpKh6zD4n2-u77Wud1r6kdrXnOLvWN95-jMgPTZrud6MnZyWHZsVohR1XgVZCroKJyhDX6QMIw-Jyh2PM7811c11D7ukH7tzoEqA=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLff8nX_EJVpWB67pSvDOSdFMonDrFEkPDoObMEpKh6zD4n2-u77Wud1r6kdrXnOLvWN95-jMgPTZrud6MnZyWHZsVohR1XgVZCroKJyhDX6QMIw-Jyh2PM7811c11D7ukH7tzoEqA=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXxQ1XtwdpgdyYAnWQrE-13sppYt5tiw8kwHJkzH3xUL30VN1uujvsYkMZPFsn_uYjODDgEzMbvBY5LV-pUAJfR4VvkBZrt-CJaMTRDMZ9vZq5DPX1IMweFsc2780iSH5TPoy9nw=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXxQ1XtwdpgdyYAnWQrE-13sppYt5tiw8kwHJkzH3xUL30VN1uujvsYkMZPFsn_uYjODDgEzMbvBY5LV-pUAJfR4VvkBZrt-CJaMTRDMZ9vZq5DPX1IMweFsc2780iSH5TPoy9nw=w1000-h750-no",
     "rating": 4.6,
     "review_count": 14,
     "verification_status": "UNVERIFIED",
@@ -3419,8 +4082,8 @@
     "phone": "0475 36 66 94",
     "website": "https://medina-leuven.be/",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Medina%20Leuven&query_place_id=ChIJH14uJi1nwUcRqV5zq2E0G6U",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdd1HnIKlWEaQKcLA8_z0hqClVCgmJdGvQguvd2MToQWWK8rfwmH7ZM3vU1cOiByQElK1dkZJXxB6DNMAomuc6pn1K3wUMQQmBaDNJV_e7QoucXryJhqYgwihwf2REf0J_R4txSfw=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdd1HnIKlWEaQKcLA8_z0hqClVCgmJdGvQguvd2MToQWWK8rfwmH7ZM3vU1cOiByQElK1dkZJXxB6DNMAomuc6pn1K3wUMQQmBaDNJV_e7QoucXryJhqYgwihwf2REf0J_R4txSfw=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXpRttDDBl_YklZajipRfS70ID6pla4qyuUHjWgSvYLVzS3E5FpdqX7a7GXC6hxspZ_ev5NDuqrpIAzeUGoxWeCKxkSUuiPhB11hSZrjAPxlpX-_SmvmyEd-3f_7FrQxV6Xr2kRQ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXpRttDDBl_YklZajipRfS70ID6pla4qyuUHjWgSvYLVzS3E5FpdqX7a7GXC6hxspZ_ev5NDuqrpIAzeUGoxWeCKxkSUuiPhB11hSZrjAPxlpX-_SmvmyEd-3f_7FrQxV6Xr2kRQ=w1000-h750-no",
     "rating": 4.3,
     "review_count": 257,
     "verification_status": "UNVERIFIED",
@@ -4869,7 +5532,7 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcREs00usCAha8BS7Negw_UOADcXQmmdwkQBmzN9S7B5p9_y0TxoQcr8Kc_EpMDeZQsQxFGyl4rFH_ReqxB2Kw52R4dPukIin0gHo653IjalKJ2RoEZHgz6PpAQK8ICZNI0jN2y7KNLL4Mj=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcREs00usCAha8BS7Negw_UOADcXQmmdwkQBmzN9S7B5p9_y0TxoQcr8Kc_EpMDeZQsQxFGyl4rFH_ReqxB2Kw52R4dPukIin0gHo653IjalKJ2RoEZHgz6PpAQK8ICZNI0jN2y7KNLL4Mj=w1000-h750-no",
     "rating": 4.7,
-    "review_count": 2083,
+    "review_count": 2086,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null,
     "is_active": true,
@@ -10064,847 +10727,6 @@
     "rating": 4.6,
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9h_V1vyiuX7xWiCz22aBztqjBnypFm6QuEttV111mej8dA7E5gQ2tW3nYuQonLkvbb8z0nQh5BdoZi8v2S1_0cB6Xy3V_NnJveLSijtG9zjVULyha4fOrObOwxEzNpL2ijhrlwg=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9h_V1vyiuX7xWiCz22aBztqjBnypFm6QuEttV111mej8dA7E5gQ2tW3nYuQonLkvbb8z0nQh5BdoZi8v2S1_0cB6Xy3V_NnJveLSijtG9zjVULyha4fOrObOwxEzNpL2ijhrlwg=w1000-h750-no",
-    "source_query": "Halal restaurant in Lier, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJZbydPoj8w0cR0tGC6Os9Qgs",
-    "name": "Grote markt",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Lier",
-    "address": "Grote markt, Grote Markt 51, 2500 Lier",
-    "street": "Grote Markt 51",
-    "postal_code": "2500",
-    "region": null,
-    "latitude": 51.1312297,
-    "longitude": 4.5693499,
-    "phone": null,
-    "website": "http://lier.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Grote%20markt&query_place_id=ChIJZbydPoj8w0cR0tGC6Os9Qgs",
-    "open_hours_json": {
-      "Monday": [
-        "Open 24 hours"
-      ],
-      "Tuesday": [
-        "Open 24 hours"
-      ],
-      "Wednesday": [
-        "Open 24 hours"
-      ],
-      "Thursday": [
-        "Open 24 hours"
-      ],
-      "Friday": [
-        "Open 24 hours"
-      ],
-      "Saturday": [
-        "Open 24 hours"
-      ],
-      "Sunday": [
-        "Open 24 hours"
-      ]
-    },
-    "review_count": 2288,
-    "rating": 4.3,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf4WqdkHVJAwOVBNA_D_f7-owlWUMevnieH0c_AnKObKyIHqHWAJTbu7Yn4B0esEd7STI0fTkNVtHfDo2nhczkX5eKVtINspF3U2txj340xN3RqixIZWL968j6giSVq-qn0bP0Q=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf4WqdkHVJAwOVBNA_D_f7-owlWUMevnieH0c_AnKObKyIHqHWAJTbu7Yn4B0esEd7STI0fTkNVtHfDo2nhczkX5eKVtINspF3U2txj340xN3RqixIZWL968j6giSVq-qn0bP0Q=w1000-h750-no",
-    "source_query": "Hypermarket in Lier, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJFyUKron8w0cRIYYNfPMf8Nc",
-    "name": "H24 Healthy Lifestyle Center Herbalife - Proef- en Informatiecentrum",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Lier",
-    "address": "H24 Healthy Lifestyle Center Herbalife - Proef- en Informatiecentrum, Boomlaarstraat 86, 2500 Lier",
-    "street": "Boomlaarstraat 86",
-    "postal_code": "2500",
-    "region": null,
-    "latitude": 51.130011599999996,
-    "longitude": 4.5708424999999995,
-    "phone": "0476 24 19 86",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=H24%20Healthy%20Lifestyle%20Center%20Herbalife%20-%20Proef-%20en%20Informatiecentrum&query_place_id=ChIJFyUKron8w0cRIYYNfPMf8Nc",
-    "open_hours_json": {
-      "Monday": [
-        "9 am–6 pm"
-      ],
-      "Tuesday": [
-        "9 am–6 pm"
-      ],
-      "Wednesday": [
-        "9 am–6 pm"
-      ],
-      "Thursday": [
-        "9 am–6 pm"
-      ],
-      "Friday": [
-        "9 am–6 pm"
-      ],
-      "Saturday": [
-        "Closed"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 2,
-    "rating": 4.0,
-    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=yuVE6C-AuUD09pVyRhu5ow&cb_client=search.gws-prod.grass&w=80&h=92&yaw=197.74312&pitch=0&thumbfov=w1000-h750-no",
-    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=yuVE6C-AuUD09pVyRhu5ow&cb_client=search.gws-prod.grass&w=80&h=92&yaw=197.74312&pitch=0&thumbfov=w1000-h750-no",
-    "source_query": "Pharmacy in Lier, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJPduWTIj8w0cR2D9WpsyBSrE",
-    "name": "Harvey and Hayes",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Lier",
-    "address": "Harvey and Hayes, Grote Markt 65, 2500 Lier",
-    "street": "Grote Markt 65",
-    "postal_code": "2500",
-    "region": null,
-    "latitude": 51.130485699999994,
-    "longitude": 4.570429,
-    "phone": "03 480 55 05",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Harvey%20and%20Hayes&query_place_id=ChIJPduWTIj8w0cR2D9WpsyBSrE",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "9:30 am–5:30 pm"
-      ],
-      "Thursday": [
-        "9:30 am–5:30 pm"
-      ],
-      "Friday": [
-        "9:30 am–5:30 pm"
-      ],
-      "Saturday": [
-        "9 am–5:30 pm"
-      ],
-      "Sunday": [
-        "9 am–5:30 pm"
-      ]
-    },
-    "review_count": 92,
-    "rating": 4.7,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6SkcRiFRe55Fmi_1BPUhhG-8ft4TcUVPFn7dVsTuZ-cSr8NU1vmXNSAmLLKZuJCO2nkxk9HZ-B_B5P0vI1FIWVtmVrB-GMAixo_yMOcsRckLm4Qi-OzR8ZsvYYkKYHE69UWS1=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6SkcRiFRe55Fmi_1BPUhhG-8ft4TcUVPFn7dVsTuZ-cSr8NU1vmXNSAmLLKZuJCO2nkxk9HZ-B_B5P0vI1FIWVtmVrB-GMAixo_yMOcsRckLm4Qi-OzR8ZsvYYkKYHE69UWS1=w1000-h750-no",
-    "source_query": "Fish restaurant in Lier, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJnQ8nNn38w0cRRZK77iZ_CzQ",
-    "name": "Hema",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Lier",
-    "address": "Hema, Antwerpsestraat 78/82, 2500 Lier",
-    "street": "Antwerpsestraat 78/82",
-    "postal_code": "2500",
-    "region": null,
-    "latitude": 51.1336486,
-    "longitude": 4.5673666,
-    "phone": "03 491 80 30",
-    "website": "https://be-winkels.hema.com/nl/lier/hema-lier?y_source=1_MTU0NTY3MzAtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hema&query_place_id=ChIJnQ8nNn38w0cRRZK77iZ_CzQ",
-    "open_hours_json": {
-      "Monday": [
-        "9:30 am–6 pm"
-      ],
-      "Tuesday": [
-        "9:30 am–6 pm"
-      ],
-      "Wednesday": [
-        "9:30 am–6 pm"
-      ],
-      "Thursday": [
-        "9:30 am–6 pm"
-      ],
-      "Friday": [
-        "9:30 am–6 pm"
-      ],
-      "Saturday": [
-        "9:30 am–6 pm"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 261,
-    "rating": 3.8,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLenyhWpW6GrgfuX8j5z4zrQTspvdd8uv4XQNzZd3sjWmsT59zjY8jGkctEYPZPWosVSW81mMUf8RKcNrmGcUWVw1ygAUHJkzz86Cj9EUyIMSI7r42w16M-chNXwi8J9muj9psw=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLenyhWpW6GrgfuX8j5z4zrQTspvdd8uv4XQNzZd3sjWmsT59zjY8jGkctEYPZPWosVSW81mMUf8RKcNrmGcUWVw1ygAUHJkzz86Cj9EUyIMSI7r42w16M-chNXwi8J9muj9psw=w1000-h750-no",
-    "source_query": "Hypermarket in Lier, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJIT6LFX78w0cRixBZ_ieXBVw",
-    "name": "Herbalife onafh. distributeur te LIER",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Lier",
-    "address": "Herbalife onafh. distributeur te LIER, Boomlaarstraat 84, 2500 Lier",
-    "street": "Boomlaarstraat 84",
-    "postal_code": "2500",
-    "region": null,
-    "latitude": 51.1337573,
-    "longitude": 4.56,
-    "phone": "0476 24 19 86",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Herbalife%20onafh.%20distributeur%20te%20LIER&query_place_id=ChIJIT6LFX78w0cRixBZ_ieXBVw",
-    "open_hours_json": {
-      "Monday": [
-        "Open 24 hours"
-      ],
-      "Tuesday": [
-        "Open 24 hours"
-      ],
-      "Wednesday": [
-        "Open 24 hours"
-      ],
-      "Thursday": [
-        "Open 24 hours"
-      ],
-      "Friday": [
-        "Open 24 hours"
-      ],
-      "Saturday": [
-        "Open 24 hours"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 3,
-    "rating": 5.0,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdv5PalIaVir2fW0ClS6MgaxLFGabxG_Rb1B97TeY7zhMDg3wpOkGrA5W8ZTm0caCveAA04kCgI9QZE6MF_yrxhh6eHy74x3VSP5jOYbM3TnlTBCO4E2S1r63W7HB3CAvHDJEmZ2Q=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdv5PalIaVir2fW0ClS6MgaxLFGabxG_Rb1B97TeY7zhMDg3wpOkGrA5W8ZTm0caCveAA04kCgI9QZE6MF_yrxhh6eHy74x3VSP5jOYbM3TnlTBCO4E2S1r63W7HB3CAvHDJEmZ2Q=w1000-h750-no",
-    "source_query": "Hypermarket in Lier, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJHcOl5wf9w0cRKyu0dFwbLZQ",
-    "name": "Holland & Barrett",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Lier",
-    "address": "Holland & Barrett, Antwerpsestraat 39, 2500 Lier",
-    "street": "Antwerpsestraat 39",
-    "postal_code": "2500",
-    "region": null,
-    "latitude": 51.132813,
-    "longitude": 4.568182999999999,
-    "phone": "09 282 29 68",
-    "website": "https://www.hollandandbarrett.be/winkels/lier-9005/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Holland%20%26%20Barrett&query_place_id=ChIJHcOl5wf9w0cRKyu0dFwbLZQ",
-    "open_hours_json": {
-      "Monday": [
-        "10 am–6 pm"
-      ],
-      "Tuesday": [
-        "10 am–6 pm"
-      ],
-      "Wednesday": [
-        "10 am–6 pm"
-      ],
-      "Thursday": [
-        "10 am–6 pm"
-      ],
-      "Friday": [
-        "10 am–6 pm"
-      ],
-      "Saturday": [
-        "10 am–6 pm"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 26,
-    "rating": 4.2,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfO13LMEe67nc2UVx2p43eikV61KWvDzUgu2gJdvpoAMYaWKfZ5vConMZ58jny3YnFpXfZZGc-nEKNQUbnPvtLj-PfOuYdbZtbYbj20rKhhiPUPcz29WtOf7Mb0gpPgXpTFU3RStJ66hoE2=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfO13LMEe67nc2UVx2p43eikV61KWvDzUgu2gJdvpoAMYaWKfZ5vConMZ58jny3YnFpXfZZGc-nEKNQUbnPvtLj-PfOuYdbZtbYbj20rKhhiPUPcz29WtOf7Mb0gpPgXpTFU3RStJ66hoE2=w1000-h750-no",
-    "source_query": "Pharmacy in Lier, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJi0YpHFn8w0cRX4_jOl48JUE",
-    "name": "In Den Draaiboom",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Lier",
-    "address": "In Den Draaiboom, Kanaalstraat 71, 2500 Lier",
-    "street": "Kanaalstraat 71",
-    "postal_code": "2500",
-    "region": null,
-    "latitude": 51.134428799999995,
-    "longitude": 4.5888818,
-    "phone": "03 480 06 13",
-    "website": "https://www.draaiboom.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=In%20Den%20Draaiboom&query_place_id=ChIJi0YpHFn8w0cRX4_jOl48JUE",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "5:30–9 pm"
-      ],
-      "Friday": [
-        "12–2 pm",
-        "5:30–9 pm"
-      ],
-      "Saturday": [
-        "12–2 pm",
-        "5:30–9 pm"
-      ],
-      "Sunday": [
-        "12–9 pm"
-      ]
-    },
-    "review_count": 408,
-    "rating": 4.4,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZhRdDHH3w5t7m6oTHRntA32Pc6ch0VsBEg2DMue2ZuevBslL-UGp-QW4gfdCnvrGUtaF1KuB0-WOWhjYkZgvEVyuucz8Abhw03xxGVy4gUe3i86g1PXIR4bG-FgGaYuJLIr9dsw=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZhRdDHH3w5t7m6oTHRntA32Pc6ch0VsBEg2DMue2ZuevBslL-UGp-QW4gfdCnvrGUtaF1KuB0-WOWhjYkZgvEVyuucz8Abhw03xxGVy4gUe3i86g1PXIR4bG-FgGaYuJLIr9dsw=w1000-h750-no",
-    "source_query": "Halal restaurant in Lier, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJzZG-u-_9w0cRabwc0ggGlq8",
-    "name": "Indian Palace",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Lier",
-    "address": "Indian Palace, Grote Markt 53, 2500 Lier",
-    "street": "Grote Markt 53",
-    "postal_code": "2500",
-    "region": null,
-    "latitude": 51.131434999999996,
-    "longitude": 4.5697508,
-    "phone": "03 386 91 47",
-    "website": "http://www.indianpalace.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Indian%20Palace&query_place_id=ChIJzZG-u-_9w0cRabwc0ggGlq8",
-    "open_hours_json": null,
-    "review_count": 323,
-    "rating": 4.5,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeupf7K9L-gEPClZIm69HZ3bxlydApwPq6lnpNPV6MVfS5oLPRg3WVYyCm2DfxGQBv6v8uxv8OP3PPTUzRyBoq1jOOvT6T-Rgv0y20unaD9kGkHsWdzj0_EHm-aChmpo9-psYh2ew=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeupf7K9L-gEPClZIm69HZ3bxlydApwPq6lnpNPV6MVfS5oLPRg3WVYyCm2DfxGQBv6v8uxv8OP3PPTUzRyBoq1jOOvT6T-Rgv0y20unaD9kGkHsWdzj0_EHm-aChmpo9-psYh2ew=w1000-h750-no",
-    "source_query": "Halal restaurant in Lier, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJL-kDlon7w0cRkxKnUIr0D38",
-    "name": "Jermayo nv",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Lier",
-    "address": "Jermayo nv, Industriestraat 15, 2500 Lier",
-    "street": "Industriestraat 15",
-    "postal_code": "2500",
-    "region": null,
-    "latitude": 51.147169,
-    "longitude": 4.555261,
-    "phone": "03 489 31 43",
-    "website": "https://www.jermayo.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jermayo%20nv&query_place_id=ChIJL-kDlon7w0cRkxKnUIr0D38",
-    "open_hours_json": {
-      "Monday": [
-        "8 am–4 pm"
-      ],
-      "Tuesday": [
-        "8 am–4 pm"
-      ],
-      "Wednesday": [
-        "8 am–4 pm"
-      ],
-      "Thursday": [
-        "8 am–4 pm"
-      ],
-      "Friday": [
-        "8 am–12 pm"
-      ],
-      "Saturday": [
-        "Closed"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 24,
-    "rating": 4.5,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfUUfw7DQBtDG09x5fwlsYNyE3O0X33413OQz52V4rMT0uGLWXAFj2dOqrUM4mCvNisiLnMOszsdvQKibDP2_84Z3Qtgk_--a5FwxHbmqTsXNsg3bzHh6yfbbJdYv8ZylwkLgOk=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfUUfw7DQBtDG09x5fwlsYNyE3O0X33413OQz52V4rMT0uGLWXAFj2dOqrUM4mCvNisiLnMOszsdvQKibDP2_84Z3Qtgk_--a5FwxHbmqTsXNsg3bzHh6yfbbJdYv8ZylwkLgOk=w1000-h750-no",
-    "source_query": "Hypermarket in Lier, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJhx3S1v_7w0cRwuBlyt1VUrI",
-    "name": "Jumbo Lier",
-    "type": "hypermarket",
-    "category": "hypermarket",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Lier",
-    "address": "Jumbo Lier, Antwerpsesteenweg 382, 2500 Lier",
-    "street": "Antwerpsesteenweg 382",
-    "postal_code": "2500",
-    "region": null,
-    "latitude": 51.1492344,
-    "longitude": 4.5347368,
-    "phone": "03 490 30 80",
-    "website": "https://www.jumbo.com/nl-be/winkels/jumbo-lier-antwerpsesteenweg",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jumbo%20Lier&query_place_id=ChIJhx3S1v_7w0cRwuBlyt1VUrI",
-    "open_hours_json": {
-      "Monday": [
-        "8 am–8 pm"
-      ],
-      "Tuesday": [
-        "8 am–8 pm"
-      ],
-      "Wednesday": [
-        "8 am–8 pm"
-      ],
-      "Thursday": [
-        "8 am–8 pm"
-      ],
-      "Friday": [
-        "8 am–8 pm"
-      ],
-      "Saturday": [
-        "8 am–8 pm"
-      ],
-      "Sunday": [
-        "8 am–8 pm"
-      ]
-    },
-    "review_count": 370,
-    "rating": 4.2,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd2bS7Gs3iZxulC8fkCP_-aRLsBNctBEIwB8ZOU7XaRiw4CPKDHwIYeNoU04sMB4DJXETI8XM7Q-mIJ2oMDqgDXQEaQ0JfBD8aUu2YLbjFGGlHi6g0mr6W_F5njQ1l_NbE_3XpT=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd2bS7Gs3iZxulC8fkCP_-aRLsBNctBEIwB8ZOU7XaRiw4CPKDHwIYeNoU04sMB4DJXETI8XM7Q-mIJ2oMDqgDXQEaQ0JfBD8aUu2YLbjFGGlHi6g0mr6W_F5njQ1l_NbE_3XpT=w1000-h750-no",
-    "source_query": "Hypermarket in Lier, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJVfG_m1T9w0cRduJ4VM6fvqE",
-    "name": "Kingribs Lier",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Lier",
-    "address": "Kingribs Lier, Florent Van Cauwenberghstraat 25, 2500 Lier",
-    "street": "Florent Van Cauwenberghstraat 25",
-    "postal_code": "2500",
-    "region": null,
-    "latitude": 51.131320099999996,
-    "longitude": 4.5674544,
-    "phone": "03 377 76 98",
-    "website": "https://www.kingribs.com/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kingribs%20Lier&query_place_id=ChIJVfG_m1T9w0cRduJ4VM6fvqE",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "4:30–9 pm"
-      ],
-      "Wednesday": [
-        "4:30–9 pm"
-      ],
-      "Thursday": [
-        "4:30–9 pm"
-      ],
-      "Friday": [
-        "4:30–9 pm"
-      ],
-      "Saturday": [
-        "4:30–9 pm"
-      ],
-      "Sunday": [
-        "4:30–9 pm"
-      ]
-    },
-    "review_count": 26,
-    "rating": 4.7,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcxdwR6mUm5jV-Fg_4BvuuTFgEhRetpM2Gzt0FDNSnHkZ8XgTC0xeZhwTrNWLNXdad7A2gtn-PT_5x48493uY_Tc_6CExztqOsfk0dPyqVwT6c9glsRdFp5cdtXgDL8TWDjga4Pko3sviQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcxdwR6mUm5jV-Fg_4BvuuTFgEhRetpM2Gzt0FDNSnHkZ8XgTC0xeZhwTrNWLNXdad7A2gtn-PT_5x48493uY_Tc_6CExztqOsfk0dPyqVwT6c9glsRdFp5cdtXgDL8TWDjga4Pko3sviQ=w1000-h750-no",
-    "source_query": "Halal restaurant in Lier, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJC3YXt378w0cRBKct48VaDFo",
-    "name": "Kingslize Pizza Lier",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Lier",
-    "address": "Kingslize Pizza Lier, Mechelsesteenweg 1, 2500 Lier",
-    "street": "Mechelsesteenweg 1",
-    "postal_code": "2500",
-    "region": null,
-    "latitude": 51.1304392,
-    "longitude": 4.5621355,
-    "phone": "03 755 51 11",
-    "website": "https://www.kingslizepizza.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kingslize%20Pizza%20Lier&query_place_id=ChIJC3YXt378w0cRBKct48VaDFo",
-    "open_hours_json": {
-      "Monday": [
-        "11 am–1:30 pm",
-        "5–10 pm"
-      ],
-      "Tuesday": [
-        "11 am–1:30 pm",
-        "5–10 pm"
-      ],
-      "Wednesday": [
-        "11 am–1:30 pm",
-        "5–10 pm"
-      ],
-      "Thursday": [
-        "11 am–1:30 pm",
-        "5–10 pm"
-      ],
-      "Friday": [
-        "10:30 am–12:30 pm",
-        "5–10 pm"
-      ],
-      "Saturday": [
-        "11 am–10 pm"
-      ],
-      "Sunday": [
-        "11 am–10 pm"
-      ]
-    },
-    "review_count": 351,
-    "rating": 4.7,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeKA6MZb83CpxmNpr9TSu1RqHAolvBnc8We7Z03lgwao0W6ZiLrUr_lwiddCsoBr-hMcoipjEoyztmalrIE3aQstqwvX64MXG_HV_8N0yNeuqZ9fsMYGnBHuDikkhm_a34pb2OViw=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeKA6MZb83CpxmNpr9TSu1RqHAolvBnc8We7Z03lgwao0W6ZiLrUr_lwiddCsoBr-hMcoipjEoyztmalrIE3aQstqwvX64MXG_HV_8N0yNeuqZ9fsMYGnBHuDikkhm_a34pb2OViw=w1000-h750-no",
-    "source_query": "Halal restaurant in Lier, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJLWevs2L8w0cRgjWuJHjDoNY",
-    "name": "Leonidas",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Lier",
-    "address": "Leonidas, Antwerpsestraat 58, 2500 Lier",
-    "street": "Antwerpsestraat 58",
-    "postal_code": "2500",
-    "region": null,
-    "latitude": 51.133118599999996,
-    "longitude": 4.5680195,
-    "phone": "03 480 15 90",
-    "website": "http://leonidas.com/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Leonidas&query_place_id=ChIJLWevs2L8w0cRgjWuJHjDoNY",
-    "open_hours_json": {
-      "Monday": [
-        "10 am–1 pm",
-        "1:30–6 pm"
-      ],
-      "Tuesday": [
-        "10 am–1 pm",
-        "1:30–6 pm"
-      ],
-      "Wednesday": [
-        "10 am–1 pm",
-        "1:30–6 pm"
-      ],
-      "Thursday": [
-        "10 am–1 pm",
-        "1:30–6 pm"
-      ],
-      "Friday": [
-        "10 am–1 pm",
-        "1:30–6 pm"
-      ],
-      "Saturday": [
-        "10 am–1 pm",
-        "1:30–6 pm"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 21,
-    "rating": 4.8,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd1IknxtrZXhBJ90Uj-JzIE9Jpz2GpXfYXw5j8cpwCrdCXr7oK_617nnBIlxkwulB8oNNRJELYOVx7om7yrIXFGOHeeQxQKOU4EbjJw9ZlSei5ObIyxHAhVc6eyIZisodnQYmBSgT-GQ-Am=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd1IknxtrZXhBJ90Uj-JzIE9Jpz2GpXfYXw5j8cpwCrdCXr7oK_617nnBIlxkwulB8oNNRJELYOVx7om7yrIXFGOHeeQxQKOU4EbjJw9ZlSei5ObIyxHAhVc6eyIZisodnQYmBSgT-GQ-Am=w1000-h750-no",
-    "source_query": "Hypermarket in Lier, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJi3_ePQD9w0cREP9MGLpQBl0",
-    "name": "Liers eethuis",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Lier",
-    "address": "Liers eethuis, Antwerpsesteenweg 54, 2500 Lier",
-    "street": "Antwerpsesteenweg 54",
-    "postal_code": "2500",
-    "region": null,
-    "latitude": 51.1372554,
-    "longitude": 4.5609001,
-    "phone": "0498 60 02 60",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Liers%20eethuis&query_place_id=ChIJi3_ePQD9w0cREP9MGLpQBl0",
-    "open_hours_json": {
-      "Monday": [
-        "11:30 am–11 pm"
-      ],
-      "Tuesday": [
-        "11:30 am–11 pm"
-      ],
-      "Wednesday": [
-        "11:30 am–11 pm"
-      ],
-      "Thursday": [
-        "11:30 am–11 pm"
-      ],
-      "Friday": [
-        "11:30 am–11 pm"
-      ],
-      "Saturday": [
-        "12–11 pm"
-      ],
-      "Sunday": [
-        "12–11 pm"
-      ]
-    },
-    "review_count": 34,
-    "rating": 4.8,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfps0dnySp4T1CX43sxDYeLjzYJ4pOntp6kkAYL59mhjfrca0zvjohCJ_oDwx13xxfPyN5uz7fpssR5tL9FScM2XCG-ljv-2RisxPGbRDH9FvWeXlfK0vo6qVwuO-lZxgRqU310j2fezEkG=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfps0dnySp4T1CX43sxDYeLjzYJ4pOntp6kkAYL59mhjfrca0zvjohCJ_oDwx13xxfPyN5uz7fpssR5tL9FScM2XCG-ljv-2RisxPGbRDH9FvWeXlfK0vo6qVwuO-lZxgRqU310j2fezEkG=w1000-h750-no",
-    "source_query": "Halal restaurant in Lier, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJeRVXaoX9w0cRliEj9RHvBm0",
-    "name": "Lierse VersMarkt",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Lier",
-    "address": "Lierse VersMarkt, Antwerpsestraat 142, 2500 Lier",
-    "street": "Antwerpsestraat 142",
-    "postal_code": "2500",
-    "region": null,
-    "latitude": 51.134764499999996,
-    "longitude": 4.5655092999999995,
-    "phone": "03 666 31 76",
-    "website": "https://instagram.com/lierse_vers_markt?igshid=YmMyMTA2M2Y=",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lierse%20VersMarkt&query_place_id=ChIJeRVXaoX9w0cRliEj9RHvBm0",
-    "open_hours_json": {
-      "Monday": [
-        "7 am–8 pm"
-      ],
-      "Tuesday": [
-        "7 am–8 pm"
-      ],
-      "Wednesday": [
-        "7 am–8 pm"
-      ],
-      "Thursday": [
-        "7 am–8 pm"
-      ],
-      "Friday": [
-        "7 am–8 pm"
-      ],
-      "Saturday": [
-        "8 am–8 pm"
-      ],
-      "Sunday": [
-        "8 am–8 pm"
-      ]
-    },
-    "review_count": 100,
-    "rating": 4.3,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLckf8E4JVL-6MDTFdII2ZM9SrtA6QfR0y4gNCALHwrjMiEHNMWORXBw6BqR5lj1A9d_xNtSfGYf2QgT3Ik7KagM3Qi5KLzT1UtTJhTA4jFtwf7BfmgUBkHoLIYeqBlvEN7ZR7ZZ8Q=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLckf8E4JVL-6MDTFdII2ZM9SrtA6QfR0y4gNCALHwrjMiEHNMWORXBw6BqR5lj1A9d_xNtSfGYf2QgT3Ik7KagM3Qi5KLzT1UtTJhTA4jFtwf7BfmgUBkHoLIYeqBlvEN7ZR7ZZ8Q=w1000-h750-no",
-    "source_query": "Hypermarket in Lier, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJ0yf4Vnz7w0cR1iPvWbHg9uk",
-    "name": "Lunch Garden Lier",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Lier",
-    "address": "Lunch Garden Lier, Lintsesteenweg 4, 2500 Lier",
-    "street": "Lintsesteenweg 4",
-    "postal_code": "2500",
-    "region": null,
-    "latitude": 51.1264338,
-    "longitude": 4.5498949,
-    "phone": "0490 47 59 42",
-    "website": "https://www.lunchgarden.be/nl/onze-restaurants/lier",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lunch%20Garden%20Lier&query_place_id=ChIJ0yf4Vnz7w0cR1iPvWbHg9uk",
-    "open_hours_json": {
-      "Monday": [
-        "8:30 am–9:30 pm"
-      ],
-      "Tuesday": [
-        "8:30 am–9:30 pm"
-      ],
-      "Wednesday": [
-        "8:30 am–9:30 pm"
-      ],
-      "Thursday": [
-        "8:30 am–9:30 pm"
-      ],
-      "Friday": [
-        "8:30 am–9:30 pm"
-      ],
-      "Saturday": [
-        "8:30 am–9:30 pm"
-      ],
-      "Sunday": [
-        "8:30 am–9:30 pm"
-      ]
-    },
-    "review_count": 1613,
-    "rating": 3.6,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcOINlbs3LHQtSQbLvkWmFWz24AJmRnLtnpWyd8gPxBgVTXElJ_sPqDrzs1Z9xuz4yirC8pWct_acDGcDfHIoS2dkaaDefFCgT4g-yzkMs5i17zl0Bmz1sg4uSKvWPfiqnimOYw7g=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcOINlbs3LHQtSQbLvkWmFWz24AJmRnLtnpWyd8gPxBgVTXElJ_sPqDrzs1Z9xuz4yirC8pWct_acDGcDfHIoS2dkaaDefFCgT4g-yzkMs5i17zl0Bmz1sg4uSKvWPfiqnimOYw7g=w1000-h750-no",
-    "source_query": "Halal restaurant in Lier, Flanders, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJGcEpFJD9w0cRCoDknnOSVCk",
-    "name": "Madfries Lier",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Lier",
-    "address": "Madfries Lier, Florent Van Cauwenberghstraat 25, 2500 Lier",
-    "street": "Florent Van Cauwenberghstraat 25",
-    "postal_code": "2500",
-    "region": null,
-    "latitude": 51.131320099999996,
-    "longitude": 4.5674544,
-    "phone": "03 377 76 98",
-    "website": "https://www.madfries.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Madfries%20Lier&query_place_id=ChIJGcEpFJD9w0cRCoDknnOSVCk",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "4:30–9 pm"
-      ],
-      "Wednesday": [
-        "4:30–9 pm"
-      ],
-      "Thursday": [
-        "4:30–9 pm"
-      ],
-      "Friday": [
-        "4:30–9 pm"
-      ],
-      "Saturday": [
-        "4:30–9 pm"
-      ],
-      "Sunday": [
-        "4:30–9 pm"
-      ]
-    },
-    "review_count": 1,
-    "rating": 5.0,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc46NmE--4iuio4w26--ylh52rCA4-qRI6gVkhkUaCUaMh-8eDVcIPfQENlkDGpn5N8JDYytbAAj4vHRcIeox8KBbN9tz3wskE1G2fwJmS2I_Mjlar6a1rLwUVyBntHE7C-I8NWUaWy8fU=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc46NmE--4iuio4w26--ylh52rCA4-qRI6gVkhkUaCUaMh-8eDVcIPfQENlkDGpn5N8JDYytbAAj4vHRcIeox8KBbN9tz3wskE1G2fwJmS2I_Mjlar6a1rLwUVyBntHE7C-I8NWUaWy8fU=w1000-h750-no",
     "source_query": "Halal restaurant in Lier, Flanders, BE",
     "moderation_status": "approved",
     "is_active": true,
