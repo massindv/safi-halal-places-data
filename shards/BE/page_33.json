@@ -1,5 +1,110 @@
 [
   {
+    "place_id": "ChIJB6Coh4hBwUcRU4Uk-L25fuo",
+    "name": "Restaurant L' Oh",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Tielt-Winge",
+    "address": "Restaurant L' Oh, Voortstraat 19, 3390 Tielt-Winge",
+    "street": "Voortstraat 19",
+    "postal_code": "3390",
+    "region": null,
+    "latitude": 50.9392667,
+    "longitude": 4.9313194,
+    "phone": "016 77 99 07",
+    "website": "http://www.l-oh.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20L%27%20Oh&query_place_id=ChIJB6Coh4hBwUcRU4Uk-L25fuo",
+    "open_hours_json": {
+      "Monday": [
+        "12–3 pm",
+        "7–11:30 pm"
+      ],
+      "Tuesday": [
+        "12–3 pm"
+      ],
+      "Wednesday": [
+        "Closed"
+      ],
+      "Thursday": [
+        "7–11:30 pm"
+      ],
+      "Friday": [
+        "12–3 pm",
+        "7–11:30 pm"
+      ],
+      "Saturday": [
+        "7–11:30 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 326,
+    "rating": 4.8,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeZ4xD-ogOHe9kuxRYEIQOk6SMlMKqI5Ej2fkjGi29FLSlq0Lg_3w8ZoroR_AgbB8dnQhtoLEv-qMluRXFmi0gMgRYZ8fZJUjMFI0aE-jEgV2TltDoGchUz7SrFmlTZ8Xtu5A_u=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeZ4xD-ogOHe9kuxRYEIQOk6SMlMKqI5Ej2fkjGi29FLSlq0Lg_3w8ZoroR_AgbB8dnQhtoLEv-qMluRXFmi0gMgRYZ8fZJUjMFI0aE-jEgV2TltDoGchUz7SrFmlTZ8Xtu5A_u=w1000-h750-no",
+    "source_query": "Halal restaurant in Tielt-Winge, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ88fTdB5pwUcRwDDsmAR3rs0",
+    "name": "Restaurant Nic's | Tielt-Winge",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Tielt-Winge",
+    "address": "Restaurant Nic's | Tielt-Winge, Glabbeeksesteenweg 32, 3390 Tielt-Winge",
+    "street": "Glabbeeksesteenweg 32",
+    "postal_code": "3390",
+    "region": null,
+    "latitude": 50.90522,
+    "longitude": 4.8852109,
+    "phone": "016 89 02 07",
+    "website": "http://www.nics.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Nic%27s%20%7C%20Tielt-Winge&query_place_id=ChIJ88fTdB5pwUcRwDDsmAR3rs0",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "Closed"
+      ],
+      "Wednesday": [
+        "7–8:30 pm"
+      ],
+      "Thursday": [
+        "12–1:30 pm",
+        "7–8:30 pm"
+      ],
+      "Friday": [
+        "12–1:30 pm",
+        "7–8:30 pm"
+      ],
+      "Saturday": [
+        "12–1:30 pm",
+        "7–8:30 pm"
+      ],
+      "Sunday": [
+        "12–5 pm"
+      ]
+    },
+    "review_count": 348,
+    "rating": 4.9,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfY46bIxukAbqQN2zxdEf3RUUQR4_9XZjAidZ2B8f-FDyKaOe0MpCDRbPsBD68sFHKV-RydHltxpvo_Q6Mu0TlUUksyS6LkgAGmOwEaD-Uj1xXaIh8BEtmpdEajfuhMqaCyA9kR=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfY46bIxukAbqQN2zxdEf3RUUQR4_9XZjAidZ2B8f-FDyKaOe0MpCDRbPsBD68sFHKV-RydHltxpvo_Q6Mu0TlUUksyS6LkgAGmOwEaD-Uj1xXaIh8BEtmpdEajfuhMqaCyA9kR=w1000-h750-no",
+    "source_query": "Moroccan restaurant in Tielt-Winge, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
     "place_id": "ChIJJ1u4WmxpwUcRWe4QweUx3Gw",
     "name": "Saki Sushi",
     "type": "restaurant",
@@ -229,32 +334,6 @@
     "is_active": true,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJG34ziFJtwUcRv2thPkADLiw",
-    "name": "Bereket Slagerij / Boucherie Halal مجزرة حلال",
-    "type": "butcher",
-    "category": "butcher",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Tienen",
-    "address": "Bereket Slagerij / Boucherie Halal مجزرة حلال, Bostsestraat 26, 3300 Tienen",
-    "street": "Bostsestraat 26",
-    "postal_code": "3300",
-    "region": null,
-    "latitude": 50.803763,
-    "longitude": 4.9401461,
-    "phone": "0466 46 28 21",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bereket%20Slagerij%20%2F%20Boucherie%20Halal%20%D9%85%D8%AC%D8%B2%D8%B1%D8%A9%20%D8%AD%D9%84%D8%A7%D9%84&query_place_id=ChIJG34ziFJtwUcRv2thPkADLiw",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeeU7nPxVf39coVduBkR-y-lvlLZyFXJOcw3J-o-5lYqgCuM7Vey96mN3tTxnDF3KZ1RNNomX1PXEkA4T67dDw1rkAMwUYU2rt6ht_7ZrqS7UUJQqEz2DYSsi8F3P5vbCLhmdu6PA=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeeU7nPxVf39coVduBkR-y-lvlLZyFXJOcw3J-o-5lYqgCuM7Vey96mN3tTxnDF3KZ1RNNomX1PXEkA4T67dDw1rkAMwUYU2rt6ht_7ZrqS7UUJQqEz2DYSsi8F3P5vbCLhmdu6PA=w1000-h750-no",
-    "rating": 4.6,
-    "review_count": 54,
-    "verification_status": "VERIFIED",
-    "verification_evidence": "Boucherie Halal",
-    "is_active": true,
-    "moderation_status": "approved"
   },
   {
     "place_id": "ChIJoZnjIsFtwUcRCTiown2XIJs",
@@ -5860,32 +5939,6 @@
     "verification_evidence": null
   },
   {
-    "place_id": "ChIJo8pVDfvfwkcRJGNOVrlRG6U",
-    "name": "Atelier de la Gourmandise",
-    "type": "bakery",
-    "category": "bakery",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Tournai",
-    "address": "Atelier de la Gourmandise, Quai des Vicinaux 24/01, 7500 Tournai",
-    "street": "Quai des Vicinaux 24/01",
-    "postal_code": "7500",
-    "region": null,
-    "latitude": 50.6176372,
-    "longitude": 3.3803297,
-    "phone": "069 84 43 23",
-    "website": "https://mesbonbons.net/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Atelier%20de%20la%20Gourmandise&query_place_id=ChIJo8pVDfvfwkcRJGNOVrlRG6U",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQf459QEUYr5y3hlXRuQG4JSRIB6XL2BElPl5kuUGRdnHclPNJaVRZRvKYFsDZlRcdi_BHsm7UgeJ1RO1IhqXwbC_o2SB0d2xDS_S7wCGmm2L6CbzirbltbQ1HUVQt9IiAjDMq=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQf459QEUYr5y3hlXRuQG4JSRIB6XL2BElPl5kuUGRdnHclPNJaVRZRvKYFsDZlRcdi_BHsm7UgeJ1RO1IhqXwbC_o2SB0d2xDS_S7wCGmm2L6CbzirbltbQ1HUVQt9IiAjDMq=w1000-h750-no",
-    "rating": 4.6,
-    "review_count": 1388,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null,
-    "is_active": true,
-    "moderation_status": "approved"
-  },
-  {
     "place_id": "ChIJr3dDwaTfwkcRm_-qTCsEGB4",
     "name": "Au Coeur Joyeux",
     "type": "restaurant",
@@ -8990,8 +9043,8 @@
     "phone": "069 23 42 46",
     "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le%20coin%20royal&query_place_id=ChIJ0V2IJQDhwkcRnFvb9eCPs58",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdJ7W5tEkXiiNUPOERFlor_aCniwZGLMRL47-dYLVpZEmOxC4YOrYcQr9A7GvV_0BjnD1hTLJeeZXBqV0-ta6b61nTa2XNO_sZv3PnPH4zy3O2on-sG1sEctKF2sd-b_SeUhndjcA=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdJ7W5tEkXiiNUPOERFlor_aCniwZGLMRL47-dYLVpZEmOxC4YOrYcQr9A7GvV_0BjnD1hTLJeeZXBqV0-ta6b61nTa2XNO_sZv3PnPH4zy3O2on-sG1sEctKF2sd-b_SeUhndjcA=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQ2S2E3K-6ODgPdHyJbC8IAX6SDTlTvg4IR9OBHnLbf7KKBCOtq4wj2xeY_kmJ2v5y8aifHozpSb39GujQ6hL4l8T5p1RbPzRL2b5M6aQot2MGzgG0BaE-bLABS8OaBhkyLdrMRQ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQ2S2E3K-6ODgPdHyJbC8IAX6SDTlTvg4IR9OBHnLbf7KKBCOtq4wj2xeY_kmJ2v5y8aifHozpSb39GujQ6hL4l8T5p1RbPzRL2b5M6aQot2MGzgG0BaE-bLABS8OaBhkyLdrMRQ=w1000-h750-no",
     "rating": 4.6,
     "review_count": 132,
     "verification_status": "VERIFIED",

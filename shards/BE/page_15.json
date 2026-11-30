@@ -1,5 +1,742 @@
 [
   {
+    "place_id": "ChIJH-6xnYs7w0cRagPK_cj7ZWk",
+    "name": "Pita Metin",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Harelbeke",
+    "address": "Pita Metin, Gentsestraat 40, 8530 Harelbeke",
+    "street": "Gentsestraat 40",
+    "postal_code": "8530",
+    "region": null,
+    "latitude": 50.8583011,
+    "longitude": 3.314676,
+    "phone": "056 71 87 44",
+    "website": "https://www.pitametin.com/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pita%20Metin&query_place_id=ChIJH-6xnYs7w0cRagPK_cj7ZWk",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "11:30 am–1:30 pm",
+        "5–11 pm"
+      ],
+      "Wednesday": [
+        "11:30 am–1:30 pm",
+        "5–11 pm"
+      ],
+      "Thursday": [
+        "11:30 am–1:30 pm",
+        "5–11 pm"
+      ],
+      "Friday": [
+        "11:30 am–1:30 pm",
+        "5 pm–12 am"
+      ],
+      "Saturday": [
+        "5 pm–12 am"
+      ],
+      "Sunday": [
+        "5–11 pm"
+      ]
+    },
+    "review_count": 450,
+    "rating": 4.6,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfCMo2td65NZL8HQznUgEOz71FzXOV4h5C_URZjcy89cXE2yCDFQX4xiPyBw1obPUe6uddnZmDvoRrhGJS4xHUhGuFHuAoGrzpWrB-bz3w-UBqcTFRQ1v1KnwmWpF5D1TO27cMg=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfCMo2td65NZL8HQznUgEOz71FzXOV4h5C_URZjcy89cXE2yCDFQX4xiPyBw1obPUe6uddnZmDvoRrhGJS4xHUhGuFHuAoGrzpWrB-bz3w-UBqcTFRQ1v1KnwmWpF5D1TO27cMg=w1000-h750-no",
+    "source_query": "Halal restaurant in Harelbeke, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJowgL1Os7w0cRTZ7DMhwQkc8",
+    "name": "Polo Winkel Supermarkt",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Harelbeke",
+    "address": "Polo Winkel Supermarkt, Marktplein 22, 8530 Harelbeke",
+    "street": "Marktplein 22",
+    "postal_code": "8530",
+    "region": null,
+    "latitude": 50.8573782,
+    "longitude": 3.3116087999999997,
+    "phone": "0492 53 34 40",
+    "website": "https://www.facebook.com/polowinkel/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Polo%20Winkel%20Supermarkt&query_place_id=ChIJowgL1Os7w0cRTZ7DMhwQkc8",
+    "open_hours_json": {
+      "Monday": [
+        "9 am–8 pm"
+      ],
+      "Tuesday": [
+        "9 am–8 pm"
+      ],
+      "Wednesday": [
+        "9 am–8 pm"
+      ],
+      "Thursday": [
+        "9 am–8 pm"
+      ],
+      "Friday": [
+        "9 am–8 pm"
+      ],
+      "Saturday": [
+        "9 am–8 pm"
+      ],
+      "Sunday": [
+        "9 am–8 pm"
+      ]
+    },
+    "review_count": 29,
+    "rating": 4.4,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe_ftBsuNjmsmdEeVxJgXHA9Cy1VrOLs6xMZrvSxhPhpMnpqdwj2ZmLcYx4JvXxwcbiGDfUnK4vkJ7qjATTcwbbVsmRFr4TxK5fv0OpF0RrYGryv-d9J-bXwxHrNxdU_iq-DmzhVjeJGQc=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe_ftBsuNjmsmdEeVxJgXHA9Cy1VrOLs6xMZrvSxhPhpMnpqdwj2ZmLcYx4JvXxwcbiGDfUnK4vkJ7qjATTcwbbVsmRFr4TxK5fv0OpF0RrYGryv-d9J-bXwxHrNxdU_iq-DmzhVjeJGQc=w1000-h750-no",
+    "source_query": "Hypermarket in Harelbeke, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJO4obOQA7w0cR203qkdgYvAU",
+    "name": "Prei-kwekerij Spreuwers",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Harelbeke",
+    "address": "Prei-kwekerij Spreuwers, Stasegemsesteenweg 117, 8530 Harelbeke",
+    "street": "Stasegemsesteenweg 117",
+    "postal_code": "8530",
+    "region": null,
+    "latitude": 50.842417,
+    "longitude": 3.3101426,
+    "phone": null,
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Prei-kwekerij%20Spreuwers&query_place_id=ChIJO4obOQA7w0cR203qkdgYvAU",
+    "open_hours_json": null,
+    "review_count": 1,
+    "rating": 5.0,
+    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=57CgVl83bBqJ0fdS8iNqMQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=83.87865&pitch=0&thumbfov=w1000-h750-no",
+    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=57CgVl83bBqJ0fdS8iNqMQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=83.87865&pitch=0&thumbfov=w1000-h750-no",
+    "source_query": "Hypermarket in Harelbeke, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJiSx7AQU7w0cRj9Er32GGiyM",
+    "name": "Puerto Marino",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Harelbeke",
+    "address": "Puerto Marino, Gentsesteenweg 53, 8530 Harelbeke",
+    "street": "Gentsesteenweg 53",
+    "postal_code": "8530",
+    "region": null,
+    "latitude": 50.861508,
+    "longitude": 3.3193793,
+    "phone": null,
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Puerto%20Marino&query_place_id=ChIJiSx7AQU7w0cRj9Er32GGiyM",
+    "open_hours_json": null,
+    "review_count": 30,
+    "rating": 3.6,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNt76jMgRoBksLt6968-tgXad-R6EWwHtLgRO5aRQP_qnpRrhQSYWZKoDZT1T7xEEeeeF_8FF3NGkBS53HxEbvNzw6Qs3xwiWP5KGNvjfHO1ncSyWWNTe0VBFiKPPLUNvMWK_QEYl3j03l=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNt76jMgRoBksLt6968-tgXad-R6EWwHtLgRO5aRQP_qnpRrhQSYWZKoDZT1T7xEEeeeF_8FF3NGkBS53HxEbvNzw6Qs3xwiWP5KGNvjfHO1ncSyWWNTe0VBFiKPPLUNvMWK_QEYl3j03l=w1000-h750-no",
+    "source_query": "Fish restaurant in Waregem, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJuzO0fpA7w0cRmneR_7EDy4A",
+    "name": "Sai Baba Food",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Harelbeke",
+    "address": "Sai Baba Food, Kortrijksesteenweg 25, 8530 Harelbeke",
+    "street": "Kortrijksesteenweg 25",
+    "postal_code": "8530",
+    "region": null,
+    "latitude": 50.8512278,
+    "longitude": 3.3041465,
+    "phone": "0489 45 37 21",
+    "website": "https://www.facebook.com/SaiBabaVoeding",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sai%20Baba%20Food&query_place_id=ChIJuzO0fpA7w0cRmneR_7EDy4A",
+    "open_hours_json": {
+      "Monday": [
+        "8 am–8 pm"
+      ],
+      "Tuesday": [
+        "8 am–8 pm"
+      ],
+      "Wednesday": [
+        "Closed"
+      ],
+      "Thursday": [
+        "8 am–8 pm"
+      ],
+      "Friday": [
+        "8 am–9 pm"
+      ],
+      "Saturday": [
+        "8 am–8 pm"
+      ],
+      "Sunday": [
+        "8 am–8 pm"
+      ]
+    },
+    "review_count": 39,
+    "rating": 4.3,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfMM_P1_Okz1k_k1oDIXYryosPIP9fD2xTo91najoF_T6d2E4YN2pDUtXXWy6DOs6GNLHkcucWc2A55wndZsSTT8a4hgbY0xJaVVRNwBoYSgxYX2792me2BFYhNLRcK3kLDhPSB7A=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfMM_P1_Okz1k_k1oDIXYryosPIP9fD2xTo91najoF_T6d2E4YN2pDUtXXWy6DOs6GNLHkcucWc2A55wndZsSTT8a4hgbY0xJaVVRNwBoYSgxYX2792me2BFYhNLRcK3kLDhPSB7A=w1000-h750-no",
+    "source_query": "Hypermarket in Harelbeke, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJizI8Ups7w0cRktR9xuAEuzQ",
+    "name": "Scalini",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Harelbeke",
+    "address": "Scalini, Gulden-Sporenstraat 84, 8530 Harelbeke",
+    "street": "Gulden-Sporenstraat 84",
+    "postal_code": "8530",
+    "region": null,
+    "latitude": 50.846405999999995,
+    "longitude": 3.3056929999999998,
+    "phone": "056 40 35 00",
+    "website": "http://gratis-4260664.jouweb.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Scalini&query_place_id=ChIJizI8Ups7w0cRktR9xuAEuzQ",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "12–2 pm",
+        "7–8:30 pm"
+      ],
+      "Wednesday": [
+        "12–2 pm",
+        "7–8:30 pm"
+      ],
+      "Thursday": [
+        "12–2 pm",
+        "7–8:30 pm"
+      ],
+      "Friday": [
+        "12–2 pm",
+        "7–8:30 pm"
+      ],
+      "Saturday": [
+        "7–9:30 pm"
+      ],
+      "Sunday": [
+        "12–3:30 pm"
+      ]
+    },
+    "review_count": 51,
+    "rating": 4.3,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdN6Q7LAp8Gb4irV3I1uZs1KBjsiUAuN0xV7HMITGKiH8UXmCtcXzxCVmJvTh7bM_m3YehTNY-v1PvBkPKyjLnHuv1CJCDemZU4nDuIjX6mt0jTrxnCkG8FaJqkTbP3_QuLksnj=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdN6Q7LAp8Gb4irV3I1uZs1KBjsiUAuN0xV7HMITGKiH8UXmCtcXzxCVmJvTh7bM_m3YehTNY-v1PvBkPKyjLnHuv1CJCDemZU4nDuIjX6mt0jTrxnCkG8FaJqkTbP3_QuLksnj=w1000-h750-no",
+    "source_query": "Halal restaurant in Harelbeke, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJsSHfP4g7w0cRpFQTq8cOrZ0",
+    "name": "Slagerij Andalousia Halal",
+    "type": "butcher",
+    "category": "butcher",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Harelbeke",
+    "address": "Slagerij Andalousia Halal, Schoolstraat 62/76, 8530 Harelbeke",
+    "street": "Schoolstraat 62/76",
+    "postal_code": "8530",
+    "region": null,
+    "latitude": 50.8518852,
+    "longitude": 3.3176874,
+    "phone": "0493 92 67 40",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Slagerij%20Andalousia%20Halal&query_place_id=ChIJsSHfP4g7w0cRpFQTq8cOrZ0",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfD7Ksfe-ciNdP84RLp7ET86Npv4uvfqIE0yjB3MKqdk0gGZbObN5cRDzs6lg1VKgDOgZ4MNzQiY9A4Y-tQ02ptwEZNjyQyXCLEPZDYQctvWnM09OuHJt1oTFK_pM9Ddr-N-KVv=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfD7Ksfe-ciNdP84RLp7ET86Npv4uvfqIE0yjB3MKqdk0gGZbObN5cRDzs6lg1VKgDOgZ4MNzQiY9A4Y-tQ02ptwEZNjyQyXCLEPZDYQctvWnM09OuHJt1oTFK_pM9Ddr-N-KVv=w1000-h750-no",
+    "rating": 4.5,
+    "review_count": 62,
+    "verification_status": "VERIFIED",
+    "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJL4CEkpI7w0cRMYsHRdDHM5k",
+    "name": "Slagerij Dewa",
+    "type": "butcher",
+    "category": "butcher",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Harelbeke",
+    "address": "Slagerij Dewa, Stedestraat 1, 8530 Harelbeke",
+    "street": "Stedestraat 1",
+    "postal_code": "8530",
+    "region": null,
+    "latitude": 50.8593117,
+    "longitude": 3.3062655,
+    "phone": "056 71 11 50",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Slagerij%20Dewa&query_place_id=ChIJL4CEkpI7w0cRMYsHRdDHM5k",
+    "open_hours_json": {
+      "Monday": [
+        "8 am–12:30 pm",
+        "2:30–6:30 pm"
+      ],
+      "Tuesday": [
+        "8 am–12:30 pm",
+        "2:30–6:30 pm"
+      ],
+      "Wednesday": [
+        "8 am–12:30 pm",
+        "2:30–6:30 pm"
+      ],
+      "Thursday": [
+        "Closed"
+      ],
+      "Friday": [
+        "8 am–12:30 pm",
+        "2:30–6:30 pm"
+      ],
+      "Saturday": [
+        "8 am–12:30 pm",
+        "2:30–6 pm"
+      ],
+      "Sunday": [
+        "8 am–12:30 pm"
+      ]
+    },
+    "review_count": 75,
+    "rating": 4.8,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfs62HJp8A7qV9VR_C1N7UMTL4QUDw001K29H8vCjFH7aG53YTIJjmvNNg-7e22Eh1PUY7CfW7o8PRqwEI6pk3NPCcrp1ban5iT6J0l1EVGNLBVQ3fna9I-AWrDXgihVGjxTXJ9=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfs62HJp8A7qV9VR_C1N7UMTL4QUDw001K29H8vCjFH7aG53YTIJjmvNNg-7e22Eh1PUY7CfW7o8PRqwEI6pk3NPCcrp1ban5iT6J0l1EVGNLBVQ3fna9I-AWrDXgihVGjxTXJ9=w1000-h750-no",
+    "source_query": "Halal restaurant in Harelbeke, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJDehA0D87w0cRRMlzdEuUd8U",
+    "name": "Slagerij nofal",
+    "type": "butcher",
+    "category": "butcher",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Harelbeke",
+    "address": "Slagerij nofal, Veldstraat 69, 8530 Harelbeke",
+    "street": "Veldstraat 69",
+    "postal_code": "8530",
+    "region": null,
+    "latitude": 50.852917899999994,
+    "longitude": 3.3137648,
+    "phone": "0493 44 66 40",
+    "website": "https://slagerijnofal.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Slagerij%20nofal&query_place_id=ChIJDehA0D87w0cRRMlzdEuUd8U",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfe3UHNXECVQhkKmxZr-W5CGf3Wqrz9a08OEcPx-Xfe_76xrCPOccXolZCkPOLZpJLF2u8TD6tsm3B1QPZzneOyrl2kZ2ikuB3z0lctN-u6GkKxhe6V5egcSZudWHOLJaXkqKCWmL8aCmk=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfe3UHNXECVQhkKmxZr-W5CGf3Wqrz9a08OEcPx-Xfe_76xrCPOccXolZCkPOLZpJLF2u8TD6tsm3B1QPZzneOyrl2kZ2ikuB3z0lctN-u6GkKxhe6V5egcSZudWHOLJaXkqKCWmL8aCmk=w1000-h750-no",
+    "rating": 4.2,
+    "review_count": 141,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJ17RZ5yo6w0cRnpipgj0jUr8",
+    "name": "Supermarket Alvo",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Harelbeke",
+    "address": "Supermarket Alvo, Brugsesteenweg 9, 8531 Harelbeke",
+    "street": "Brugsesteenweg 9",
+    "postal_code": "8531",
+    "region": null,
+    "latitude": 50.8809471,
+    "longitude": 3.2718184,
+    "phone": null,
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Supermarket%20Alvo&query_place_id=ChIJ17RZ5yo6w0cRnpipgj0jUr8",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "8:30 am–6 pm"
+      ],
+      "Wednesday": [
+        "8:30 am–6 pm"
+      ],
+      "Thursday": [
+        "8:30 am–6 pm"
+      ],
+      "Friday": [
+        "8:30 am–6 pm"
+      ],
+      "Saturday": [
+        "8:30 am–6 pm"
+      ],
+      "Sunday": [
+        "8:30 am–12 pm"
+      ]
+    },
+    "review_count": 78,
+    "rating": 4.5,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdf8Gi-LD1wL771jHPdYinJWCK6Z7VM77NsJCqiQG8v_L-eSb3Pt62RGmm-NQBOQqwdBpwbnkzSjxXXqIuCNujdR2Zm0V957-TGHQVGzy4nTC_Eu5Xymh9hNeMGKVyT2bcZnjcJOg=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdf8Gi-LD1wL771jHPdYinJWCK6Z7VM77NsJCqiQG8v_L-eSb3Pt62RGmm-NQBOQqwdBpwbnkzSjxXXqIuCNujdR2Zm0V957-TGHQVGzy4nTC_Eu5Xymh9hNeMGKVyT2bcZnjcJOg=w1000-h750-no",
+    "source_query": "Hypermarket in Harelbeke, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ3-1yrwo8w0cRw93w9MhnIKs",
+    "name": "Viscentrale Fieret Harelbeke",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Harelbeke",
+    "address": "Viscentrale Fieret Harelbeke, Gentsesteenweg 104, 8530 Harelbeke",
+    "street": "Gentsesteenweg 104",
+    "postal_code": "8530",
+    "region": null,
+    "latitude": 50.8613624,
+    "longitude": 3.3223559999999996,
+    "phone": "056 68 18 18",
+    "website": "http://viscentralefieret.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Viscentrale%20Fieret%20Harelbeke&query_place_id=ChIJ3-1yrwo8w0cRw93w9MhnIKs",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "8 am–5 pm"
+      ],
+      "Wednesday": [
+        "8 am–5 pm"
+      ],
+      "Thursday": [
+        "8 am–5 pm"
+      ],
+      "Friday": [
+        "8 am–5 pm"
+      ],
+      "Saturday": [
+        "8 am–4 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 855,
+    "rating": 4.4,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeh7d37lnPr54yUQ2brD3QCHYLhZTVArgknBH_i_TJeWBGr18SpVim0ckQU5m32Ecr3U5xQyJtAfqa62GHDS-ARpRithqM8gMe--aYD0jittQmDL3FwsSjZ8tny6kDs4gHbiv8t=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeh7d37lnPr54yUQ2brD3QCHYLhZTVArgknBH_i_TJeWBGr18SpVim0ckQU5m32Ecr3U5xQyJtAfqa62GHDS-ARpRithqM8gMe--aYD0jittQmDL3FwsSjZ8tny6kDs4gHbiv8t=w1000-h750-no",
+    "source_query": "Hypermarket in Harelbeke, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJuwYN2do7w0cRd8K1occCw-o",
+    "name": "Viterine Harelbeke",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Harelbeke",
+    "address": "Viterine Harelbeke, Kortrijksesteenweg 321, 8530 Harelbeke",
+    "street": "Kortrijksesteenweg 321",
+    "postal_code": "8530",
+    "region": null,
+    "latitude": 50.8417391,
+    "longitude": 3.2905028,
+    "phone": null,
+    "website": "https://www.viterine.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Viterine%20Harelbeke&query_place_id=ChIJuwYN2do7w0cRd8K1occCw-o",
+    "open_hours_json": null,
+    "review_count": 1,
+    "rating": 5.0,
+    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=sbnedKdB8DpwXFVHqZjxcw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=131.00795&pitch=0&thumbfov=w1000-h750-no",
+    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=sbnedKdB8DpwXFVHqZjxcw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=131.00795&pitch=0&thumbfov=w1000-h750-no",
+    "source_query": "Hypermarket in Kortrijk, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJIfrPjDA9w0cRAYsbVRWO4SU",
+    "name": "Vividu",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Harelbeke",
+    "address": "Vividu, Eikenstraat 90, 8530 Harelbeke",
+    "street": "Eikenstraat 90",
+    "postal_code": "8530",
+    "region": null,
+    "latitude": 50.8367704,
+    "longitude": 3.3178859999999997,
+    "phone": "0493 77 21 02",
+    "website": "http://www.vividu.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Vividu&query_place_id=ChIJIfrPjDA9w0cRAYsbVRWO4SU",
+    "open_hours_json": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "7–8 pm"
+      ],
+      "Wednesday": [
+        "12–1 pm",
+        "7–8 pm"
+      ],
+      "Thursday": [
+        "7–8 pm"
+      ],
+      "Friday": [
+        "12–1 pm",
+        "7–7:30 pm"
+      ],
+      "Saturday": [
+        "7–7:30 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 198,
+    "rating": 4.8,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLesfM41upHfw3mwLpvF8PCdfYl5n21iaIfeHJtoO3oqiJa6_po3Yt234SXb6qprcFiwWH5aCwkyz-wz8yVRt7di71_ckx-zovGkmm5CSXXsJg1nG9OC1gy8AKi0lqesC5FJjzUU6hW-kTs=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLesfM41upHfw3mwLpvF8PCdfYl5n21iaIfeHJtoO3oqiJa6_po3Yt234SXb6qprcFiwWH5aCwkyz-wz8yVRt7di71_ckx-zovGkmm5CSXXsJg1nG9OC1gy8AKi0lqesC5FJjzUU6hW-kTs=w1000-h750-no",
+    "source_query": "Fish restaurant in Kortrijk, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJ8VJUKpA7w0cRkrYC4CtjhCM",
+    "name": "Vof K.R.",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Harelbeke",
+    "address": "Vof K.R., Kortrijksestraat 45, 8530 Harelbeke",
+    "street": "Kortrijksestraat 45",
+    "postal_code": "8530",
+    "region": null,
+    "latitude": 50.8529914,
+    "longitude": 3.3064679999999997,
+    "phone": "056 49 39 50",
+    "website": null,
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Vof%20K.R.&query_place_id=ChIJ8VJUKpA7w0cRkrYC4CtjhCM",
+    "open_hours_json": null,
+    "review_count": 0,
+    "rating": null,
+    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=pWTYGvRcHPll4_J7a6fbHg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=127.35091&pitch=0&thumbfov=w1000-h750-no",
+    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=pWTYGvRcHPll4_J7a6fbHg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=127.35091&pitch=0&thumbfov=w1000-h750-no",
+    "source_query": "Hypermarket in Harelbeke, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJEymSiQs8w0cRXZ2g-AHobNA",
+    "name": "Wolfcarius",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Harelbeke",
+    "address": "Wolfcarius, Gentsesteenweg 103, 8530 Harelbeke",
+    "street": "Gentsesteenweg 103",
+    "postal_code": "8530",
+    "region": null,
+    "latitude": 50.864452899999996,
+    "longitude": 3.3253097,
+    "phone": "056 72 90 17",
+    "website": "https://www.rechtvanbijdeboer.be/wolfcarius-fruit-harelbeke",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wolfcarius&query_place_id=ChIJEymSiQs8w0cRXZ2g-AHobNA",
+    "open_hours_json": {
+      "Monday": [
+        "8 am–12:30 pm",
+        "1–6:30 pm"
+      ],
+      "Tuesday": [
+        "8 am–12:30 pm",
+        "1–6:30 pm"
+      ],
+      "Wednesday": [
+        "8 am–12:30 pm",
+        "1–6:30 pm"
+      ],
+      "Thursday": [
+        "8 am–12:30 pm",
+        "1–6:30 pm"
+      ],
+      "Friday": [
+        "8 am–12:30 pm",
+        "1–6:30 pm"
+      ],
+      "Saturday": [
+        "8 am–12:30 pm",
+        "1–5 pm"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "review_count": 172,
+    "rating": 4.5,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuNpMEq5m_YcUWGie91UgffC_LwhEBGArd1dZuyrDEdXs4ZSK0S9d11dBZSJ621nRSQvGYVVh_ZOAZdBSKBcYak3uVqaP7QaOphzy1hAQ5BijvCg3m2c6TTFttuDg24ytiqwU9Iw=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuNpMEq5m_YcUWGie91UgffC_LwhEBGArd1dZuyrDEdXs4ZSK0S9d11dBZSJ621nRSQvGYVVh_ZOAZdBSKBcYak3uVqaP7QaOphzy1hAQ5BijvCg3m2c6TTFttuDg24ytiqwU9Iw=w1000-h750-no",
+    "source_query": "Hypermarket in Harelbeke, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJXaQfoHghwUcR6ByiI_rNAmY",
+    "name": "7 Seven Kebap",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Hasselt",
+    "address": "7 Seven Kebap, Badderijstraat 23, 3500 Hasselt",
+    "street": "Badderijstraat 23",
+    "postal_code": "3500",
+    "region": null,
+    "latitude": 50.9321975,
+    "longitude": 5.3419485,
+    "phone": "011 24 35 30",
+    "website": "http://www.svnkebap.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=7%20Seven%20Kebap&query_place_id=ChIJXaQfoHghwUcR6ByiI_rNAmY",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdMpdALckY4vsJctaONkQt1xvEPKF8uBoStHtTjn3q2vc99Y7MgME8dTLUCbPEzIWhIr25ZEBsoydBH26vM8OwZZghqv3IDVORw_IVzwIXOO0oCYee5VDsFGXNdcGdqf8sbVSZs=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdMpdALckY4vsJctaONkQt1xvEPKF8uBoStHtTjn3q2vc99Y7MgME8dTLUCbPEzIWhIr25ZEBsoydBH26vM8OwZZghqv3IDVORw_IVzwIXOO0oCYee5VDsFGXNdcGdqf8sbVSZs=w1000-h750-no",
+    "rating": 4.0,
+    "review_count": 538,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
+    "place_id": "ChIJezdwQAkhwUcRmJn_8twJjvs",
+    "name": "AH G. Verwilghensingel",
+    "type": "hypermarket",
+    "category": "hypermarket",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Hasselt",
+    "address": "AH G. Verwilghensingel, Gouverneur Verwilghensingel 2D, 3500 Hasselt",
+    "street": "Gouverneur Verwilghensingel 2D",
+    "postal_code": "3500",
+    "region": null,
+    "latitude": 50.939755299999995,
+    "longitude": 5.3459252,
+    "phone": "011 48 75 85",
+    "website": "https://www.ah.be/winkel/3104",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=AH%20G.%20Verwilghensingel&query_place_id=ChIJezdwQAkhwUcRmJn_8twJjvs",
+    "open_hours_json": {
+      "Monday": [
+        "8 am–8 pm"
+      ],
+      "Tuesday": [
+        "8 am–8 pm"
+      ],
+      "Wednesday": [
+        "8 am–8 pm"
+      ],
+      "Thursday": [
+        "8 am–8 pm"
+      ],
+      "Friday": [
+        "8 am–8 pm"
+      ],
+      "Saturday": [
+        "8 am–8 pm"
+      ],
+      "Sunday": [
+        "8 am–8 pm"
+      ]
+    },
+    "review_count": 1390,
+    "rating": 4.3,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd5srWQpAnCjnBUvYBROqLhneGlYDj0RaUiExDV1u70oY5aAkE6MCFnASRoP3DMmvaLcCTn1EIRt1poqyhM-Up9bBHtCM9slwiLsz64UMouS7Dcthoj0jWhTZx7_akZ9YWp6DmI1g=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd5srWQpAnCjnBUvYBROqLhneGlYDj0RaUiExDV1u70oY5aAkE6MCFnASRoP3DMmvaLcCTn1EIRt1poqyhM-Up9bBHtCM9slwiLsz64UMouS7Dcthoj0jWhTZx7_akZ9YWp6DmI1g=w1000-h750-no",
+    "source_query": "Hypermarket in Genk, Flanders, BE",
+    "moderation_status": "approved",
+    "is_active": true,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null
+  },
+  {
+    "place_id": "ChIJo8_-JpAhwUcR2AW3pXGUPPA",
+    "name": "Air Tech Noodles",
+    "type": "restaurant",
+    "category": "restaurant",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Hasselt",
+    "address": "Air Tech Noodles, Vildersstraat 14, 3500 Hasselt",
+    "street": "Vildersstraat 14",
+    "postal_code": "3500",
+    "region": null,
+    "latitude": 50.937479599999996,
+    "longitude": 5.3419395,
+    "phone": "0488 88 88 88",
+    "website": "http://udoncom.be/",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Air%20Tech%20Noodles&query_place_id=ChIJo8_-JpAhwUcR2AW3pXGUPPA",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcYkKJ9YgDvKG9sM8VBwLJqReEJoFvDUkh17Nd5slTe3Zwv9TdNy7FFt6LjaV_CU_M0tJdYokAwIjsmeOwlKNMmF0tghX1Y2F_zL_EX2tWQ9U6enxUJzDmXGNFsE3nMyDUXE77RRbPAFX-N=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcYkKJ9YgDvKG9sM8VBwLJqReEJoFvDUkh17Nd5slTe3Zwv9TdNy7FFt6LjaV_CU_M0tJdYokAwIjsmeOwlKNMmF0tghX1Y2F_zL_EX2tWQ9U6enxUJzDmXGNFsE3nMyDUXE77RRbPAFX-N=w1000-h750-no",
+    "rating": 3.8,
+    "review_count": 89,
+    "verification_status": "UNVERIFIED",
+    "verification_evidence": null,
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
     "place_id": "ChIJPQ6gPH8hwUcRsKEoDh5Pzf8",
     "name": "Akropolis Hasselt",
     "type": "restaurant",
@@ -387,7 +1124,7 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfkjQp6BZkF2bHGrFvmJDEzVfG9ZulSGGUYGsLhdPQ05wI3NIy-B3lClz9GQtSlkVWpqVHQVEDGyjlmajaOsO35XMfnOEGU-WLgDx80FVGoOAY5Bq8y25iOwJeildjsf3xG6g8Ou5_zoQ-b=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfkjQp6BZkF2bHGrFvmJDEzVfG9ZulSGGUYGsLhdPQ05wI3NIy-B3lClz9GQtSlkVWpqVHQVEDGyjlmajaOsO35XMfnOEGU-WLgDx80FVGoOAY5Bq8y25iOwJeildjsf3xG6g8Ou5_zoQ-b=w1000-h750-no",
     "rating": 4.9,
-    "review_count": 616,
+    "review_count": 617,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null,
     "is_active": true,
@@ -410,8 +1147,8 @@
     "phone": "011 22 11 36",
     "website": "http://eethuislafamilia.be/",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cremerie%20Eethuis%20La%20Familia&query_place_id=ChIJayv9imghwUcRNhdoEtAFkGM",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcys_zrzBC9hqxU8CN8094kdV-17-5urpQp66QDmUBnrGdOXoNh0OA5E3HlMNiFPg5Qtbc_cUZBQ-Bb-96sNr864eeSe8AH_SWcdmUBRcNAKxUoENLIrqaQmxAII67AV5Zrb69O=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcys_zrzBC9hqxU8CN8094kdV-17-5urpQp66QDmUBnrGdOXoNh0OA5E3HlMNiFPg5Qtbc_cUZBQ-Bb-96sNr864eeSe8AH_SWcdmUBRcNAKxUoENLIrqaQmxAII67AV5Zrb69O=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfdn46FKu2DjQByGESLI0HoIfytL8nOy9MIFvCQBKUmhqFG9ASCh8qpMszbRJrGYMnyiwe6FRZUc0LQqBvCQIOgvXYXplw4CcChFhAs_0wTaIHpiquqfWS3wNlP1pb0y4g6kqJb=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfdn46FKu2DjQByGESLI0HoIfytL8nOy9MIFvCQBKUmhqFG9ASCh8qpMszbRJrGYMnyiwe6FRZUc0LQqBvCQIOgvXYXplw4CcChFhAs_0wTaIHpiquqfWS3wNlP1pb0y4g6kqJb=w1000-h750-no",
     "rating": 4.5,
     "review_count": 170,
     "verification_status": "UNVERIFIED",
@@ -592,7 +1329,7 @@
     "latitude": 50.9313569,
     "longitude": 5.3401621,
     "phone": "0499 37 75 28",
-    "website": "http://www.elassyl.be/",
+    "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=El%20Assyl&query_place_id=ChIJeYXoehMhwUcRm6mzbTzphC4",
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcwBdJ2iVYli-AnTFQwJkDkG8Sh_WH7kHLcSTp9Ih1rWiBAruDS83l2xya2j_VpjEf7CvV5DCT_nWCuarjvEmpnqN2hkylPhYavBiP5J4YrU1lO_8fCLX6Xky4pAQdwi8u0iY8XUg=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcwBdJ2iVYli-AnTFQwJkDkG8Sh_WH7kHLcSTp9Ih1rWiBAruDS83l2xya2j_VpjEf7CvV5DCT_nWCuarjvEmpnqN2hkylPhYavBiP5J4YrU1lO_8fCLX6Xky4pAQdwi8u0iY8XUg=w1000-h750-no",
@@ -1368,8 +2105,8 @@
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=O%27Tacos%20Hasselt&query_place_id=ChIJTe3xIrkhwUcRjmZWSwBFVA4",
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDwO1beSlVl8aKU2tpXugY22Rq2X0D4UEYgdrVQmqUgTj4U6IguCT7OURpZWNZAY6tGDhr2olt418LyPelqh3XOq1P9v4tiaeL4dy2dU9dC9ggp5I9y3UqbpqDyy3nny2j-WA1Mw=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDwO1beSlVl8aKU2tpXugY22Rq2X0D4UEYgdrVQmqUgTj4U6IguCT7OURpZWNZAY6tGDhr2olt418LyPelqh3XOq1P9v4tiaeL4dy2dU9dC9ggp5I9y3UqbpqDyy3nny2j-WA1Mw=w1000-h750-no",
-    "rating": 3.8,
-    "review_count": 208,
+    "rating": null,
+    "review_count": 0,
     "verification_status": "VERIFIED",
     "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
     "is_active": true,
@@ -1646,7 +2383,7 @@
     "latitude": 50.933290299999996,
     "longitude": 5.3331392,
     "phone": "011 18 29 81",
-    "website": "https://www.facebook.com/SHAAM-hasselt-183228582050630/",
+    "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Shaam%20Hasselt&query_place_id=ChIJ5WJfT9UjwUcRSzbqwl5LUU4",
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9m0w2mqstt7FHJNodCSdQ21ZviElTw44xBVCaufXG3gPFs13iz124GJqna5VxTDwUPMqBhc0fWmLEEdmzIjB-JonwvlXZ2azZazeZls6tszSCRJs9AXi4fYss_Ul6ANMXe3uu=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9m0w2mqstt7FHJNodCSdQ21ZviElTw44xBVCaufXG3gPFs13iz124GJqna5VxTDwUPMqBhc0fWmLEEdmzIjB-JonwvlXZ2azZazeZls6tszSCRJs9AXi4fYss_Ul6ANMXe3uu=w1000-h750-no",
@@ -1726,8 +2463,8 @@
     "phone": "011 23 33 47",
     "website": "https://www.facebook.com/SnackAydinHasselt/",
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Snack%20Aydin&query_place_id=ChIJRexS2n4hwUcRolSfuDdXeGY",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsX0i3kOcQIM8U43MCqMy7TXr_KYKoTOxrFqh1o1Mu3WJAqeHVq_N8QwTgQ6u-Bkl8W2IcZbHIrKJRoygVgw4NGzpn1EAGHpKam2Una0QBvddtcNVD5s2vSqJ3KZLCXdFuMo5MOw=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsX0i3kOcQIM8U43MCqMy7TXr_KYKoTOxrFqh1o1Mu3WJAqeHVq_N8QwTgQ6u-Bkl8W2IcZbHIrKJRoygVgw4NGzpn1EAGHpKam2Una0QBvddtcNVD5s2vSqJ3KZLCXdFuMo5MOw=w1000-h750-no",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeE3m1U-mqgcIjPAp4kvc3pR-VZmNsNsg5BznXKkymATdLuR-2S322MsI239c8XIgfu-rC_gopLPV_UUY1-OqlNi0ONnb0zp9Yy8Si0HTq_sYpyrNgAogaF9d7cZjvtJwP_tqb-FQ=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeE3m1U-mqgcIjPAp4kvc3pR-VZmNsNsg5BznXKkymATdLuR-2S322MsI239c8XIgfu-rC_gopLPV_UUY1-OqlNi0ONnb0zp9Yy8Si0HTq_sYpyrNgAogaF9d7cZjvtJwP_tqb-FQ=w1000-h750-no",
     "rating": 4.5,
     "review_count": 880,
     "verification_status": "UNVERIFIED",
@@ -2010,10 +2747,10 @@
     "phone": "011 24 24 73",
     "website": null,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=T%C3%BCrkmen%20Pide%20%26%20Kebap&query_place_id=ChIJQ3DKXAXZwEcRG4uJB5pGKO4",
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcKyLb8MonHia2xkdtfhmgXfFSiws27gUeqe3RJyS744jS1WWahAN7gZ-0tz1tZmTZQFhf5Fxg2juH5B9E_5FpDo-TS3AQHla10Fe7lnt_8EwriHPgYCUXbYCZMyOX6K0bc9tkS=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcKyLb8MonHia2xkdtfhmgXfFSiws27gUeqe3RJyS744jS1WWahAN7gZ-0tz1tZmTZQFhf5Fxg2juH5B9E_5FpDo-TS3AQHla10Fe7lnt_8EwriHPgYCUXbYCZMyOX6K0bc9tkS=w1000-h750-no",
-    "rating": 4.4,
-    "review_count": 470,
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLebGvxrI4J4mwQuvzFIxLd41fI0lzTZb-QO8wRt2iTwwNlwTLfYmE8yoXb5T5jjS1CBtYFXrCukeaXqHq7VU-OB15ntotMmFoGHhOH-1Jp4mvtRMR-C32iV2TRp7wfi4-ZNvSbM=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLebGvxrI4J4mwQuvzFIxLd41fI0lzTZb-QO8wRt2iTwwNlwTLfYmE8yoXb5T5jjS1CBtYFXrCukeaXqHq7VU-OB15ntotMmFoGHhOH-1Jp4mvtRMR-C32iV2TRp7wfi4-ZNvSbM=w1000-h750-no",
+    "rating": null,
+    "review_count": 0,
     "verification_status": "UNVERIFIED",
     "verification_evidence": null,
     "is_active": true,
@@ -7120,6 +7857,32 @@
     "verification_evidence": null
   },
   {
+    "place_id": "ChIJTQHgONjxwEcRxBmGuKz77AU",
+    "name": "Boucherie Deniz Halal",
+    "type": "butcher",
+    "category": "butcher",
+    "country": "BE",
+    "country_code": "BE",
+    "city": "Herstal",
+    "address": "Boucherie Deniz Halal, Rue du Grand Puits 89, 4040 Herstal",
+    "street": "Rue du Grand Puits 89",
+    "postal_code": "4040",
+    "region": null,
+    "latitude": 50.673188599999996,
+    "longitude": 5.6399051,
+    "phone": "0488 25 60 67",
+    "website": "https://www.instagram.com/boucheriedeniz?igsh=eHM5bmFhbDRndHMw&utm_source=qr",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Boucherie%20Deniz%20Halal&query_place_id=ChIJTQHgONjxwEcRxBmGuKz77AU",
+    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeq9ftf6XpBkJsY8I8j7uRXMw5DPaVZ5XfflBid0JG0oPzsnL-6qOBE8Kl6R-ciuvWv8Vc3MZx1JJ_BEzA4K1Q4tz8QGRMPXsSdIz1tsJRMsjThfqSTrezYY83iAQU5r94i1FLddUKr-FvM=w1000-h750-no",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeq9ftf6XpBkJsY8I8j7uRXMw5DPaVZ5XfflBid0JG0oPzsnL-6qOBE8Kl6R-ciuvWv8Vc3MZx1JJ_BEzA4K1Q4tz8QGRMPXsSdIz1tsJRMsjThfqSTrezYY83iAQU5r94i1FLddUKr-FvM=w1000-h750-no",
+    "rating": 5.0,
+    "review_count": 19,
+    "verification_status": "VERIFIED",
+    "verification_evidence": "Explicit Halal keyword indicators in listing metadata",
+    "is_active": true,
+    "moderation_status": "approved"
+  },
+  {
     "place_id": "ChIJ-R_I_PjwwEcRlwYLDALAnQM",
     "name": "Boucherie Hallal",
     "type": "butcher",
@@ -9607,984 +10370,6 @@
     "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfvZAJshHJcJmPYC0vCw2J0OhUkCzvfzVKTqLS6lvn3_McxcmeNyXYG6GWpIvSjMlCXpYlaW2itXXl33zAU1g5zXZ6y-nz7dn3wjwmv7FJsMeYo0p0DaUbrmapx4cYucXLlYwPArg=w1000-h750-no",
     "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfvZAJshHJcJmPYC0vCw2J0OhUkCzvfzVKTqLS6lvn3_McxcmeNyXYG6GWpIvSjMlCXpYlaW2itXXl33zAU1g5zXZ6y-nz7dn3wjwmv7FJsMeYo0p0DaUbrmapx4cYucXLlYwPArg=w1000-h750-no",
     "source_query": "Hypermarket in Liers, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJ5a07s8D6wEcRmZAYCh80ADM",
-    "name": "Super Tagada",
-    "type": "hypermarket",
-    "category": "hypermarket",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herstal",
-    "address": "Super Tagada, Rue Provinciale 84, 4042 Herstal",
-    "street": "Rue Provinciale 84",
-    "postal_code": "4042",
-    "region": null,
-    "latitude": 50.6951416,
-    "longitude": 5.5658942,
-    "phone": "04 278 51 04",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Super%20Tagada&query_place_id=ChIJ5a07s8D6wEcRmZAYCh80ADM",
-    "open_hours_json": {
-      "Monday": [
-        "12–7 pm"
-      ],
-      "Tuesday": [
-        "9 am–7 pm"
-      ],
-      "Wednesday": [
-        "9 am–7 pm"
-      ],
-      "Thursday": [
-        "9 am–7 pm"
-      ],
-      "Friday": [
-        "9 am–7 pm"
-      ],
-      "Saturday": [
-        "9 am–7 pm"
-      ],
-      "Sunday": [
-        "9 am–12 pm"
-      ]
-    },
-    "review_count": 6,
-    "rating": 4.2,
-    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=yTPpIRx8zs_zXHShBibiyg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=108.408585&pitch=0&thumbfov=w1000-h750-no",
-    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=yTPpIRx8zs_zXHShBibiyg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=108.408585&pitch=0&thumbfov=w1000-h750-no",
-    "source_query": "Hypermarket in Liers, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJNUT6BOrxwEcRKqjByS69DkU",
-    "name": "Sushi Hut",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herstal",
-    "address": "Sushi Hut, Pl. Jean Jaurès 5, 4040 Herstal",
-    "street": "Pl. Jean Jaurès 5",
-    "postal_code": "4040",
-    "region": null,
-    "latitude": 50.6658991,
-    "longitude": 5.6297999999999995,
-    "phone": "0487 63 96 88",
-    "website": "https://sushihut.be/fr",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sushi%20Hut&query_place_id=ChIJNUT6BOrxwEcRKqjByS69DkU",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "11 am–2:30 pm",
-        "5–10 pm"
-      ],
-      "Thursday": [
-        "11 am–2:30 pm",
-        "5–10 pm"
-      ],
-      "Friday": [
-        "11 am–2:30 pm",
-        "5–10 pm"
-      ],
-      "Saturday": [
-        "11 am–2:30 pm",
-        "5–10 pm"
-      ],
-      "Sunday": [
-        "11 am–2:30 pm",
-        "5–10 pm"
-      ]
-    },
-    "review_count": 91,
-    "rating": 4.4,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeB48TDsjuNPBevgfGnLj2JnCVHWRmcVims9pxWAV4Vrxd-Bdu-8OOKv65tdfeVD8_fB6DZbCMotuAdqPCT-9qlv_ef7Yb43FpeQGkMyDPFgZP1XP2auI1qTW54IZrbQ1B1a2E8=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeB48TDsjuNPBevgfGnLj2JnCVHWRmcVims9pxWAV4Vrxd-Bdu-8OOKv65tdfeVD8_fB6DZbCMotuAdqPCT-9qlv_ef7Yb43FpeQGkMyDPFgZP1XP2auI1qTW54IZrbQ1B1a2E8=w1000-h750-no",
-    "source_query": "Fish restaurant in Herstal, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJV-INhIeMwEcRjciZqFUQAx0",
-    "name": "Trendy Foods Belgium SA",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herstal",
-    "address": "Trendy Foods Belgium SA, Rue du Fond des Fourches 23D, 4041 Herstal",
-    "street": "Rue du Fond des Fourches 23D",
-    "postal_code": "4041",
-    "region": null,
-    "latitude": 50.681213299999996,
-    "longitude": 5.5814262,
-    "phone": "087 32 18 88",
-    "website": "https://www.trendyfoods.com/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Trendy%20Foods%20Belgium%20SA&query_place_id=ChIJV-INhIeMwEcRjciZqFUQAx0",
-    "open_hours_json": {
-      "Monday": [
-        "8 am–3:30 pm"
-      ],
-      "Tuesday": [
-        "8 am–3:30 pm"
-      ],
-      "Wednesday": [
-        "8 am–3:30 pm"
-      ],
-      "Thursday": [
-        "8 am–3:30 pm"
-      ],
-      "Friday": [
-        "8 am–1 pm"
-      ],
-      "Saturday": [
-        "Closed"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 99,
-    "rating": 4.1,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYUMydXct-VZB1pP-Ly8XwNSsqOWCthDfMZh6CVbSwyiMDFozOxLnDhxgVkx-oEm2pct5Hat_tWAav4b1mcmO3akaNPSiahrstbPeIMsCSVaffK6-_nPoTN5exHwRWu3Cm3rRc=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYUMydXct-VZB1pP-Ly8XwNSsqOWCthDfMZh6CVbSwyiMDFozOxLnDhxgVkx-oEm2pct5Hat_tWAav4b1mcmO3akaNPSiahrstbPeIMsCSVaffK6-_nPoTN5exHwRWu3Cm3rRc=w1000-h750-no",
-    "source_query": "Hypermarket in Liers, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJeY2701PwwEcRJnYf95Spy2I",
-    "name": "Un Cent - Herstal",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herstal",
-    "address": "Un Cent - Herstal, Rue Célestin Demblon 181, 4040 Herstal",
-    "street": "Rue Célestin Demblon 181",
-    "postal_code": "4040",
-    "region": null,
-    "latitude": 50.676327799999996,
-    "longitude": 5.6324377,
-    "phone": "04 262 59 74",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Un%20Cent%20-%20Herstal&query_place_id=ChIJeY2701PwwEcRJnYf95Spy2I",
-    "open_hours_json": {
-      "Monday": [
-        "11:30 am–10 pm"
-      ],
-      "Tuesday": [
-        "11:30 am–10 pm"
-      ],
-      "Wednesday": [
-        "11:30 am–10 pm"
-      ],
-      "Thursday": [
-        "11:30 am–10 pm"
-      ],
-      "Friday": [
-        "11:30 am–10 pm"
-      ],
-      "Saturday": [
-        "11:30 am–10 pm"
-      ],
-      "Sunday": [
-        "11:30 am–10 pm"
-      ]
-    },
-    "review_count": 289,
-    "rating": 3.9,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdxS7sPj7m-U7t6L5onPjk7G8dHnuqdQcWdNN5eAlgB4IdK2UQSHIsozN6OHnKyldHR0UnErVLcx7ErsegUOVfHM91wyNOw-qWsib8QzFHf3tNEO-yxmYwymmRAiNtSjHEHECfmMjy2mVP_=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdxS7sPj7m-U7t6L5onPjk7G8dHnuqdQcWdNN5eAlgB4IdK2UQSHIsozN6OHnKyldHR0UnErVLcx7ErsegUOVfHM91wyNOw-qWsib8QzFHf3tNEO-yxmYwymmRAiNtSjHEHECfmMjy2mVP_=w1000-h750-no",
-    "source_query": "Halal restaurant in Herstal, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJTbsQzbLxwEcR-7xppiFPmTM",
-    "name": "Wok Herstal",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herstal",
-    "address": "Wok Herstal, Rue du Pré Wigy 2, 4040 Herstal",
-    "street": "Rue du Pré Wigy 2",
-    "postal_code": "4040",
-    "region": null,
-    "latitude": 50.679921799999995,
-    "longitude": 5.6419258999999995,
-    "phone": "04 264 54 99",
-    "website": "http://www.wokherstal.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Wok%20Herstal&query_place_id=ChIJTbsQzbLxwEcR-7xppiFPmTM",
-    "open_hours_json": {
-      "Monday": [
-        "12–2:30 pm",
-        "6–10:30 pm"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "12–2:30 pm",
-        "6–10:30 pm"
-      ],
-      "Thursday": [
-        "12–2:30 pm",
-        "6–10:30 pm"
-      ],
-      "Friday": [
-        "12–2:30 pm",
-        "6–10:30 pm"
-      ],
-      "Saturday": [
-        "12–2:30 pm",
-        "6–10:30 pm"
-      ],
-      "Sunday": [
-        "12–2:30 pm",
-        "6–10:30 pm"
-      ]
-    },
-    "review_count": 1199,
-    "rating": 3.9,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcY_KrZiER4aDL_3McjX1ycFcbsDbho-f5lAqLwKPMUhE-tw7xTseWODCne8an9p1Lvp2SbpoWJiFAUjisHI7CZFHj3FruRsNeEzerIdstWIa8GLXuFO1lJ9T5-yMFvRrwdzPUW=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcY_KrZiER4aDL_3McjX1ycFcbsDbho-f5lAqLwKPMUhE-tw7xTseWODCne8an9p1Lvp2SbpoWJiFAUjisHI7CZFHj3FruRsNeEzerIdstWIa8GLXuFO1lJ9T5-yMFvRrwdzPUW=w1000-h750-no",
-    "source_query": "Halal restaurant in Herstal, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJZ0wHxIz7wEcRU6OBWCKTPm4",
-    "name": "maison l'ocean",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herstal",
-    "address": "maison l'ocean, Rue Provinciale 99, 4042 Herstal",
-    "street": "Rue Provinciale 99",
-    "postal_code": "4042",
-    "region": null,
-    "latitude": 50.6952733,
-    "longitude": 5.5657067,
-    "phone": "04 278 31 92",
-    "website": "https://www.locean.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=maison%20l%27ocean&query_place_id=ChIJZ0wHxIz7wEcRU6OBWCKTPm4",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "1–6:30 pm"
-      ],
-      "Wednesday": [
-        "8:30 am–6:30 pm"
-      ],
-      "Thursday": [
-        "8:30 am–6:30 pm"
-      ],
-      "Friday": [
-        "8:30 am–6:30 pm"
-      ],
-      "Saturday": [
-        "8:30 am–4:30 pm"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 2,
-    "rating": 5.0,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdhB3FDht4nGievdzwSIsWcjs9jTeeZN55IDvnwcSHXsl45-_oDAI3IysqY7iKU5vhPTGeNJCswLl-2PU0VhUg1gSRuHyp6mJlWSdoGmDRisNBHS7Zy1ZKBb7JhChc2f3wLdepMaBBH5kIV=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdhB3FDht4nGievdzwSIsWcjs9jTeeZN55IDvnwcSHXsl45-_oDAI3IysqY7iKU5vhPTGeNJCswLl-2PU0VhUg1gSRuHyp6mJlWSdoGmDRisNBHS7Zy1ZKBb7JhChc2f3wLdepMaBBH5kIV=w1000-h750-no",
-    "source_query": "Fish restaurant in Liers, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJ48P5Il_wwEcRzDYHkarcqqI",
-    "name": "Özkim Supermarché",
-    "type": "hypermarket",
-    "category": "hypermarket",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herstal",
-    "address": "Özkim Supermarché, Rue Louis Demeuse 78, 4040 Herstal",
-    "street": "Rue Louis Demeuse 78",
-    "postal_code": "4040",
-    "region": null,
-    "latitude": 50.677092699999996,
-    "longitude": 5.6327647999999995,
-    "phone": "0485 55 20 97",
-    "website": "http://herstal-commerce.be/index.php/item/ozkim-sprl/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%C3%96zkim%20Supermarch%C3%A9&query_place_id=ChIJ48P5Il_wwEcRzDYHkarcqqI",
-    "open_hours_json": {
-      "Monday": [
-        "6 am–8 pm"
-      ],
-      "Tuesday": [
-        "6 am–8 pm"
-      ],
-      "Wednesday": [
-        "6 am–8 pm"
-      ],
-      "Thursday": [
-        "6 am–8 pm"
-      ],
-      "Friday": [
-        "6 am–8 pm"
-      ],
-      "Saturday": [
-        "6 am–8 pm"
-      ],
-      "Sunday": [
-        "7 am–8 pm"
-      ]
-    },
-    "review_count": 135,
-    "rating": 4.2,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc4-3P4nsLiAxU9qtbwZ_iYADLs21HaLppJRWpsvABLk6y4aSZuA5GvPqSgfEB9-8EtzTkwjQqrfNhW2HGQubmT246TWZsQU6MszN_sCvTPtw9az-ZXWdok78quGL9ZVpOJipA=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc4-3P4nsLiAxU9qtbwZ_iYADLs21HaLppJRWpsvABLk6y4aSZuA5GvPqSgfEB9-8EtzTkwjQqrfNhW2HGQubmT246TWZsQU6MszN_sCvTPtw9az-ZXWdok78quGL9ZVpOJipA=w1000-h750-no",
-    "source_query": "Hypermarket in Liers, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJea8bB1XzwEcRQPurk884tmA",
-    "name": "Aux Etangs de la Vieille Ferme",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herve",
-    "address": "Aux Etangs de la Vieille Ferme, Maison du Bois 66, 4651 Herve",
-    "street": "Maison du Bois 66",
-    "postal_code": "4651",
-    "region": null,
-    "latitude": 50.6196821,
-    "longitude": 5.7810291,
-    "phone": "087 67 49 19",
-    "website": "https://www.auxetangsdelavieilleferme.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Aux%20Etangs%20de%20la%20Vieille%20Ferme&query_place_id=ChIJea8bB1XzwEcRQPurk884tmA",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "12–2 pm",
-        "6:30–9:30 pm"
-      ],
-      "Friday": [
-        "12–2 pm",
-        "6:30–9:30 pm"
-      ],
-      "Saturday": [
-        "6:30–9:30 pm"
-      ],
-      "Sunday": [
-        "12–2 pm",
-        "7–9:30 pm"
-      ]
-    },
-    "review_count": 560,
-    "rating": 4.6,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfqf4sLF6QiYmlUyUS4k50Ykq7HLtKvD4_M639Vk4lDNF5xrsN6O7qvaVKIz_tJHB4LochbbMAzElmS4gpCuVFwM8aLJmX5zTiBcg14qjfdzgXRXzLXiy4vxiYULXKZYS4HlFEq=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfqf4sLF6QiYmlUyUS4k50Ykq7HLtKvD4_M639Vk4lDNF5xrsN6O7qvaVKIz_tJHB4LochbbMAzElmS4gpCuVFwM8aLJmX5zTiBcg14qjfdzgXRXzLXiy4vxiYULXKZYS4HlFEq=w1000-h750-no",
-    "source_query": "Fish restaurant in Herve, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJq_40CgCNwEcRtLId4q_M6MQ",
-    "name": "Barber Herve",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herve",
-    "address": "Barber Herve, Pl. de l'Hotel de Ville 14, 4650 Herve",
-    "street": "Pl. de l'Hotel de Ville 14",
-    "postal_code": "4650",
-    "region": null,
-    "latitude": 50.639463,
-    "longitude": 5.7942051,
-    "phone": "0466 40 62 70",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Barber%20Herve&query_place_id=ChIJq_40CgCNwEcRtLId4q_M6MQ",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "9:30 am–6:30 pm"
-      ],
-      "Wednesday": [
-        "9:30 am–6:30 pm"
-      ],
-      "Thursday": [
-        "9:30 am–6:30 pm"
-      ],
-      "Friday": [
-        "9:30 am–6:30 pm"
-      ],
-      "Saturday": [
-        "9:30 am–6:30 pm"
-      ],
-      "Sunday": [
-        "10 am–6:30 pm"
-      ]
-    },
-    "review_count": 99,
-    "rating": 5.0,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLefw9E0bRfT8xDI_jLX0USE4EjrkVb7Lm8FWvBuKJpPb_p8Cd8zQRjsc7y_uq7sPTNDJqSsEqBEUiIYnGKuGvqaZWVKzlmmK3mEThr6wc_IKILLqzPDbGqYwkF2-iwgddWxFuLWVxuvCohi=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLefw9E0bRfT8xDI_jLX0USE4EjrkVb7Lm8FWvBuKJpPb_p8Cd8zQRjsc7y_uq7sPTNDJqSsEqBEUiIYnGKuGvqaZWVKzlmmK3mEThr6wc_IKILLqzPDbGqYwkF2-iwgddWxFuLWVxuvCohi=w1000-h750-no",
-    "source_query": "Pharmacy in Herve, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJMQIq3mTzwEcRl6D0IjIcpvE",
-    "name": "Collect&Go Herve",
-    "type": "hypermarket",
-    "category": "hypermarket",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herve",
-    "address": "Collect&Go Herve, Outre-Cour 37, 4651 Herve",
-    "street": "Outre-Cour 37",
-    "postal_code": "4651",
-    "region": null,
-    "latitude": 50.6375369,
-    "longitude": 5.7753482,
-    "phone": "02 363 50 05",
-    "website": "https://www.collectandgo.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Collect%26Go%20Herve&query_place_id=ChIJMQIq3mTzwEcRl6D0IjIcpvE",
-    "open_hours_json": {
-      "Monday": [
-        "8 am–8 pm"
-      ],
-      "Tuesday": [
-        "8 am–8 pm"
-      ],
-      "Wednesday": [
-        "8 am–8 pm"
-      ],
-      "Thursday": [
-        "8 am–8 pm"
-      ],
-      "Friday": [
-        "8 am–9 pm"
-      ],
-      "Saturday": [
-        "8 am–8 pm"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 1,
-    "rating": 5.0,
-    "thumbnail_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=pMwY9MDpHpqwNJVqJjB8rg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=147.93748&pitch=0.86095417&thumbfov=w1000-h750-no",
-    "image_url": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=pMwY9MDpHpqwNJVqJjB8rg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=147.93748&pitch=0.86095417&thumbfov=w1000-h750-no",
-    "source_query": "Hypermarket in Herve, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJvWCJiMmMwEcR6ZTCkyJHTb8",
-    "name": "Comme Chez Moi",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herve",
-    "address": "Comme Chez Moi, Rue Gustave Taillard 10, 4650 Herve",
-    "street": "Rue Gustave Taillard 10",
-    "postal_code": "4650",
-    "region": null,
-    "latitude": 50.641318899999995,
-    "longitude": 5.7936849,
-    "phone": "087 68 19 92",
-    "website": "https://www.facebook.com/commechezmoiherve/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Comme%20Chez%20Moi&query_place_id=ChIJvWCJiMmMwEcR6ZTCkyJHTb8",
-    "open_hours_json": {
-      "Monday": [
-        "11:30 am–2 pm"
-      ],
-      "Tuesday": [
-        "11:30 am–2 pm"
-      ],
-      "Wednesday": [
-        "11:30 am–2 pm",
-        "6–9 pm"
-      ],
-      "Thursday": [
-        "11:30 am–2 pm",
-        "6–9 pm"
-      ],
-      "Friday": [
-        "11:30 am–2 pm",
-        "6–9 pm"
-      ],
-      "Saturday": [
-        "Closed"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 204,
-    "rating": 4.6,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLccTRWdkuVl7yBPVjzkntIx4cnTupwjKVFm0xJO4EJ-i50UwfEq_xtMXDdi_yEz1Op2Yattcy5N9BMD8jI3tjOK8ZDrFkE6tPKkgWgVifAWrxcCrYYApc6WOLPN2nBj8zr_fOxF=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLccTRWdkuVl7yBPVjzkntIx4cnTupwjKVFm0xJO4EJ-i50UwfEq_xtMXDdi_yEz1Op2Yattcy5N9BMD8jI3tjOK8ZDrFkE6tPKkgWgVifAWrxcCrYYApc6WOLPN2nBj8zr_fOxF=w1000-h750-no",
-    "source_query": "Moroccan restaurant in Herve, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJyZrq6K-NwEcRSX6ISvB78ZE",
-    "name": "Cuisine Authentique",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herve",
-    "address": "Cuisine Authentique, Rue de Verviers 97b, 4650 Herve",
-    "street": "Rue de Verviers 97b",
-    "postal_code": "4650",
-    "region": null,
-    "latitude": 50.6326026,
-    "longitude": 5.8219308,
-    "phone": "087 46 28 90",
-    "website": "https://cuisine-authentique.eatbu.com/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cuisine%20Authentique&query_place_id=ChIJyZrq6K-NwEcRSX6ISvB78ZE",
-    "open_hours_json": {
-      "Monday": [
-        "12–4 pm"
-      ],
-      "Tuesday": [
-        "12–4 pm"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "12–4 pm",
-        "7 pm–12 am"
-      ],
-      "Friday": [
-        "12–4 pm",
-        "7 pm–12 am"
-      ],
-      "Saturday": [
-        "7 pm–12 am"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 154,
-    "rating": 4.8,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdKw37DWLp6pPIO7Cl-Hez16MNjFqzBqVKM-oLiUPZFWuXsTNL6FqWO0vAvxc9mGcKKZQ2-0Vw-NRCOrjN1CEeDUzX6YbLCOvIhGVWMGwle2bBd3J6Q_dZWeWq1-gE6Q71aNxDq=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdKw37DWLp6pPIO7Cl-Hez16MNjFqzBqVKM-oLiUPZFWuXsTNL6FqWO0vAvxc9mGcKKZQ2-0Vw-NRCOrjN1CEeDUzX6YbLCOvIhGVWMGwle2bBd3J6Q_dZWeWq1-gE6Q71aNxDq=w1000-h750-no",
-    "source_query": "Fish restaurant in Herve, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJL84LL8mMwEcRgJ7kYcKQH8I",
-    "name": "Intermarché Herve",
-    "type": "butcher",
-    "category": "butcher",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herve",
-    "address": "Intermarché Herve, Av. Reine Astrid 5, 4650 Herve",
-    "street": "Av. Reine Astrid 5",
-    "postal_code": "4650",
-    "region": null,
-    "latitude": 50.644695999999996,
-    "longitude": 5.7975069999999995,
-    "phone": "087 30 77 00",
-    "website": "https://www.intermarche.be/magasins/intermarche-herve/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Intermarch%C3%A9%20Herve&query_place_id=ChIJL84LL8mMwEcRgJ7kYcKQH8I",
-    "open_hours_json": {
-      "Monday": [
-        "8:30 am–7:30 pm"
-      ],
-      "Tuesday": [
-        "8:30 am–7:30 pm"
-      ],
-      "Wednesday": [
-        "8:30 am–7:30 pm"
-      ],
-      "Thursday": [
-        "8:30 am–7:30 pm"
-      ],
-      "Friday": [
-        "8:30 am–7:30 pm"
-      ],
-      "Saturday": [
-        "8:30 am–7:30 pm"
-      ],
-      "Sunday": [
-        "8 am–7:30 pm"
-      ]
-    },
-    "review_count": 1389,
-    "rating": 4.2,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfsNcWgZlEHUl_Ds1_z7E_C110ruq0jNll3d4lPJriOH75hAteCUFI1grsJ0NGZPWB5lp5f6XQdUaPpfHN7EuoIp9Rd3dMVS-v5NHJOIu7ucTdqtWzfRBEdsTA8KBmNUAY6ANWC=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfsNcWgZlEHUl_Ds1_z7E_C110ruq0jNll3d4lPJriOH75hAteCUFI1grsJ0NGZPWB5lp5f6XQdUaPpfHN7EuoIp9Rd3dMVS-v5NHJOIu7ucTdqtWzfRBEdsTA8KBmNUAY6ANWC=w1000-h750-no",
-    "source_query": "Hypermarket in Limbourg, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJra4bF0rzwEcR7wZXC8hzIQI",
-    "name": "L'Inizio",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herve",
-    "address": "L'Inizio, Outre-Cour 5, 4651 Herve",
-    "street": "Outre-Cour 5",
-    "postal_code": "4651",
-    "region": null,
-    "latitude": 50.6387681,
-    "longitude": 5.780903899999999,
-    "phone": "087 65 90 88",
-    "website": "http://www.liniziorestaurant.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%27Inizio&query_place_id=ChIJra4bF0rzwEcR7wZXC8hzIQI",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "12–2 pm",
-        "6:30–9:30 pm"
-      ],
-      "Wednesday": [
-        "12–2 pm",
-        "6:30–9:30 pm"
-      ],
-      "Thursday": [
-        "12–2 pm",
-        "6:30–9:30 pm"
-      ],
-      "Friday": [
-        "12–2 pm",
-        "6:30–9:30 pm"
-      ],
-      "Saturday": [
-        "6:30–9:30 pm"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 388,
-    "rating": 4.4,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfgsCBkeFszbiPXKuqgB4JFvdMZzP2NEaXcXfUoUvAPpPrxYWbDQGzmSMBI8C7dWIAHh79hneF1MQMW9VU24LOe4A1lF-VLUt2nJYgchZje5kM7dszkpf4q7wQZvLlInOA5uHRI=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfgsCBkeFszbiPXKuqgB4JFvdMZzP2NEaXcXfUoUvAPpPrxYWbDQGzmSMBI8C7dWIAHh79hneF1MQMW9VU24LOe4A1lF-VLUt2nJYgchZje5kM7dszkpf4q7wQZvLlInOA5uHRI=w1000-h750-no",
-    "source_query": "Fish restaurant in Herve, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJVdVfWu-NwEcRqjq-a9XqIn4",
-    "name": "L'arrêt Gourmand",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herve",
-    "address": "L'arrêt Gourmand, Pl. de la Gare 1, 4650 Herve",
-    "street": "Pl. de la Gare 1",
-    "postal_code": "4650",
-    "region": null,
-    "latitude": 50.642414699999996,
-    "longitude": 5.7913894,
-    "phone": "087 65 83 26",
-    "website": "https://www.facebook.com/profile.php?id=100091308822126",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%27arr%C3%AAt%20Gourmand&query_place_id=ChIJVdVfWu-NwEcRqjq-a9XqIn4",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "9 am–6 pm"
-      ],
-      "Wednesday": [
-        "9 am–6 pm"
-      ],
-      "Thursday": [
-        "9 am–9:30 pm"
-      ],
-      "Friday": [
-        "9 am–9:30 pm"
-      ],
-      "Saturday": [
-        "10 am–9:30 pm"
-      ],
-      "Sunday": [
-        "10 am–9:30 pm"
-      ]
-    },
-    "review_count": 116,
-    "rating": 4.3,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLNS4pplJSVDc4KdCk3BQxXljdBeqo4OAoRN_tz6LDhcs59S3lFOOg9MJK7rBnmJns2_Wf9YADrNGF3lQRaB0JIDN3eMv_fhYP0OSBajHtZYGpxFB43WvrzXWvEIHUlLnl1jHE=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLNS4pplJSVDc4KdCk3BQxXljdBeqo4OAoRN_tz6LDhcs59S3lFOOg9MJK7rBnmJns2_Wf9YADrNGF3lQRaB0JIDN3eMv_fhYP0OSBajHtZYGpxFB43WvrzXWvEIHUlLnl1jHE=w1000-h750-no",
-    "source_query": "Fish restaurant in Herve, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJLUCglU3zwEcRZn_idWcRoXA",
-    "name": "L'Île de Crète",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herve",
-    "address": "L'Île de Crète, Sur les Vignes 9, 4651 Herve",
-    "street": "Sur les Vignes 9",
-    "postal_code": "4651",
-    "region": null,
-    "latitude": 50.638438099999995,
-    "longitude": 5.7818779,
-    "phone": "087 67 46 32",
-    "website": "https://www.facebook.com/pages/L-Ile-De-Cr%C3%AAte/157102557681061",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=L%27%C3%8Ele%20de%20Cr%C3%A8te&query_place_id=ChIJLUCglU3zwEcRZn_idWcRoXA",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "5:30–9:30 pm"
-      ],
-      "Friday": [
-        "5:30–9:30 pm"
-      ],
-      "Saturday": [
-        "5:30–9:30 pm"
-      ],
-      "Sunday": [
-        "5:30–9:30 pm"
-      ]
-    },
-    "review_count": 228,
-    "rating": 4.1,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeo4nP6JC-WA0ZPDkSVoKMyTMiydNTGBZyYWQ1YfBnITpABdXbs2ZplBvJ3vUwouGiGif6tuOxTsNAod5b6RUdNR7ea2Ap-JDCzMwOzk9QW3V-Xd0_RJ_C-KvqGXKKlUceeSnXROw=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeo4nP6JC-WA0ZPDkSVoKMyTMiydNTGBZyYWQ1YfBnITpABdXbs2ZplBvJ3vUwouGiGif6tuOxTsNAod5b6RUdNR7ea2Ap-JDCzMwOzk9QW3V-Xd0_RJ_C-KvqGXKKlUceeSnXROw=w1000-h750-no",
-    "source_query": "Fish restaurant in Herve, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJvc53MsOMwEcRW6xAreDOOoU",
-    "name": "La Poissonnerie Battice",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herve",
-    "address": "La Poissonnerie Battice, Rue des Gaillettes 30, 4651 Herve",
-    "street": "Rue des Gaillettes 30",
-    "postal_code": "4651",
-    "region": null,
-    "latitude": 50.6483646,
-    "longitude": 5.8118549999999995,
-    "phone": "087 66 07 05",
-    "website": null,
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Poissonnerie%20Battice&query_place_id=ChIJvc53MsOMwEcRW6xAreDOOoU",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "9 am–6 pm"
-      ],
-      "Thursday": [
-        "9 am–6 pm"
-      ],
-      "Friday": [
-        "9 am–6 pm"
-      ],
-      "Saturday": [
-        "9 am–3 pm"
-      ],
-      "Sunday": [
-        "Closed"
-      ]
-    },
-    "review_count": 159,
-    "rating": 4.6,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVAvXK1GnZfEDSmpMAzx51C9i4vacj-IEWR3jYjHrxPRuFCmS-ATRazLUn2nLYtOTxip2qDDLbNeM9kaDFBleIK-cqyXGxBaKhvlH8GtbThocegEZHHSmSojUjvcZZRF3sDH6ZMQ=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVAvXK1GnZfEDSmpMAzx51C9i4vacj-IEWR3jYjHrxPRuFCmS-ATRazLUn2nLYtOTxip2qDDLbNeM9kaDFBleIK-cqyXGxBaKhvlH8GtbThocegEZHHSmSojUjvcZZRF3sDH6ZMQ=w1000-h750-no",
-    "source_query": "Fish restaurant in Limbourg, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJ6ZIjoIeMwEcRUbD8sSWzNvI",
-    "name": "La Table de Léa",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herve",
-    "address": "La Table de Léa, Av. du Parc 32/B, 4650 Herve",
-    "street": "Av. du Parc 32/B",
-    "postal_code": "4650",
-    "region": null,
-    "latitude": 50.6247306,
-    "longitude": 5.8332836,
-    "phone": "087 33 27 15",
-    "website": "http://www.latabledelea.be/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Table%20de%20L%C3%A9a&query_place_id=ChIJ6ZIjoIeMwEcRUbD8sSWzNvI",
-    "open_hours_json": {
-      "Monday": [
-        "Closed"
-      ],
-      "Tuesday": [
-        "12–2 pm",
-        "7–9 pm"
-      ],
-      "Wednesday": [
-        "12–2 pm",
-        "7–9 pm"
-      ],
-      "Thursday": [
-        "12–2 pm",
-        "7–9 pm"
-      ],
-      "Friday": [
-        "12–2 pm",
-        "7–9 pm"
-      ],
-      "Saturday": [
-        "7–9 pm"
-      ],
-      "Sunday": [
-        "12–2 pm",
-        "7–9 pm"
-      ]
-    },
-    "review_count": 504,
-    "rating": 4.3,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbRkGB8YQkBTMCMJP6XqcTgKRZx6xJIDT3KbeFnqvsEbonmpGhQBoEi9fHxkj64f-1FO_fsGqMqF-EMoN7f3L9OAatnUeI10P60E-Eq8E7ZE1d5-VawejBX2Tojgc6iVwdIEE=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbRkGB8YQkBTMCMJP6XqcTgKRZx6xJIDT3KbeFnqvsEbonmpGhQBoEi9fHxkj64f-1FO_fsGqMqF-EMoN7f3L9OAatnUeI10P60E-Eq8E7ZE1d5-VawejBX2Tojgc6iVwdIEE=w1000-h750-no",
-    "source_query": "Fish restaurant in Verviers, Wallonia, BE",
-    "moderation_status": "approved",
-    "is_active": true,
-    "verification_status": "UNVERIFIED",
-    "verification_evidence": null
-  },
-  {
-    "place_id": "ChIJvYUG8o7zwEcRl_gq_O6Twx4",
-    "name": "Le boscane",
-    "type": "restaurant",
-    "category": "restaurant",
-    "country": "BE",
-    "country_code": "BE",
-    "city": "Herve",
-    "address": "Le boscane, Outre-Cour 8, 4651 Herve",
-    "street": "Outre-Cour 8",
-    "postal_code": "4651",
-    "region": null,
-    "latitude": 50.639274799999995,
-    "longitude": 5.7819025,
-    "phone": "0472 68 30 39",
-    "website": "https://www.leboscane.eu/",
-    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Le%20boscane&query_place_id=ChIJvYUG8o7zwEcRl_gq_O6Twx4",
-    "open_hours_json": {
-      "Monday": [
-        "5:30–9 pm"
-      ],
-      "Tuesday": [
-        "Closed"
-      ],
-      "Wednesday": [
-        "Closed"
-      ],
-      "Thursday": [
-        "5:30–9 pm"
-      ],
-      "Friday": [
-        "5:30–9:30 pm"
-      ],
-      "Saturday": [
-        "5:30–9:30 pm"
-      ],
-      "Sunday": [
-        "5:30–9 pm"
-      ]
-    },
-    "review_count": 193,
-    "rating": 4.5,
-    "thumbnail_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLctXqZ-APeSuEtI3Lz-JXYRYiyoTdNxhOczG2r2zYRoPjwGexsNn8rR5ReI03nPOSFGTph13mtoUYmpIZJhcopdgnOw1-qiwUoryvgICU9jxlu0HHzqyWTvNVw2bbhqpBBTSmWUQmLVB7Gc=w1000-h750-no",
-    "image_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLctXqZ-APeSuEtI3Lz-JXYRYiyoTdNxhOczG2r2zYRoPjwGexsNn8rR5ReI03nPOSFGTph13mtoUYmpIZJhcopdgnOw1-qiwUoryvgICU9jxlu0HHzqyWTvNVw2bbhqpBBTSmWUQmLVB7Gc=w1000-h750-no",
-    "source_query": "Halal restaurant in Herve, Wallonia, BE",
     "moderation_status": "approved",
     "is_active": true,
     "verification_status": "UNVERIFIED",
